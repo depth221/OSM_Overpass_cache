@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-28T23:50:06Z",
-    "timestamp_areas_base": "2026-11-28T16:41:35Z",
+    "timestamp_osm_base": "2026-11-30T00:33:48Z",
+    "timestamp_areas_base": "2026-11-29T20:57:05Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -73672,7 +73672,8 @@
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
     "oneway": "yes",
-    "ref": "14"
+    "ref": "14",
+    "surface": "asphalt"
   }
 },
 {
@@ -74123,6 +74124,7 @@
     "expressway": "yes",
     "highway": "trunk",
     "layer": "-1",
+    "maxheight:signed": "no",
     "name": "진전터널",
     "name:en": "Jinjeon Tunnel",
     "name:ko": "진전터널",
@@ -74150,7 +74152,8 @@
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
     "oneway": "yes",
-    "ref": "14"
+    "ref": "14",
+    "surface": "asphalt"
   }
 },
 {
@@ -74207,7 +74210,8 @@
     "name": "남해안대로",
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
-    "oneway": "yes"
+    "oneway": "yes",
+    "surface": "asphalt"
   }
 },
 {
@@ -74406,24 +74410,6 @@
 },
 {
   "type": "way",
-  "id": 228463778,
-  "nodes": [
-    2371445241,
-    4652545944,
-    2371445239
-  ],
-  "tags": {
-    "expressway": "yes",
-    "highway": "trunk",
-    "name": "남해안대로",
-    "name:en": "Namhaean-daero",
-    "name:ko": "남해안대로",
-    "oneway": "yes",
-    "ref": "2;14;77"
-  }
-},
-{
-  "type": "way",
   "id": 228463779,
   "nodes": [
     2371445383,
@@ -74452,7 +74438,8 @@
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
     "oneway": "yes",
-    "ref": "2;14;77;79"
+    "ref": "2;14;77;79",
+    "surface": "asphalt"
   }
 },
 {
@@ -74617,7 +74604,8 @@
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
     "oneway": "yes",
-    "ref": "14"
+    "ref": "14",
+    "surface": "asphalt"
   }
 },
 {
@@ -74710,6 +74698,7 @@
     "expressway": "yes",
     "highway": "trunk",
     "layer": "1",
+    "maxweight:signed": "no",
     "oneway": "yes",
     "ref": "2;14;77;79"
   }
@@ -74970,7 +74959,8 @@
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
     "oneway": "yes",
-    "ref": "14"
+    "ref": "14",
+    "surface": "asphalt"
   }
 },
 {
@@ -75020,7 +75010,8 @@
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
     "oneway": "yes",
-    "ref": "14"
+    "ref": "14",
+    "surface": "asphalt"
   }
 },
 {
@@ -75110,7 +75101,8 @@
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
     "oneway": "yes",
-    "ref": "14"
+    "ref": "14",
+    "surface": "asphalt"
   }
 },
 {
@@ -86903,7 +86895,8 @@
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
     "oneway": "yes",
-    "ref": "2;14;77;79"
+    "ref": "2;14;77;79",
+    "surface": "asphalt"
   }
 },
 {
@@ -87077,7 +87070,8 @@
     "name:en": "Namhaean-daero",
     "name:ko": "남해안대로",
     "oneway": "yes",
-    "ref": "2;14;77;79"
+    "ref": "2;14;77;79",
+    "surface": "asphalt"
   }
 },
 {
@@ -249710,26 +249704,6 @@
     "name:ko": "경상대로",
     "oneway": "yes",
     "ref": "3"
-  }
-},
-{
-  "type": "way",
-  "id": 779487721,
-  "nodes": [
-    13892021390,
-    13892021361,
-    13892021362,
-    13892021352,
-    2371445243
-  ],
-  "tags": {
-    "expressway": "yes",
-    "highway": "trunk",
-    "name": "남해안대로",
-    "name:en": "Namhaean-daero",
-    "name:ko": "남해안대로",
-    "oneway": "yes",
-    "ref": "2;14;77"
   }
 },
 {
@@ -491836,33 +491810,9 @@
 },
 {
   "type": "node",
-  "id": 4652545944,
-  "lat": 35.1160686,
-  "lon": 128.4605663
-},
-{
-  "type": "node",
   "id": 9424983745,
   "lat": 35.1138157,
   "lon": 128.4582730
-},
-{
-  "type": "node",
-  "id": 13892021352,
-  "lat": 35.1181078,
-  "lon": 128.4626820
-},
-{
-  "type": "node",
-  "id": 13892021361,
-  "lat": 35.1189025,
-  "lon": 128.4635209
-},
-{
-  "type": "node",
-  "id": 13892021362,
-  "lat": 35.1187104,
-  "lon": 128.4633397
 },
 {
   "type": "node",
@@ -512363,8 +512313,8 @@
 {
   "type": "node",
   "id": 1773411359,
-  "lat": 35.1878181,
-  "lon": 129.1149844
+  "lat": 35.1871861,
+  "lon": 129.1151817
 },
 {
   "type": "node",
