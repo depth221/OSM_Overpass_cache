@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-01T08:32:48Z",
-    "timestamp_areas_base": "2026-12-01T05:00:16Z",
+    "timestamp_osm_base": "2026-12-02T15:08:33Z",
+    "timestamp_areas_base": "2026-12-02T10:42:18Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -37398,7 +37398,6 @@
     436296794,
     436296796,
     436296797,
-    686454101,
     436296800
   ],
   "tags": {
@@ -37660,10 +37659,9 @@
   "nodes": [
     436297652,
     436297653,
-    436297654,
     13607657933,
     436297655,
-    10579347064,
+    14441682329,
     436297658,
     436297659,
     436297660,
@@ -45971,6 +45969,319 @@
 },
 {
   "type": "way",
+  "id": 39630977,
+  "nodes": [
+    475029211,
+    11750688817,
+    475029210,
+    475029209,
+    11750688819,
+    11750688818,
+    475029208,
+    11750688823,
+    475029207,
+    475029206
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 39630978,
+  "nodes": [
+    475029213,
+    475029215,
+    475029216,
+    475029217,
+    475029218,
+    475029219,
+    475029220,
+    475029221,
+    475029222,
+    475029223,
+    475029225,
+    475029227,
+    475029228,
+    475029229
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 39630979,
+  "nodes": [
+    475029197,
+    14441682298,
+    475029246,
+    475029245,
+    475029282,
+    475029196,
+    475029195
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 39630980,
+  "nodes": [
+    475029249,
+    475029194,
+    475029192,
+    475029191,
+    11750688843
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 39630981,
+  "nodes": [
+    475029313,
+    475029248,
+    475029247,
+    475029338,
+    475029233,
+    475029334
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 39630990,
+  "nodes": [
+    475029334,
+    475029234
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 39630992,
+  "nodes": [
+    475029234,
+    475029235,
+    475029236,
+    475029402,
+    475029238,
+    11750688812,
+    11750688813,
+    475029239,
+    475029404
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 39630993,
+  "nodes": [
+    475029198,
+    475029197
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 39630994,
+  "nodes": [
+    475029404,
+    475029240,
+    11750688814,
+    11750688815,
+    11750688816,
+    475029241,
+    475029242,
+    11750688820,
+    11750688821,
+    11750688822,
+    475029244
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 39630995,
+  "nodes": [
+    475029206,
+    475029205,
+    11750688824,
+    475029204,
+    475029202,
+    475029200,
+    11750688825,
+    475029198
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 39630998,
+  "nodes": [
+    475029229,
+    475029230,
+    14441682316
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 39630999,
+  "nodes": [
+    11750688843,
+    475029190,
+    475029189,
+    14438128629,
+    475029188,
+    475029187,
+    475029186,
+    475029184,
+    475029183,
+    475029181,
+    475029180,
+    475029179
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 39810949,
   "nodes": [
     477202951,
@@ -49413,7 +49724,7 @@
     10873221133,
     10873221151,
     10873221134,
-    10873221135,
+    14436614428,
     10873221668
   ],
   "tags": {
@@ -263784,6 +264095,8 @@
   "id": 504161044,
   "nodes": [
     4612733856,
+    14436937049,
+    14436937042,
     4943541422
   ],
   "tags": {
@@ -296306,6 +296619,37 @@
     "operator:wikidata": "Q489325",
     "ref": "12",
     "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 584772000,
+  "nodes": [
+    11750688810,
+    7192558732,
+    11750688830,
+    11750688831,
+    11750688828,
+    7192558733,
+    11750688827,
+    11750688826,
+    11750688829,
+    7192558734,
+    475029211
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "tunnel": "yes"
   }
 },
 {
@@ -336713,6 +337057,47 @@
     "ref": "301",
     "start_date": "2017-06-28",
     "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 770576158,
+  "nodes": [
+    10579347578,
+    10579347004,
+    10579347009,
+    10579347011,
+    10579347012,
+    10579347013,
+    10579347014,
+    10579347015,
+    10579347016,
+    10579347017,
+    10579347018,
+    10579347019,
+    10579347020,
+    10579347021
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
   }
 },
 {
@@ -383642,7 +384027,7 @@
     11071309546,
     10992191922,
     13098071376,
-    10992191925
+    14441682143
   ],
   "tags": {
     "highway": "motorway",
@@ -386271,6 +386656,65 @@
 },
 {
   "type": "way",
+  "id": 1042867558,
+  "nodes": [
+    14438128658,
+    9599175002,
+    9599175003,
+    14441682195,
+    9599175006,
+    9599175007,
+    9599175008,
+    9599175009,
+    14438128660
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1042867559,
+  "nodes": [
+    9599201624,
+    9599201626,
+    9599201627,
+    9599201628,
+    9599201629,
+    9599201631,
+    9599201632,
+    9599201633,
+    14438128655
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
   "id": 1043383461,
   "nodes": [
     8100445529,
@@ -388120,9 +388564,6 @@
     9767461928,
     9767461929,
     9767461930,
-    9767461931,
-    9767461932,
-    9767461933,
     9767461864
   ],
   "tags": {
@@ -406398,6 +406839,1288 @@
 },
 {
   "type": "way",
+  "id": 1134836150,
+  "nodes": [
+    10579340237,
+    10579346946,
+    10579346944,
+    10579346943,
+    10579346942,
+    10579346945,
+    10579346950,
+    10579346941,
+    10579346949,
+    10579346947,
+    10579347008,
+    10579346958,
+    10579347007,
+    10579346957,
+    10579347010,
+    10579346948,
+    10579347006,
+    10579347005
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836697,
+  "nodes": [
+    10579346967,
+    11750688851,
+    10579346968,
+    10579346969,
+    10579346976,
+    10579346970,
+    10579346971,
+    11750688850,
+    10579346972,
+    10579346973,
+    14438128635,
+    10579346974
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836698,
+  "nodes": [
+    7192558751,
+    10579346977,
+    10579346979,
+    10579346978,
+    7192558757,
+    10579346980,
+    10579346981,
+    10579346983,
+    10579346984,
+    10579346985,
+    10579347573
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836699,
+  "nodes": [
+    10579347574,
+    13607657934,
+    11750688847,
+    11750688845,
+    10579346966,
+    10579346967
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836700,
+  "nodes": [
+    10579347573,
+    10579346986,
+    10579346987,
+    11750688848,
+    11750688849,
+    14438128634,
+    10579346988
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836701,
+  "nodes": [
+    10579347575,
+    10579340239,
+    10579346959,
+    10579346960,
+    10579346962,
+    10579346963,
+    10579346964,
+    10579346965,
+    10579347574
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836702,
+  "nodes": [
+    10579346988,
+    10579346989,
+    10579346990,
+    10579346991,
+    10579346993,
+    10579346995
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836703,
+  "nodes": [
+    10579347579,
+    10579346955,
+    10579346951,
+    10579346954,
+    10579346952,
+    10579346953,
+    10579340240,
+    10579347575
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836704,
+  "nodes": [
+    10579346995,
+    10579346996,
+    10579346997,
+    10579346998,
+    10579346999,
+    10579347000,
+    10579347001,
+    10579347002,
+    10579347003
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836705,
+  "nodes": [
+    10579347005,
+    10579347579
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836706,
+  "nodes": [
+    10579347003,
+    10579347578
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836707,
+  "nodes": [
+    475029179,
+    10579347029,
+    10579347587,
+    10579347585
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836708,
+  "nodes": [
+    10579347586,
+    10579347030,
+    10579347031,
+    10579347032,
+    10579347588,
+    14438128630,
+    475029213
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836709,
+  "nodes": [
+    10579340235,
+    10579340236,
+    10579340237
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836710,
+  "nodes": [
+    10579347021,
+    14438128633,
+    10579347022
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836711,
+  "nodes": [
+    10579340228,
+    14438128632,
+    10579340230,
+    13607657943,
+    10579340231,
+    10579340232,
+    10579340238,
+    13607657955,
+    10579340233,
+    10579340234,
+    14441682327,
+    10579340235
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "3",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836712,
+  "nodes": [
+    10579347022,
+    14441682324,
+    10579347023,
+    13607665818,
+    13607657945,
+    13607657941,
+    10579347024,
+    10579347025,
+    10579347026,
+    10579347027,
+    13607657942,
+    10579347028
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "3",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836713,
+  "nodes": [
+    14441682320,
+    13607665809,
+    10579340228
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134836714,
+  "nodes": [
+    10579347028,
+    14438128631,
+    14441682322
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134839080,
+  "nodes": [
+    13607584355,
+    10579371675,
+    10579371676,
+    10579371685,
+    10579371677,
+    10579371684,
+    10579371678,
+    10579371683,
+    10579371679,
+    10579371681,
+    14438128619,
+    10581567246,
+    10579371680
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1134839081,
+  "nodes": [
+    7192558694,
+    13607584311,
+    7192558693,
+    7192558692,
+    7192558691,
+    13607584764,
+    13607584761,
+    14438128617,
+    13607515588
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1134839082,
+  "nodes": [
+    10579371718,
+    10579371719,
+    10579371720,
+    10579371721,
+    10579371722,
+    10579371723,
+    10579371724,
+    10579371725,
+    10579371726,
+    13607584376
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138334,
+  "nodes": [
+    10579371799,
+    10579371800,
+    10579371801,
+    10579371802,
+    13607584689,
+    11750678767,
+    11750688769,
+    11750678766,
+    13607584690,
+    11750678765,
+    10579371804,
+    12198309188,
+    11750678764,
+    12198309187,
+    7192558726
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138335,
+  "nodes": [
+    10579350802,
+    11750688792,
+    12198309186,
+    10581567206,
+    12198309189,
+    10579350803,
+    10579350804,
+    11750688787,
+    11750688788,
+    10579350805,
+    13607584669,
+    11750688786,
+    13607584688,
+    10579350806,
+    10579350807,
+    10579350808,
+    11750688783,
+    13607584622,
+    10579350809,
+    10579350810,
+    13607584726
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138378,
+  "nodes": [
+    13607515589,
+    13607584762,
+    13607584763,
+    10727214137,
+    10727214136,
+    10727214135,
+    10727214133,
+    10727214132
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138380,
+  "nodes": [
+    10579371698,
+    7192558696
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138381,
+  "nodes": [
+    10579371701,
+    10579371704
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138382,
+  "nodes": [
+    10579371704,
+    10581567236
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138383,
+  "nodes": [
+    10581567237,
+    10579371698
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138384,
+  "nodes": [
+    10581567236,
+    10579371705,
+    10579371706,
+    10579371707,
+    10581567240,
+    10579371708
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138385,
+  "nodes": [
+    10579371694,
+    10579371695,
+    10579371696,
+    10579371697,
+    10581567237
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138386,
+  "nodes": [
+    10579371708,
+    14438128618,
+    10579371709
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138387,
+  "nodes": [
+    10579371692,
+    10579371694
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138388,
+  "nodes": [
+    10579371709,
+    10581567242
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138389,
+  "nodes": [
+    10581567243,
+    10579371692
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138390,
+  "nodes": [
+    10581567242,
+    10579371712
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138391,
+  "nodes": [
+    10579371691,
+    10581567243
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138392,
+  "nodes": [
+    10579371712,
+    10579371713,
+    10579371714,
+    10579371715,
+    10579371716,
+    10579371717,
+    10579371718
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1135138393,
+  "nodes": [
+    10579371680,
+    10579371688,
+    10579371689,
+    10579371690,
+    10579371691
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
   "id": 1137533026,
   "nodes": [
     10603585642,
@@ -408284,6 +410007,1058 @@
     "ref": "17",
     "start_date": "2020-11-07",
     "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410461,
+  "nodes": [
+    7192534271,
+    9599175015
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410462,
+  "nodes": [
+    10727214156,
+    7192534271
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410463,
+  "nodes": [
+    14438128667,
+    10727214157
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410464,
+  "nodes": [
+    10727214157,
+    10727214159
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410465,
+  "nodes": [
+    10727214161,
+    10727214152,
+    10727214151,
+    10727214164,
+    10727214150
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410466,
+  "nodes": [
+    7192534276,
+    10727214163,
+    10727214162,
+    7192534275,
+    7192534274
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410467,
+  "nodes": [
+    14441682206,
+    7192534277
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410468,
+  "nodes": [
+    10727214149,
+    14441682205
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410469,
+  "nodes": [
+    10727214170,
+    10727214178,
+    10727214179,
+    10727214180,
+    10727214182,
+    10727214172,
+    10727214161
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410470,
+  "nodes": [
+    7192534274,
+    10727214171,
+    10727214176,
+    10727214177,
+    10727214174,
+    10727214173,
+    10727214169
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410471,
+  "nodes": [
+    14441682196,
+    10727214160,
+    10727214153
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410472,
+  "nodes": [
+    7192534272,
+    10727214155
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410473,
+  "nodes": [
+    7192534277,
+    10727214165,
+    14441682203,
+    14438128613,
+    10727214183
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410474,
+  "nodes": [
+    10727214184,
+    14441682204,
+    10727214166,
+    10727214149
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410475,
+  "nodes": [
+    10727214183,
+    14441682201,
+    7192534276
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410476,
+  "nodes": [
+    10727214150,
+    14441682202,
+    10727214184
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410477,
+  "nodes": [
+    10727214168,
+    10727214186
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410478,
+  "nodes": [
+    10727214187,
+    10727214167
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410479,
+  "nodes": [
+    10727214186,
+    10727214148
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410480,
+  "nodes": [
+    7192534278,
+    10727214187
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410481,
+  "nodes": [
+    10727214148,
+    10727214189
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410482,
+  "nodes": [
+    10727214188,
+    7192534278
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410483,
+  "nodes": [
+    10727214189,
+    10727214195,
+    10727214192
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410484,
+  "nodes": [
+    10727214190,
+    10727214188
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410485,
+  "nodes": [
+    14441682213,
+    14441682212
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410486,
+  "nodes": [
+    14441682211,
+    14441682214
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410487,
+  "nodes": [
+    10727214147,
+    10727214196,
+    10727214197,
+    10727214146
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410488,
+  "nodes": [
+    7192534280,
+    10727214199,
+    14438128615,
+    10727214198,
+    7192534279
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410489,
+  "nodes": [
+    10727214201,
+    10727214203
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410490,
+  "nodes": [
+    10727214202,
+    10727214200
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410491,
+  "nodes": [
+    10727214146,
+    14438128616,
+    14441682218
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410492,
+  "nodes": [
+    14441682217,
+    7192534280
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410493,
+  "nodes": [
+    10727229408,
+    14441682237,
+    7192534283,
+    10727229410,
+    10727229415,
+    10727229414,
+    7192558685,
+    14441682274,
+    14441682220,
+    14441682272,
+    14441682257,
+    14441682276,
+    7192534282,
+    7192534281,
+    10727229406,
+    10727214204,
+    10727214202
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410494,
+  "nodes": [
+    10727214203,
+    10727229405,
+    10727229407,
+    10727214145,
+    14441682275,
+    10727214144,
+    14441682280,
+    14441682271,
+    14441682219,
+    14441682273,
+    10727214143,
+    10727229411,
+    14441682236,
+    10727229409,
+    10727214142,
+    14441682238,
+    10727214141
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410495,
+  "nodes": [
+    10727229417,
+    10727229408
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410496,
+  "nodes": [
+    10727214141,
+    10727229416
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410497,
+  "nodes": [
+    10727229418,
+    10579371701
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1153410498,
+  "nodes": [
+    7192558696,
+    10727229419
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -417495,7 +420270,6 @@
   "id": 1169298603,
   "nodes": [
     10873221668,
-    10873221136,
     10873221670
   ],
   "tags": {
@@ -417533,7 +420307,6 @@
   "nodes": [
     10873221671,
     10873221164,
-    10873221163,
     10873221669
   ],
   "tags": {
@@ -436299,7 +439072,6 @@
   "id": 1181990678,
   "nodes": [
     10976565941,
-    13098071373,
     10976565940
   ],
   "tags": {
@@ -454258,6 +457030,141 @@
 },
 {
   "type": "way",
+  "id": 1264842456,
+  "nodes": [
+    7192558730,
+    11750688799,
+    11750688800,
+    11750688801,
+    11750688803,
+    11750688802,
+    7192558731
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1264842457,
+  "nodes": [
+    11750688809,
+    11750688808,
+    11750688807,
+    11750688806,
+    11750688805,
+    11750688804,
+    11750688795
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1264842458,
+  "nodes": [
+    14441682295,
+    13607584752,
+    13607584757,
+    14441682297
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1264842459,
+  "nodes": [
+    14441682296,
+    13607584755,
+    13607584756,
+    13607584753,
+    14441682294
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1264842460,
+  "nodes": [
+    475029244,
+    11750688832,
+    11750688833,
+    11750688834,
+    11750688835,
+    11750688836,
+    11750688837,
+    11750688838,
+    11750688839,
+    11750688840,
+    11750688841,
+    11750688842,
+    11750688811
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 1271714712,
   "nodes": [
     436319739,
@@ -465717,8 +468624,8 @@
   "id": 1308996776,
   "nodes": [
     12456006610,
-    13098071369,
     9599201666,
+    14441682187,
     9767461862,
     9767461861,
     7192534264
@@ -465745,6 +468652,7 @@
     "operator:type": "public",
     "operator:website": "https://www.ex.co.kr",
     "operator:wikidata": "Q489325",
+    "ref": "14",
     "toll": "yes"
   }
 },
@@ -465777,7 +468685,56 @@
     "operator:type": "public",
     "operator:website": "https://www.ex.co.kr",
     "operator:wikidata": "Q489325",
+    "ref": "14",
     "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1308996778,
+  "nodes": [
+    9599201654,
+    12121923984
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1308996779,
+  "nodes": [
+    9599218302,
+    12121923985
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -477328,6 +480285,50 @@
 },
 {
   "type": "way",
+  "id": 1346637485,
+  "nodes": [
+    12121923984,
+    9599201656
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1346637486,
+  "nodes": [
+    14441682172,
+    9599218302
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
   "id": 1346637487,
   "nodes": [
     8100445534,
@@ -479054,13 +482055,14 @@
   "id": 1346637539,
   "nodes": [
     12456006609,
+    14441682191,
     12121899286
   ],
   "tags": {
     "bridge": "yes",
     "highway": "motorway",
     "lanes": "2",
-    "layer": "2",
+    "layer": "1",
     "maxspeed": "80",
     "name": "함양울산고속도로",
     "name:en": "Hamyang-Ulsan Expressway",
@@ -479077,6 +482079,7 @@
     "operator:type": "public",
     "operator:website": "https://www.ex.co.kr",
     "operator:wikidata": "Q489325",
+    "ref": "14",
     "toll": "yes"
   }
 },
@@ -479084,14 +482087,16 @@
   "type": "way",
   "id": 1346637540,
   "nodes": [
-    9599201660,
+    9599201658,
+    14441682188,
+    14441682189,
     12456006610
   ],
   "tags": {
     "bridge": "yes",
     "highway": "motorway",
     "lanes": "2",
-    "layer": "2",
+    "layer": "1",
     "maxspeed": "100",
     "maxspeed:hgv": "80",
     "minspeed": "50",
@@ -479111,6 +482116,7 @@
     "operator:type": "public",
     "operator:website": "https://www.ex.co.kr",
     "operator:wikidata": "Q489325",
+    "ref": "14",
     "toll": "yes"
   }
 },
@@ -482062,8 +485068,7 @@
   "type": "way",
   "id": 1368193724,
   "nodes": [
-    10992191928,
-    10992191929,
+    10992191925,
     12945544651,
     10992191930,
     12945544652,
@@ -482077,40 +485082,6 @@
   ],
   "tags": {
     "highway": "motorway",
-    "maxspeed": "80",
-    "maxspeed:advisory": "80",
-    "minspeed": "50",
-    "name": "중부내륙고속도로",
-    "name:en": "Jungbunaeryuk Expressway",
-    "name:ko": "중부내륙고속도로",
-    "name:ko-Hani": "中部內陸高速道路",
-    "name:ko-Latn": "Jungbunaeryukgosokdoro",
-    "name:zh": "中部內陸高速公路",
-    "name:zh-Hans": "中部内陆高速公路",
-    "name:zh-Hant": "中部內陸高速公路",
-    "oneway": "yes",
-    "operator": "한국도로공사",
-    "operator:en": "Korea Expressway Corporation",
-    "operator:ko": "한국도로공사",
-    "operator:short": "ex",
-    "operator:type": "public",
-    "operator:website": "https://www.ex.co.kr",
-    "operator:wikidata": "Q489325",
-    "ref": "45",
-    "toll": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 1368193725,
-  "nodes": [
-    10992191925,
-    10992191928
-  ],
-  "tags": {
-    "bridge": "yes",
-    "highway": "motorway",
-    "layer": "1",
     "maxspeed": "80",
     "maxspeed:advisory": "80",
     "minspeed": "50",
@@ -499847,6 +502818,550 @@
 },
 {
   "type": "way",
+  "id": 1484055435,
+  "nodes": [
+    10727229416,
+    10727214140
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055436,
+  "nodes": [
+    7192534284,
+    10727229417
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055437,
+  "nodes": [
+    7192558689,
+    10727229422,
+    10727229423,
+    10727229424,
+    10727229421,
+    10727229420,
+    7192534284
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055438,
+  "nodes": [
+    10727214140,
+    10727229425,
+    10727229426,
+    10727229427,
+    10727229428,
+    10727229430,
+    10727229429,
+    10727214139
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055439,
+  "nodes": [
+    7192558690,
+    7192558689
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055440,
+  "nodes": [
+    10727214139,
+    10727214138
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055441,
+  "nodes": [
+    10727214138,
+    13607515586
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055442,
+  "nodes": [
+    13607515587,
+    7192558690
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055443,
+  "nodes": [
+    13607515588,
+    13607515587
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055444,
+  "nodes": [
+    13607515586,
+    13607515589
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055446,
+  "nodes": [
+    10727214130,
+    13607584312
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055447,
+  "nodes": [
+    13607584313,
+    13607584307
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055448,
+  "nodes": [
+    10727214132,
+    13607515598
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055449,
+  "nodes": [
+    13607515598,
+    13607515599,
+    10727214130
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055451,
+  "nodes": [
+    13607584307,
+    13607584310,
+    13607584309
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055452,
+  "nodes": [
+    13607584309,
+    7192558694
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055453,
+  "nodes": [
+    10727229419,
+    13607584313
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055454,
+  "nodes": [
+    13607584312,
+    10727229418
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055504,
+  "nodes": [
+    14441682292,
+    11750688796,
+    11750688797,
+    11750688798,
+    10579350802
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1484055505,
+  "nodes": [
+    7192558726,
+    7192558729,
+    12198309185,
+    11750688794,
+    11750688793,
+    14441682293
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
   "id": 1487417151,
   "nodes": [
     13635537600,
@@ -502710,6 +506225,1263 @@
     "operator:wikidata": "Q489325",
     "ref": "60",
     "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1587612988,
+  "nodes": [
+    9599201651,
+    9599201652,
+    9599201653,
+    14438128652,
+    9599201654
+  ],
+  "tags": {
+    "embankment": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587612989,
+  "nodes": [
+    9599201650,
+    9599201651
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587612990,
+  "nodes": [
+    12121923985,
+    9599218239,
+    9599174982,
+    9599174983,
+    14438128653
+  ],
+  "tags": {
+    "embankment": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587612998,
+  "nodes": [
+    14438128656,
+    9599201636,
+    9599201637,
+    9599201638,
+    9599201639,
+    9599201641,
+    9599201642,
+    9599201643,
+    9599201644,
+    9599201646,
+    9599201647,
+    14441682129,
+    9599201648,
+    9599201649,
+    9599201650
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587612999,
+  "nodes": [
+    14438128655,
+    14438128656
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587613000,
+  "nodes": [
+    12121923999,
+    9599174984,
+    9599174987,
+    9599174989,
+    9599174990,
+    9599174991,
+    9599174993,
+    9599174994,
+    9599174995,
+    9599174996,
+    9599174997,
+    9599174999,
+    9599175000,
+    14441682194,
+    14438128657
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587613001,
+  "nodes": [
+    14438128657,
+    14438128658
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587613004,
+  "nodes": [
+    9599175010,
+    9599175011,
+    9599175012,
+    9599175013,
+    14438128665
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587613005,
+  "nodes": [
+    14438128666,
+    9599201618,
+    9599201620,
+    9599201622,
+    9599201623
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587613006,
+  "nodes": [
+    9599201623,
+    9599201624
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587613007,
+  "nodes": [
+    14438128660,
+    9599175010
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587613012,
+  "nodes": [
+    14438128665,
+    9599175014,
+    10727214154
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587613013,
+  "nodes": [
+    9599175015,
+    10727214158,
+    9599201617,
+    14438128666
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587613014,
+  "nodes": [
+    10727214154,
+    14438128667
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976389,
+  "nodes": [
+    14438128653,
+    12121923999
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976397,
+  "nodes": [
+    14441682142,
+    10992191925
+  ],
+  "tags": {
+    "highway": "motorway",
+    "maxspeed": "80",
+    "maxspeed:advisory": "80",
+    "minspeed": "50",
+    "name": "중부내륙고속도로",
+    "name:en": "Jungbunaeryuk Expressway",
+    "name:ko": "중부내륙고속도로",
+    "name:ko-Hani": "中部內陸高速道路",
+    "name:ko-Latn": "Jungbunaeryukgosokdoro",
+    "name:zh": "中部內陸高速公路",
+    "name:zh-Hans": "中部内陆高速公路",
+    "name:zh-Hant": "中部內陸高速公路",
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "operator:en": "Korea Expressway Corporation",
+    "operator:ko": "한국도로공사",
+    "operator:short": "ex",
+    "operator:type": "public",
+    "operator:website": "https://www.ex.co.kr",
+    "operator:wikidata": "Q489325",
+    "ref": "45",
+    "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976398,
+  "nodes": [
+    14441682143,
+    14441682142
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "maxspeed": "80",
+    "maxspeed:advisory": "80",
+    "minspeed": "50",
+    "name": "중부내륙고속도로",
+    "name:en": "Jungbunaeryuk Expressway",
+    "name:ko": "중부내륙고속도로",
+    "name:ko-Hani": "中部內陸高速道路",
+    "name:ko-Latn": "Jungbunaeryukgosokdoro",
+    "name:zh": "中部內陸高速公路",
+    "name:zh-Hans": "中部内陆高速公路",
+    "name:zh-Hant": "中部內陸高速公路",
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "operator:en": "Korea Expressway Corporation",
+    "operator:ko": "한국도로공사",
+    "operator:short": "ex",
+    "operator:type": "public",
+    "operator:website": "https://www.ex.co.kr",
+    "operator:wikidata": "Q489325",
+    "ref": "45",
+    "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976404,
+  "nodes": [
+    9599201656,
+    9599201657,
+    9599201658
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976405,
+  "nodes": [
+    12121899286,
+    14441682190,
+    9599174980,
+    14441682172
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976409,
+  "nodes": [
+    10727214155,
+    10727214156
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976410,
+  "nodes": [
+    10727214159,
+    14441682196
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976411,
+  "nodes": [
+    10727214169,
+    7192534272
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976412,
+  "nodes": [
+    10727214153,
+    10727214170
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976415,
+  "nodes": [
+    14441682208,
+    10727214168
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "-1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976416,
+  "nodes": [
+    10727214167,
+    14441682207
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976417,
+  "nodes": [
+    14441682207,
+    14441682209,
+    14441682206
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976418,
+  "nodes": [
+    14441682205,
+    14441682210,
+    14441682208
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976419,
+  "nodes": [
+    7192534279,
+    14441682211
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976420,
+  "nodes": [
+    14441682212,
+    10727214147
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976421,
+  "nodes": [
+    10727214192,
+    14441682213
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976422,
+  "nodes": [
+    14441682214,
+    10727214190
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976423,
+  "nodes": [
+    10727214200,
+    14441682215
+  ],
+  "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976424,
+  "nodes": [
+    14441682216,
+    10727214201
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976425,
+  "nodes": [
+    14441682215,
+    14441682217
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976426,
+  "nodes": [
+    14441682218,
+    14441682216
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976436,
+  "nodes": [
+    11750688795,
+    14441682292
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976437,
+  "nodes": [
+    14441682293,
+    7192558730
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976438,
+  "nodes": [
+    14441682294,
+    11750688809
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976439,
+  "nodes": [
+    7192558731,
+    14441682295
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976440,
+  "nodes": [
+    11750688811,
+    14441682296
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976441,
+  "nodes": [
+    14441682297,
+    11750688810
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976445,
+  "nodes": [
+    14441682316,
+    14438128623
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976446,
+  "nodes": [
+    14441682317,
+    475029249
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976447,
+  "nodes": [
+    475029195,
+    14441682317
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976448,
+  "nodes": [
+    14438128623,
+    475029313
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976451,
+  "nodes": [
+    10579347585,
+    14441682319
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976452,
+  "nodes": [
+    14441682319,
+    14441682320
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976455,
+  "nodes": [
+    14441682321,
+    13607657967,
+    10579347586
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
+  }
+},
+{
+  "type": "way",
+  "id": 1587976456,
+  "nodes": [
+    14441682322,
+    14441682321
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "horse": "no",
+    "layer": "1",
+    "motor_vehicle": "yes",
+    "name": "함양울산고속도로",
+    "name:en": "Hamyang-Ulsan Expressway",
+    "name:ko": "함양울산고속도로",
+    "name:ko-Hani": "咸陽蔚山高速道路",
+    "name:zh": "咸陽蔚山高速公路",
+    "name:zh-Hans": "咸阳蔚山高速公路",
+    "name:zh-Hant": "咸陽蔚山高速公路",
+    "oneway": "yes",
+    "ref": "14",
+    "start_date": "2026-12-02",
+    "wikidata": "Q6840459",
+    "wikipedia": "ko:함양울산고속도로"
   }
 },
 {
@@ -580361,14 +585133,8 @@
 {
   "type": "node",
   "id": 436301322,
-  "lat": 35.5892802,
-  "lon": 127.7713727
-},
-{
-  "type": "node",
-  "id": 457316323,
-  "lat": 35.5893347,
-  "lon": 127.7711904
+  "lat": 35.5893194,
+  "lon": 127.7713591
 },
 {
   "type": "node",
@@ -580421,24 +585187,18 @@
 {
   "type": "node",
   "id": 436296800,
-  "lat": 35.5902988,
-  "lon": 127.7717113
+  "lat": 35.5903235,
+  "lon": 127.7717004
 },
 {
   "type": "node",
   "id": 436297652,
-  "lat": 35.5902561,
-  "lon": 127.7719038
+  "lat": 35.5902815,
+  "lon": 127.7718491
 },
 {
   "type": "node",
   "id": 436297653,
-  "lat": 35.5906403,
-  "lon": 127.7720847
-},
-{
-  "type": "node",
-  "id": 436297654,
   "lat": 35.5911503,
   "lon": 127.7723018
 },
@@ -580486,15 +585246,9 @@
 },
 {
   "type": "node",
-  "id": 686454101,
-  "lat": 35.5906513,
-  "lon": 127.7718775
-},
-{
-  "type": "node",
-  "id": 10579347064,
-  "lat": 35.5921803,
-  "lon": 127.7726718
+  "id": 457316323,
+  "lat": 35.5893688,
+  "lon": 127.7711624
 },
 {
   "type": "node",
@@ -580513,6 +585267,78 @@
   "id": 13607657933,
   "lat": 35.5913871,
   "lon": 127.7723929
+},
+{
+  "type": "node",
+  "id": 14441682329,
+  "lat": 35.5922112,
+  "lon": 127.7726727
+},
+{
+  "type": "node",
+  "id": 7192558751,
+  "lat": 35.5931578,
+  "lon": 127.7772629
+},
+{
+  "type": "node",
+  "id": 7192558757,
+  "lat": 35.5939199,
+  "lon": 127.7812400
+},
+{
+  "type": "node",
+  "id": 10579346971,
+  "lat": 35.5940681,
+  "lon": 127.7815963
+},
+{
+  "type": "node",
+  "id": 10579346972,
+  "lat": 35.5938969,
+  "lon": 127.7800656
+},
+{
+  "type": "node",
+  "id": 10579346973,
+  "lat": 35.5935296,
+  "lon": 127.7783416
+},
+{
+  "type": "node",
+  "id": 10579346974,
+  "lat": 35.5930921,
+  "lon": 127.7759282
+},
+{
+  "type": "node",
+  "id": 10579346977,
+  "lat": 35.5933642,
+  "lon": 127.7783175
+},
+{
+  "type": "node",
+  "id": 10579346978,
+  "lat": 35.5937861,
+  "lon": 127.7802066
+},
+{
+  "type": "node",
+  "id": 10579346979,
+  "lat": 35.5936439,
+  "lon": 127.7794761
+},
+{
+  "type": "node",
+  "id": 11750688850,
+  "lat": 35.5940236,
+  "lon": 127.7809691
+},
+{
+  "type": "node",
+  "id": 14438128635,
+  "lat": 35.5932160,
+  "lon": 127.7767077
 },
 {
   "type": "node",
@@ -580576,6 +585402,114 @@
 },
 {
   "type": "node",
+  "id": 10579346968,
+  "lat": 35.5939184,
+  "lon": 127.7873136
+},
+{
+  "type": "node",
+  "id": 10579346969,
+  "lat": 35.5939818,
+  "lon": 127.7856866
+},
+{
+  "type": "node",
+  "id": 10579346970,
+  "lat": 35.5940771,
+  "lon": 127.7828784
+},
+{
+  "type": "node",
+  "id": 10579346976,
+  "lat": 35.5940354,
+  "lon": 127.7844511
+},
+{
+  "type": "node",
+  "id": 10579346980,
+  "lat": 35.5939484,
+  "lon": 127.7822960
+},
+{
+  "type": "node",
+  "id": 10579346981,
+  "lat": 35.5939395,
+  "lon": 127.7832958
+},
+{
+  "type": "node",
+  "id": 10579346983,
+  "lat": 35.5938652,
+  "lon": 127.7854926
+},
+{
+  "type": "node",
+  "id": 10579346984,
+  "lat": 35.5938276,
+  "lon": 127.7870388
+},
+{
+  "type": "node",
+  "id": 10579346985,
+  "lat": 35.5938102,
+  "lon": 127.7880934
+},
+{
+  "type": "node",
+  "id": 10579346966,
+  "lat": 35.5938044,
+  "lon": 127.7907730
+},
+{
+  "type": "node",
+  "id": 10579346967,
+  "lat": 35.5938541,
+  "lon": 127.7897293
+},
+{
+  "type": "node",
+  "id": 10579346986,
+  "lat": 35.5937170,
+  "lon": 127.7907656
+},
+{
+  "type": "node",
+  "id": 10579346987,
+  "lat": 35.5935922,
+  "lon": 127.7924169
+},
+{
+  "type": "node",
+  "id": 10579347573,
+  "lat": 35.5937627,
+  "lon": 127.7897190
+},
+{
+  "type": "node",
+  "id": 11750688845,
+  "lat": 35.5936919,
+  "lon": 127.7924259
+},
+{
+  "type": "node",
+  "id": 11750688847,
+  "lat": 35.5936099,
+  "lon": 127.7941547
+},
+{
+  "type": "node",
+  "id": 11750688848,
+  "lat": 35.5934936,
+  "lon": 127.7941724
+},
+{
+  "type": "node",
+  "id": 11750688851,
+  "lat": 35.5938930,
+  "lon": 127.7887063
+},
+{
+  "type": "node",
   "id": 436296775,
   "lat": 35.6028217,
   "lon": 127.7712802
@@ -580627,6 +585561,144 @@
   "id": 686480135,
   "lat": 35.6086755,
   "lon": 127.7690333
+},
+{
+  "type": "node",
+  "id": 10579346965,
+  "lat": 35.5933451,
+  "lon": 127.8013245
+},
+{
+  "type": "node",
+  "id": 10579346988,
+  "lat": 35.5932328,
+  "lon": 127.8011494
+},
+{
+  "type": "node",
+  "id": 10579347574,
+  "lat": 35.5933595,
+  "lon": 127.8011772
+},
+{
+  "type": "node",
+  "id": 11750688849,
+  "lat": 35.5933976,
+  "lon": 127.7958711
+},
+{
+  "type": "node",
+  "id": 13607657934,
+  "lat": 35.5935283,
+  "lon": 127.7959220
+},
+{
+  "type": "node",
+  "id": 14438128634,
+  "lat": 35.5932517,
+  "lon": 127.8005437
+},
+{
+  "type": "node",
+  "id": 10579346960,
+  "lat": 35.5930383,
+  "lon": 127.8070594
+},
+{
+  "type": "node",
+  "id": 10579346962,
+  "lat": 35.5930140,
+  "lon": 127.8062105
+},
+{
+  "type": "node",
+  "id": 10579346963,
+  "lat": 35.5930268,
+  "lon": 127.8052973
+},
+{
+  "type": "node",
+  "id": 10579346964,
+  "lat": 35.5930769,
+  "lon": 127.8044239
+},
+{
+  "type": "node",
+  "id": 10579346989,
+  "lat": 35.5929427,
+  "lon": 127.8040879
+},
+{
+  "type": "node",
+  "id": 10579346990,
+  "lat": 35.5928435,
+  "lon": 127.8054213
+},
+{
+  "type": "node",
+  "id": 10579346991,
+  "lat": 35.5928513,
+  "lon": 127.8069320
+},
+{
+  "type": "node",
+  "id": 10579340239,
+  "lat": 35.5932393,
+  "lon": 127.8093944
+},
+{
+  "type": "node",
+  "id": 10579346959,
+  "lat": 35.5931297,
+  "lon": 127.8084835
+},
+{
+  "type": "node",
+  "id": 10579346993,
+  "lat": 35.5929141,
+  "lon": 127.8086873
+},
+{
+  "type": "node",
+  "id": 10579346995,
+  "lat": 35.5930815,
+  "lon": 127.8107881
+},
+{
+  "type": "node",
+  "id": 10579347575,
+  "lat": 35.5934007,
+  "lon": 127.8104414
+},
+{
+  "type": "node",
+  "id": 10579340240,
+  "lat": 35.5936710,
+  "lon": 127.8168199
+},
+{
+  "type": "node",
+  "id": 10579346953,
+  "lat": 35.5940674,
+  "lon": 127.8203503
+},
+{
+  "type": "node",
+  "id": 10579346996,
+  "lat": 35.5934154,
+  "lon": 127.8168710
+},
+{
+  "type": "node",
+  "id": 10579346997,
+  "lat": 35.5936005,
+  "lon": 127.8186599
+},
+{
+  "type": "node",
+  "id": 10579346998,
+  "lat": 35.5938650,
+  "lon": 127.8206601
 },
 {
   "type": "node",
@@ -581968,6 +587040,102 @@
 },
 {
   "type": "node",
+  "id": 10579346951,
+  "lat": 35.5953469,
+  "lon": 127.8267099
+},
+{
+  "type": "node",
+  "id": 10579346952,
+  "lat": 35.5944433,
+  "lon": 127.8225822
+},
+{
+  "type": "node",
+  "id": 10579346954,
+  "lat": 35.5948581,
+  "lon": 127.8246499
+},
+{
+  "type": "node",
+  "id": 10579346999,
+  "lat": 35.5942088,
+  "lon": 127.8226765
+},
+{
+  "type": "node",
+  "id": 10579347000,
+  "lat": 35.5946716,
+  "lon": 127.8249369
+},
+{
+  "type": "node",
+  "id": 10579347001,
+  "lat": 35.5953063,
+  "lon": 127.8275226
+},
+{
+  "type": "node",
+  "id": 10579346955,
+  "lat": 35.5968503,
+  "lon": 127.8311319
+},
+{
+  "type": "node",
+  "id": 10579347002,
+  "lat": 35.5965684,
+  "lon": 127.8314668
+},
+{
+  "type": "node",
+  "id": 10579347003,
+  "lat": 35.5978085,
+  "lon": 127.8359143
+},
+{
+  "type": "node",
+  "id": 10579347004,
+  "lat": 35.5988104,
+  "lon": 127.8403532
+},
+{
+  "type": "node",
+  "id": 10579347005,
+  "lat": 35.5985952,
+  "lon": 127.8389166
+},
+{
+  "type": "node",
+  "id": 10579347578,
+  "lat": 35.5982805,
+  "lon": 127.8388450
+},
+{
+  "type": "node",
+  "id": 10579347579,
+  "lat": 35.5980757,
+  "lon": 127.8358023
+},
+{
+  "type": "node",
+  "id": 10579347006,
+  "lat": 35.5994991,
+  "lon": 127.8418684
+},
+{
+  "type": "node",
+  "id": 10579346948,
+  "lat": 35.6015627,
+  "lon": 127.8485861
+},
+{
+  "type": "node",
+  "id": 10579347010,
+  "lat": 35.6020994,
+  "lon": 127.8504128
+},
+{
+  "type": "node",
   "id": 436202737,
   "lat": 35.5905677,
   "lon": 127.8672159
@@ -582073,6 +587241,426 @@
   "id": 705714975,
   "lat": 35.5937683,
   "lon": 127.8737572
+},
+{
+  "type": "node",
+  "id": 10579346957,
+  "lat": 35.6030852,
+  "lon": 127.8537011
+},
+{
+  "type": "node",
+  "id": 10579346947,
+  "lat": 35.6045427,
+  "lon": 127.8595385
+},
+{
+  "type": "node",
+  "id": 10579346958,
+  "lat": 35.6039665,
+  "lon": 127.8567921
+},
+{
+  "type": "node",
+  "id": 10579347007,
+  "lat": 35.6035060,
+  "lon": 127.8551246
+},
+{
+  "type": "node",
+  "id": 10579347008,
+  "lat": 35.6043201,
+  "lon": 127.8582871
+},
+{
+  "type": "node",
+  "id": 10579347009,
+  "lat": 35.6032135,
+  "lon": 127.8550051
+},
+{
+  "type": "node",
+  "id": 10579347011,
+  "lat": 35.6038349,
+  "lon": 127.8572168
+},
+{
+  "type": "node",
+  "id": 10579347012,
+  "lat": 35.6041258,
+  "lon": 127.8584527
+},
+{
+  "type": "node",
+  "id": 10579347013,
+  "lat": 35.6043770,
+  "lon": 127.8599000
+},
+{
+  "type": "node",
+  "id": 10579346941,
+  "lat": 35.6049268,
+  "lon": 127.8626315
+},
+{
+  "type": "node",
+  "id": 10579346945,
+  "lat": 35.6050415,
+  "lon": 127.8648648
+},
+{
+  "type": "node",
+  "id": 10579346949,
+  "lat": 35.6048411,
+  "lon": 127.8617262
+},
+{
+  "type": "node",
+  "id": 10579346950,
+  "lat": 35.6050016,
+  "lon": 127.8636867
+},
+{
+  "type": "node",
+  "id": 10579347014,
+  "lat": 35.6046547,
+  "lon": 127.8619002
+},
+{
+  "type": "node",
+  "id": 10579347015,
+  "lat": 35.6048133,
+  "lon": 127.8638841
+},
+{
+  "type": "node",
+  "id": 10579347016,
+  "lat": 35.6048265,
+  "lon": 127.8655754
+},
+{
+  "type": "node",
+  "id": 10579340237,
+  "lat": 35.6042484,
+  "lon": 127.8737908
+},
+{
+  "type": "node",
+  "id": 10579346942,
+  "lat": 35.6050043,
+  "lon": 127.8673085
+},
+{
+  "type": "node",
+  "id": 10579346943,
+  "lat": 35.6047803,
+  "lon": 127.8701436
+},
+{
+  "type": "node",
+  "id": 10579346944,
+  "lat": 35.6045870,
+  "lon": 127.8720031
+},
+{
+  "type": "node",
+  "id": 10579346946,
+  "lat": 35.6044117,
+  "lon": 127.8730462
+},
+{
+  "type": "node",
+  "id": 10579347017,
+  "lat": 35.6048001,
+  "lon": 127.8675268
+},
+{
+  "type": "node",
+  "id": 10579347018,
+  "lat": 35.6046414,
+  "lon": 127.8694457
+},
+{
+  "type": "node",
+  "id": 10579347019,
+  "lat": 35.6044431,
+  "lon": 127.8716898
+},
+{
+  "type": "node",
+  "id": 10579347020,
+  "lat": 35.6042183,
+  "lon": 127.8729908
+},
+{
+  "type": "node",
+  "id": 10579347021,
+  "lat": 35.6040729,
+  "lon": 127.8736250
+},
+{
+  "type": "node",
+  "id": 475029179,
+  "lat": 35.5854141,
+  "lon": 127.8991480
+},
+{
+  "type": "node",
+  "id": 475029213,
+  "lat": 35.5852143,
+  "lon": 127.8989390
+},
+{
+  "type": "node",
+  "id": 10579347588,
+  "lat": 35.5865345,
+  "lon": 127.8974022
+},
+{
+  "type": "node",
+  "id": 14438128630,
+  "lat": 35.5860432,
+  "lon": 127.8979741
+},
+{
+  "type": "node",
+  "id": 475029192,
+  "lat": 35.5759488,
+  "lon": 127.9194119
+},
+{
+  "type": "node",
+  "id": 475029230,
+  "lat": 35.5758200,
+  "lon": 127.9193291
+},
+{
+  "type": "node",
+  "id": 475029194,
+  "lat": 35.5755041,
+  "lon": 127.9211808
+},
+{
+  "type": "node",
+  "id": 475029195,
+  "lat": 35.5749034,
+  "lon": 127.9236105
+},
+{
+  "type": "node",
+  "id": 475029196,
+  "lat": 35.5748207,
+  "lon": 127.9239531
+},
+{
+  "type": "node",
+  "id": 475029245,
+  "lat": 35.5745164,
+  "lon": 127.9252600
+},
+{
+  "type": "node",
+  "id": 475029246,
+  "lat": 35.5744193,
+  "lon": 127.9256768
+},
+{
+  "type": "node",
+  "id": 475029247,
+  "lat": 35.5743100,
+  "lon": 127.9256519
+},
+{
+  "type": "node",
+  "id": 475029248,
+  "lat": 35.5744074,
+  "lon": 127.9252293
+},
+{
+  "type": "node",
+  "id": 475029249,
+  "lat": 35.5752703,
+  "lon": 127.9220855
+},
+{
+  "type": "node",
+  "id": 475029282,
+  "lat": 35.5746571,
+  "lon": 127.9246555
+},
+{
+  "type": "node",
+  "id": 475029313,
+  "lat": 35.5747222,
+  "lon": 127.9239439
+},
+{
+  "type": "node",
+  "id": 14438128623,
+  "lat": 35.5748185,
+  "lon": 127.9235168
+},
+{
+  "type": "node",
+  "id": 14441682316,
+  "lat": 35.5750996,
+  "lon": 127.9223414
+},
+{
+  "type": "node",
+  "id": 14441682317,
+  "lat": 35.5751987,
+  "lon": 127.9223833
+},
+{
+  "type": "node",
+  "id": 475029181,
+  "lat": 35.5820865,
+  "lon": 127.9037191
+},
+{
+  "type": "node",
+  "id": 475029183,
+  "lat": 35.5809382,
+  "lon": 127.9058545
+},
+{
+  "type": "node",
+  "id": 475029216,
+  "lat": 35.5824244,
+  "lon": 127.9026768
+},
+{
+  "type": "node",
+  "id": 475029217,
+  "lat": 35.5816024,
+  "lon": 127.9040390
+},
+{
+  "type": "node",
+  "id": 475029218,
+  "lat": 35.5809171,
+  "lon": 127.9053066
+},
+{
+  "type": "node",
+  "id": 475029219,
+  "lat": 35.5803420,
+  "lon": 127.9064696
+},
+{
+  "type": "node",
+  "id": 475029184,
+  "lat": 35.5801691,
+  "lon": 127.9074905
+},
+{
+  "type": "node",
+  "id": 475029186,
+  "lat": 35.5794617,
+  "lon": 127.9091071
+},
+{
+  "type": "node",
+  "id": 475029187,
+  "lat": 35.5788193,
+  "lon": 127.9106496
+},
+{
+  "type": "node",
+  "id": 475029188,
+  "lat": 35.5779470,
+  "lon": 127.9128960
+},
+{
+  "type": "node",
+  "id": 475029220,
+  "lat": 35.5797906,
+  "lon": 127.9076557
+},
+{
+  "type": "node",
+  "id": 475029221,
+  "lat": 35.5792437,
+  "lon": 127.9088308
+},
+{
+  "type": "node",
+  "id": 475029222,
+  "lat": 35.5787684,
+  "lon": 127.9099907
+},
+{
+  "type": "node",
+  "id": 475029223,
+  "lat": 35.5783434,
+  "lon": 127.9110437
+},
+{
+  "type": "node",
+  "id": 475029225,
+  "lat": 35.5779678,
+  "lon": 127.9120352
+},
+{
+  "type": "node",
+  "id": 475029227,
+  "lat": 35.5776458,
+  "lon": 127.9128886
+},
+{
+  "type": "node",
+  "id": 475029180,
+  "lat": 35.5833823,
+  "lon": 127.9016891
+},
+{
+  "type": "node",
+  "id": 475029215,
+  "lat": 35.5834912,
+  "lon": 127.9011305
+},
+{
+  "type": "node",
+  "id": 475029189,
+  "lat": 35.5772999,
+  "lon": 127.9149670
+},
+{
+  "type": "node",
+  "id": 475029190,
+  "lat": 35.5769019,
+  "lon": 127.9162209
+},
+{
+  "type": "node",
+  "id": 475029191,
+  "lat": 35.5764905,
+  "lon": 127.9175628
+},
+{
+  "type": "node",
+  "id": 475029228,
+  "lat": 35.5770867,
+  "lon": 127.9146558
+},
+{
+  "type": "node",
+  "id": 475029229,
+  "lat": 35.5765742,
+  "lon": 127.9162094
+},
+{
+  "type": "node",
+  "id": 11750688843,
+  "lat": 35.5768491,
+  "lon": 127.9164157
+},
+{
+  "type": "node",
+  "id": 14438128629,
+  "lat": 35.5775788,
+  "lon": 127.9140744
 },
 {
   "type": "node",
@@ -582238,15 +587826,255 @@
 },
 {
   "type": "node",
+  "id": 10579340228,
+  "lat": 35.6009234,
+  "lon": 127.8803146
+},
+{
+  "type": "node",
+  "id": 10579340230,
+  "lat": 35.6016602,
+  "lon": 127.8793076
+},
+{
+  "type": "node",
+  "id": 10579340231,
+  "lat": 35.6022768,
+  "lon": 127.8782811
+},
+{
+  "type": "node",
+  "id": 10579347024,
+  "lat": 35.6023775,
+  "lon": 127.8774829
+},
+{
+  "type": "node",
+  "id": 10579347025,
+  "lat": 35.6020895,
+  "lon": 127.8779516
+},
+{
+  "type": "node",
+  "id": 10579347026,
+  "lat": 35.6018277,
+  "lon": 127.8783627
+},
+{
+  "type": "node",
+  "id": 10579347027,
+  "lat": 35.6015879,
+  "lon": 127.8787838
+},
+{
+  "type": "node",
+  "id": 10579347028,
+  "lat": 35.6007720,
+  "lon": 127.8800618
+},
+{
+  "type": "node",
+  "id": 13607657942,
+  "lat": 35.6013452,
+  "lon": 127.8792202
+},
+{
+  "type": "node",
+  "id": 13607657943,
+  "lat": 35.6019464,
+  "lon": 127.8787585
+},
+{
+  "type": "node",
   "id": 13607657972,
   "lat": 35.5984395,
   "lon": 127.8776729
 },
 {
   "type": "node",
+  "id": 14438128632,
+  "lat": 35.6011669,
+  "lon": 127.8799818
+},
+{
+  "type": "node",
+  "id": 10579347030,
+  "lat": 35.5962334,
+  "lon": 127.8858784
+},
+{
+  "type": "node",
+  "id": 10579347585,
+  "lat": 35.5981514,
+  "lon": 127.8837565
+},
+{
+  "type": "node",
+  "id": 10579347586,
+  "lat": 35.5978713,
+  "lon": 127.8834719
+},
+{
+  "type": "node",
+  "id": 10579347587,
+  "lat": 35.5962804,
+  "lon": 127.8862303
+},
+{
+  "type": "node",
+  "id": 13607657967,
+  "lat": 35.5980161,
+  "lon": 127.8833017
+},
+{
+  "type": "node",
+  "id": 13607665809,
+  "lat": 35.5988881,
+  "lon": 127.8828653
+},
+{
+  "type": "node",
+  "id": 14438128631,
+  "lat": 35.6002400,
+  "lon": 127.8806873
+},
+{
+  "type": "node",
+  "id": 14441682319,
+  "lat": 35.5987031,
+  "lon": 127.8830855
+},
+{
+  "type": "node",
+  "id": 14441682320,
+  "lat": 35.5988682,
+  "lon": 127.8828890
+},
+{
+  "type": "node",
+  "id": 14441682321,
+  "lat": 35.5985185,
+  "lon": 127.8827591
+},
+{
+  "type": "node",
+  "id": 14441682322,
+  "lat": 35.5986763,
+  "lon": 127.8825874
+},
+{
+  "type": "node",
+  "id": 10579347029,
+  "lat": 35.5944354,
+  "lon": 127.8885479
+},
+{
+  "type": "node",
+  "id": 10579347031,
+  "lat": 35.5937078,
+  "lon": 127.8890332
+},
+{
+  "type": "node",
+  "id": 10579347032,
+  "lat": 35.5902034,
+  "lon": 127.8931312
+},
+{
+  "type": "node",
   "id": 436202717,
   "lat": 35.6026726,
   "lon": 127.8803218
+},
+{
+  "type": "node",
+  "id": 10579340232,
+  "lat": 35.6025835,
+  "lon": 127.8777543
+},
+{
+  "type": "node",
+  "id": 10579340233,
+  "lat": 35.6030996,
+  "lon": 127.8767861
+},
+{
+  "type": "node",
+  "id": 10579340234,
+  "lat": 35.6033133,
+  "lon": 127.8762946
+},
+{
+  "type": "node",
+  "id": 10579340235,
+  "lat": 35.6036431,
+  "lon": 127.8754323
+},
+{
+  "type": "node",
+  "id": 10579340236,
+  "lat": 35.6041231,
+  "lon": 127.8741898
+},
+{
+  "type": "node",
+  "id": 10579340238,
+  "lat": 35.6028480,
+  "lon": 127.8772428
+},
+{
+  "type": "node",
+  "id": 10579347022,
+  "lat": 35.6034955,
+  "lon": 127.8750831
+},
+{
+  "type": "node",
+  "id": 10579347023,
+  "lat": 35.6029605,
+  "lon": 127.8762409
+},
+{
+  "type": "node",
+  "id": 13607657941,
+  "lat": 35.6025696,
+  "lon": 127.8771044
+},
+{
+  "type": "node",
+  "id": 13607657945,
+  "lat": 35.6027604,
+  "lon": 127.8767292
+},
+{
+  "type": "node",
+  "id": 13607657955,
+  "lat": 35.6030119,
+  "lon": 127.8769454
+},
+{
+  "type": "node",
+  "id": 13607665818,
+  "lat": 35.6028572,
+  "lon": 127.8764929
+},
+{
+  "type": "node",
+  "id": 14438128633,
+  "lat": 35.6039380,
+  "lon": 127.8739657
+},
+{
+  "type": "node",
+  "id": 14441682324,
+  "lat": 35.6032585,
+  "lon": 127.8755960
+},
+{
+  "type": "node",
+  "id": 14441682327,
+  "lat": 35.6033786,
+  "lon": 127.8761254
 },
 {
   "type": "node",
@@ -584392,6 +590220,792 @@
 },
 {
   "type": "node",
+  "id": 7192558731,
+  "lat": 35.5376811,
+  "lon": 127.9784919
+},
+{
+  "type": "node",
+  "id": 11750688809,
+  "lat": 35.5377352,
+  "lon": 127.9780243
+},
+{
+  "type": "node",
+  "id": 11750688810,
+  "lat": 35.5415040,
+  "lon": 127.9758195
+},
+{
+  "type": "node",
+  "id": 11750688811,
+  "lat": 35.5411382,
+  "lon": 127.9756020
+},
+{
+  "type": "node",
+  "id": 13607584752,
+  "lat": 35.5392269,
+  "lon": 127.9773198
+},
+{
+  "type": "node",
+  "id": 13607584753,
+  "lat": 35.5391028,
+  "lon": 127.9769759
+},
+{
+  "type": "node",
+  "id": 13607584755,
+  "lat": 35.5398085,
+  "lon": 127.9764776
+},
+{
+  "type": "node",
+  "id": 13607584756,
+  "lat": 35.5394533,
+  "lon": 127.9767239
+},
+{
+  "type": "node",
+  "id": 13607584757,
+  "lat": 35.5395773,
+  "lon": 127.9770662
+},
+{
+  "type": "node",
+  "id": 14441682294,
+  "lat": 35.5386869,
+  "lon": 127.9772947
+},
+{
+  "type": "node",
+  "id": 14441682295,
+  "lat": 35.5387894,
+  "lon": 127.9776515
+},
+{
+  "type": "node",
+  "id": 14441682296,
+  "lat": 35.5406127,
+  "lon": 127.9759618
+},
+{
+  "type": "node",
+  "id": 14441682297,
+  "lat": 35.5407333,
+  "lon": 127.9763182
+},
+{
+  "type": "node",
+  "id": 7192558732,
+  "lat": 35.5481535,
+  "lon": 127.9711553
+},
+{
+  "type": "node",
+  "id": 11750688841,
+  "lat": 35.5559089,
+  "lon": 127.9646092
+},
+{
+  "type": "node",
+  "id": 11750688826,
+  "lat": 35.5627656,
+  "lon": 127.9577766
+},
+{
+  "type": "node",
+  "id": 11750688834,
+  "lat": 35.5629075,
+  "lon": 127.9568946
+},
+{
+  "type": "node",
+  "id": 11750688835,
+  "lat": 35.5625290,
+  "lon": 127.9575499
+},
+{
+  "type": "node",
+  "id": 11750688836,
+  "lat": 35.5617880,
+  "lon": 127.9586901
+},
+{
+  "type": "node",
+  "id": 7192558733,
+  "lat": 35.5605776,
+  "lon": 127.9608352
+},
+{
+  "type": "node",
+  "id": 11750688827,
+  "lat": 35.5617902,
+  "lon": 127.9592165
+},
+{
+  "type": "node",
+  "id": 11750688828,
+  "lat": 35.5591760,
+  "lon": 127.9623233
+},
+{
+  "type": "node",
+  "id": 11750688831,
+  "lat": 35.5566325,
+  "lon": 127.9646750
+},
+{
+  "type": "node",
+  "id": 11750688837,
+  "lat": 35.5610364,
+  "lon": 127.9597517
+},
+{
+  "type": "node",
+  "id": 11750688838,
+  "lat": 35.5601088,
+  "lon": 127.9608592
+},
+{
+  "type": "node",
+  "id": 11750688839,
+  "lat": 35.5589893,
+  "lon": 127.9619798
+},
+{
+  "type": "node",
+  "id": 11750688840,
+  "lat": 35.5577906,
+  "lon": 127.9630544
+},
+{
+  "type": "node",
+  "id": 11750688830,
+  "lat": 35.5528228,
+  "lon": 127.9677530
+},
+{
+  "type": "node",
+  "id": 11750688842,
+  "lat": 35.5514883,
+  "lon": 127.9680459
+},
+{
+  "type": "node",
+  "id": 10579350805,
+  "lat": 35.5237122,
+  "lon": 128.0035940
+},
+{
+  "type": "node",
+  "id": 11750688769,
+  "lat": 35.5233751,
+  "lon": 128.0045997
+},
+{
+  "type": "node",
+  "id": 13607584669,
+  "lat": 35.5232279,
+  "lon": 128.0044190
+},
+{
+  "type": "node",
+  "id": 7192558729,
+  "lat": 35.5270903,
+  "lon": 127.9914279
+},
+{
+  "type": "node",
+  "id": 7192558730,
+  "lat": 35.5286863,
+  "lon": 127.9876984
+},
+{
+  "type": "node",
+  "id": 11750688793,
+  "lat": 35.5282506,
+  "lon": 127.9885548
+},
+{
+  "type": "node",
+  "id": 11750688794,
+  "lat": 35.5275102,
+  "lon": 127.9902296
+},
+{
+  "type": "node",
+  "id": 11750688795,
+  "lat": 35.5285606,
+  "lon": 127.9874530
+},
+{
+  "type": "node",
+  "id": 11750688796,
+  "lat": 35.5281002,
+  "lon": 127.9883514
+},
+{
+  "type": "node",
+  "id": 11750688797,
+  "lat": 35.5273597,
+  "lon": 127.9900262
+},
+{
+  "type": "node",
+  "id": 11750688798,
+  "lat": 35.5269398,
+  "lon": 127.9912245
+},
+{
+  "type": "node",
+  "id": 11750688799,
+  "lat": 35.5291604,
+  "lon": 127.9869059
+},
+{
+  "type": "node",
+  "id": 11750688800,
+  "lat": 35.5301856,
+  "lon": 127.9855082
+},
+{
+  "type": "node",
+  "id": 11750688804,
+  "lat": 35.5290016,
+  "lon": 127.9866945
+},
+{
+  "type": "node",
+  "id": 11750688805,
+  "lat": 35.5300268,
+  "lon": 127.9852968
+},
+{
+  "type": "node",
+  "id": 12198309185,
+  "lat": 35.5271656,
+  "lon": 127.9912131
+},
+{
+  "type": "node",
+  "id": 14441682292,
+  "lat": 35.5283325,
+  "lon": 127.9878653
+},
+{
+  "type": "node",
+  "id": 14441682293,
+  "lat": 35.5284964,
+  "lon": 127.9880626
+},
+{
+  "type": "node",
+  "id": 11750688801,
+  "lat": 35.5316307,
+  "lon": 127.9838671
+},
+{
+  "type": "node",
+  "id": 11750688802,
+  "lat": 35.5366990,
+  "lon": 127.9793085
+},
+{
+  "type": "node",
+  "id": 11750688803,
+  "lat": 35.5338685,
+  "lon": 127.9817568
+},
+{
+  "type": "node",
+  "id": 11750688806,
+  "lat": 35.5314719,
+  "lon": 127.9836557
+},
+{
+  "type": "node",
+  "id": 11750688807,
+  "lat": 35.5337097,
+  "lon": 127.9815454
+},
+{
+  "type": "node",
+  "id": 11750688808,
+  "lat": 35.5365402,
+  "lon": 127.9790971
+},
+{
+  "type": "node",
+  "id": 7192558726,
+  "lat": 35.5264288,
+  "lon": 127.9934232
+},
+{
+  "type": "node",
+  "id": 10579350802,
+  "lat": 35.5263159,
+  "lon": 127.9933400
+},
+{
+  "type": "node",
+  "id": 10581567206,
+  "lat": 35.5254500,
+  "lon": 127.9980344
+},
+{
+  "type": "node",
+  "id": 11750678764,
+  "lat": 35.5256216,
+  "lon": 127.9979649
+},
+{
+  "type": "node",
+  "id": 11750688792,
+  "lat": 35.5257404,
+  "lon": 127.9966483
+},
+{
+  "type": "node",
+  "id": 12198309186,
+  "lat": 35.5257014,
+  "lon": 127.9968347
+},
+{
+  "type": "node",
+  "id": 12198309187,
+  "lat": 35.5258424,
+  "lon": 127.9968086
+},
+{
+  "type": "node",
+  "id": 12198309188,
+  "lat": 35.5256077,
+  "lon": 127.9980185
+},
+{
+  "type": "node",
+  "id": 12198309189,
+  "lat": 35.5254382,
+  "lon": 127.9980795
+},
+{
+  "type": "node",
+  "id": 10579350803,
+  "lat": 35.5251184,
+  "lon": 127.9992996
+},
+{
+  "type": "node",
+  "id": 10579350804,
+  "lat": 35.5248273,
+  "lon": 128.0006784
+},
+{
+  "type": "node",
+  "id": 10579371804,
+  "lat": 35.5249297,
+  "lon": 128.0007674
+},
+{
+  "type": "node",
+  "id": 11750678765,
+  "lat": 35.5247814,
+  "lon": 128.0013786
+},
+{
+  "type": "node",
+  "id": 11750678766,
+  "lat": 35.5238784,
+  "lon": 128.0036637
+},
+{
+  "type": "node",
+  "id": 11750688787,
+  "lat": 35.5245821,
+  "lon": 128.0015378
+},
+{
+  "type": "node",
+  "id": 11750688788,
+  "lat": 35.5241764,
+  "lon": 128.0025907
+},
+{
+  "type": "node",
+  "id": 13607584690,
+  "lat": 35.5243039,
+  "lon": 128.0027143
+},
+{
+  "type": "node",
+  "id": 10579350810,
+  "lat": 35.5167933,
+  "lon": 128.0113506
+},
+{
+  "type": "node",
+  "id": 10579371799,
+  "lat": 35.5169023,
+  "lon": 128.0115075
+},
+{
+  "type": "node",
+  "id": 13607584726,
+  "lat": 35.5161769,
+  "lon": 128.0122852
+},
+{
+  "type": "node",
+  "id": 10579350806,
+  "lat": 35.5210977,
+  "lon": 128.0071509
+},
+{
+  "type": "node",
+  "id": 10579350807,
+  "lat": 35.5198317,
+  "lon": 128.0083324
+},
+{
+  "type": "node",
+  "id": 10579350808,
+  "lat": 35.5186272,
+  "lon": 128.0093648
+},
+{
+  "type": "node",
+  "id": 10579350809,
+  "lat": 35.5172623,
+  "lon": 128.0107442
+},
+{
+  "type": "node",
+  "id": 10579371800,
+  "lat": 35.5173347,
+  "lon": 128.0108725
+},
+{
+  "type": "node",
+  "id": 10579371801,
+  "lat": 35.5175515,
+  "lon": 128.0106254
+},
+{
+  "type": "node",
+  "id": 10579371802,
+  "lat": 35.5186831,
+  "lon": 128.0095243
+},
+{
+  "type": "node",
+  "id": 11750678767,
+  "lat": 35.5220532,
+  "lon": 128.0065127
+},
+{
+  "type": "node",
+  "id": 11750688783,
+  "lat": 35.5179389,
+  "lon": 128.0100441
+},
+{
+  "type": "node",
+  "id": 11750688786,
+  "lat": 35.5219034,
+  "lon": 128.0063330
+},
+{
+  "type": "node",
+  "id": 13607584622,
+  "lat": 35.5174795,
+  "lon": 128.0104995
+},
+{
+  "type": "node",
+  "id": 13607584688,
+  "lat": 35.5215765,
+  "lon": 128.0066886
+},
+{
+  "type": "node",
+  "id": 13607584689,
+  "lat": 35.5217564,
+  "lon": 128.0068610
+},
+{
+  "type": "node",
+  "id": 475029197,
+  "lat": 35.5739101,
+  "lon": 127.9278638
+},
+{
+  "type": "node",
+  "id": 475029198,
+  "lat": 35.5730154,
+  "lon": 127.9306719
+},
+{
+  "type": "node",
+  "id": 475029233,
+  "lat": 35.5740588,
+  "lon": 127.9267418
+},
+{
+  "type": "node",
+  "id": 475029234,
+  "lat": 35.5728681,
+  "lon": 127.9306422
+},
+{
+  "type": "node",
+  "id": 475029235,
+  "lat": 35.5723732,
+  "lon": 127.9323821
+},
+{
+  "type": "node",
+  "id": 475029334,
+  "lat": 35.5737959,
+  "lon": 127.9277235
+},
+{
+  "type": "node",
+  "id": 475029338,
+  "lat": 35.5741666,
+  "lon": 127.9262741
+},
+{
+  "type": "node",
+  "id": 11750688825,
+  "lat": 35.5726180,
+  "lon": 127.9320655
+},
+{
+  "type": "node",
+  "id": 14441682298,
+  "lat": 35.5742132,
+  "lon": 127.9265619
+},
+{
+  "type": "node",
+  "id": 475029200,
+  "lat": 35.5720881,
+  "lon": 127.9340096
+},
+{
+  "type": "node",
+  "id": 475029202,
+  "lat": 35.5717741,
+  "lon": 127.9351262
+},
+{
+  "type": "node",
+  "id": 475029204,
+  "lat": 35.5713741,
+  "lon": 127.9364741
+},
+{
+  "type": "node",
+  "id": 475029236,
+  "lat": 35.5719076,
+  "lon": 127.9341377
+},
+{
+  "type": "node",
+  "id": 475029238,
+  "lat": 35.5710759,
+  "lon": 127.9368298
+},
+{
+  "type": "node",
+  "id": 475029402,
+  "lat": 35.5715346,
+  "lon": 127.9353854
+},
+{
+  "type": "node",
+  "id": 11750688812,
+  "lat": 35.5705464,
+  "lon": 127.9383525
+},
+{
+  "type": "node",
+  "id": 11750688824,
+  "lat": 35.5707062,
+  "lon": 127.9384647
+},
+{
+  "type": "node",
+  "id": 475029206,
+  "lat": 35.5692336,
+  "lon": 127.9415059
+},
+{
+  "type": "node",
+  "id": 475029207,
+  "lat": 35.5690756,
+  "lon": 127.9418361
+},
+{
+  "type": "node",
+  "id": 475029208,
+  "lat": 35.5684982,
+  "lon": 127.9433859
+},
+{
+  "type": "node",
+  "id": 475029239,
+  "lat": 35.5694940,
+  "lon": 127.9407144
+},
+{
+  "type": "node",
+  "id": 475029240,
+  "lat": 35.5689225,
+  "lon": 127.9417757
+},
+{
+  "type": "node",
+  "id": 475029241,
+  "lat": 35.5677189,
+  "lon": 127.9455403
+},
+{
+  "type": "node",
+  "id": 475029404,
+  "lat": 35.5691248,
+  "lon": 127.9413533
+},
+{
+  "type": "node",
+  "id": 11750688814,
+  "lat": 35.5686202,
+  "lon": 127.9425297
+},
+{
+  "type": "node",
+  "id": 11750688815,
+  "lat": 35.5683686,
+  "lon": 127.9432042
+},
+{
+  "type": "node",
+  "id": 11750688816,
+  "lat": 35.5680066,
+  "lon": 127.9444634
+},
+{
+  "type": "node",
+  "id": 11750688818,
+  "lat": 35.5678991,
+  "lon": 127.9454586
+},
+{
+  "type": "node",
+  "id": 11750688823,
+  "lat": 35.5688138,
+  "lon": 127.9424917
+},
+{
+  "type": "node",
+  "id": 475029209,
+  "lat": 35.5672404,
+  "lon": 127.9476069
+},
+{
+  "type": "node",
+  "id": 475029210,
+  "lat": 35.5668800,
+  "lon": 127.9485780
+},
+{
+  "type": "node",
+  "id": 475029242,
+  "lat": 35.5670662,
+  "lon": 127.9475946
+},
+{
+  "type": "node",
+  "id": 11750688817,
+  "lat": 35.5657962,
+  "lon": 127.9513771
+},
+{
+  "type": "node",
+  "id": 11750688819,
+  "lat": 35.5675635,
+  "lon": 127.9466492
+},
+{
+  "type": "node",
+  "id": 11750688820,
+  "lat": 35.5666909,
+  "lon": 127.9486112
+},
+{
+  "type": "node",
+  "id": 11750688821,
+  "lat": 35.5662973,
+  "lon": 127.9496452
+},
+{
+  "type": "node",
+  "id": 11750688822,
+  "lat": 35.5656867,
+  "lon": 127.9510977
+},
+{
+  "type": "node",
+  "id": 475029205,
+  "lat": 35.5701000,
+  "lon": 127.9398770
+},
+{
+  "type": "node",
+  "id": 11750688813,
+  "lat": 35.5700294,
+  "lon": 127.9396672
+},
+{
+  "type": "node",
+  "id": 475029211,
+  "lat": 35.5648247,
+  "lon": 127.9536268
+},
+{
+  "type": "node",
+  "id": 475029244,
+  "lat": 35.5646589,
+  "lon": 127.9533975
+},
+{
+  "type": "node",
+  "id": 7192558734,
+  "lat": 35.5642911,
+  "lon": 127.9547843
+},
+{
+  "type": "node",
+  "id": 11750688829,
+  "lat": 35.5634678,
+  "lon": 127.9564691
+},
+{
+  "type": "node",
+  "id": 11750688832,
+  "lat": 35.5641496,
+  "lon": 127.9545159
+},
+{
+  "type": "node",
+  "id": 11750688833,
+  "lat": 35.5635685,
+  "lon": 127.9556495
+},
+{
+  "type": "node",
   "id": 436202638,
   "lat": 35.6601887,
   "lon": 127.9267019
@@ -584509,6 +591123,768 @@
   "id": 8096384742,
   "lat": 35.6669815,
   "lon": 127.9280505
+},
+{
+  "type": "node",
+  "id": 10579371675,
+  "lat": 35.5067637,
+  "lon": 128.1869801
+},
+{
+  "type": "node",
+  "id": 10579371676,
+  "lat": 35.5068417,
+  "lon": 128.1883766
+},
+{
+  "type": "node",
+  "id": 10579371726,
+  "lat": 35.5069789,
+  "lon": 128.1883298
+},
+{
+  "type": "node",
+  "id": 13607584355,
+  "lat": 35.5066929,
+  "lon": 128.1861858
+},
+{
+  "type": "node",
+  "id": 13607584376,
+  "lat": 35.5069493,
+  "lon": 128.1876985
+},
+{
+  "type": "node",
+  "id": 10579371677,
+  "lat": 35.5068237,
+  "lon": 128.1905166
+},
+{
+  "type": "node",
+  "id": 10579371678,
+  "lat": 35.5065040,
+  "lon": 128.1931277
+},
+{
+  "type": "node",
+  "id": 10579371679,
+  "lat": 35.5060634,
+  "lon": 128.1947334
+},
+{
+  "type": "node",
+  "id": 10579371683,
+  "lat": 35.5063448,
+  "lon": 128.1938366
+},
+{
+  "type": "node",
+  "id": 10579371684,
+  "lat": 35.5066938,
+  "lon": 128.1916192
+},
+{
+  "type": "node",
+  "id": 10579371685,
+  "lat": 35.5068595,
+  "lon": 128.1892872
+},
+{
+  "type": "node",
+  "id": 10579371720,
+  "lat": 35.5063132,
+  "lon": 128.1942948
+},
+{
+  "type": "node",
+  "id": 10579371721,
+  "lat": 35.5065251,
+  "lon": 128.1934681
+},
+{
+  "type": "node",
+  "id": 10579371722,
+  "lat": 35.5066760,
+  "lon": 128.1926734
+},
+{
+  "type": "node",
+  "id": 10579371723,
+  "lat": 35.5068255,
+  "lon": 128.1916350
+},
+{
+  "type": "node",
+  "id": 10579371724,
+  "lat": 35.5069501,
+  "lon": 128.1905318
+},
+{
+  "type": "node",
+  "id": 10579371725,
+  "lat": 35.5070085,
+  "lon": 128.1893046
+},
+{
+  "type": "node",
+  "id": 10579371680,
+  "lat": 35.5049257,
+  "lon": 128.1974311
+},
+{
+  "type": "node",
+  "id": 10579371681,
+  "lat": 35.5056240,
+  "lon": 128.1959458
+},
+{
+  "type": "node",
+  "id": 10579371717,
+  "lat": 35.5043744,
+  "lon": 128.1993177
+},
+{
+  "type": "node",
+  "id": 10579371718,
+  "lat": 35.5052272,
+  "lon": 128.1973217
+},
+{
+  "type": "node",
+  "id": 10579371719,
+  "lat": 35.5057343,
+  "lon": 128.1960617
+},
+{
+  "type": "node",
+  "id": 10581567246,
+  "lat": 35.5050073,
+  "lon": 128.1972327
+},
+{
+  "type": "node",
+  "id": 14438128619,
+  "lat": 35.5052670,
+  "lon": 128.1966907
+},
+{
+  "type": "node",
+  "id": 10579371688,
+  "lat": 35.5015008,
+  "lon": 128.2053629
+},
+{
+  "type": "node",
+  "id": 10579371689,
+  "lat": 35.5008324,
+  "lon": 128.2070475
+},
+{
+  "type": "node",
+  "id": 10579371714,
+  "lat": 35.5009169,
+  "lon": 128.2076562
+},
+{
+  "type": "node",
+  "id": 10579371715,
+  "lat": 35.5014010,
+  "lon": 128.2063396
+},
+{
+  "type": "node",
+  "id": 10579371716,
+  "lat": 35.5020464,
+  "lon": 128.2047398
+},
+{
+  "type": "node",
+  "id": 10579371690,
+  "lat": 35.5002561,
+  "lon": 128.2090153
+},
+{
+  "type": "node",
+  "id": 10579371691,
+  "lat": 35.5000274,
+  "lon": 128.2106444
+},
+{
+  "type": "node",
+  "id": 10579371692,
+  "lat": 35.4997228,
+  "lon": 128.2132350
+},
+{
+  "type": "node",
+  "id": 10579371694,
+  "lat": 35.4996728,
+  "lon": 128.2143476
+},
+{
+  "type": "node",
+  "id": 10579371708,
+  "lat": 35.4999486,
+  "lon": 128.2143506
+},
+{
+  "type": "node",
+  "id": 10579371709,
+  "lat": 35.5000409,
+  "lon": 128.2130528
+},
+{
+  "type": "node",
+  "id": 10579371712,
+  "lat": 35.5003420,
+  "lon": 128.2107015
+},
+{
+  "type": "node",
+  "id": 10579371713,
+  "lat": 35.5005583,
+  "lon": 128.2090600
+},
+{
+  "type": "node",
+  "id": 10581567240,
+  "lat": 35.4999587,
+  "lon": 128.2144745
+},
+{
+  "type": "node",
+  "id": 10581567242,
+  "lat": 35.5002974,
+  "lon": 128.2110665
+},
+{
+  "type": "node",
+  "id": 10581567243,
+  "lat": 35.4999676,
+  "lon": 128.2111134
+},
+{
+  "type": "node",
+  "id": 14438128618,
+  "lat": 35.4999909,
+  "lon": 128.2137553
+},
+{
+  "type": "node",
+  "id": 10579371695,
+  "lat": 35.4998453,
+  "lon": 128.2164986
+},
+{
+  "type": "node",
+  "id": 10579371696,
+  "lat": 35.4999557,
+  "lon": 128.2182979
+},
+{
+  "type": "node",
+  "id": 10579371697,
+  "lat": 35.5001162,
+  "lon": 128.2193701
+},
+{
+  "type": "node",
+  "id": 10579371698,
+  "lat": 35.5002323,
+  "lon": 128.2198690
+},
+{
+  "type": "node",
+  "id": 10579371704,
+  "lat": 35.5004404,
+  "lon": 128.2196117
+},
+{
+  "type": "node",
+  "id": 10579371705,
+  "lat": 35.5002898,
+  "lon": 128.2190363
+},
+{
+  "type": "node",
+  "id": 10579371706,
+  "lat": 35.5001794,
+  "lon": 128.2180257
+},
+{
+  "type": "node",
+  "id": 10579371707,
+  "lat": 35.5000991,
+  "lon": 128.2166700
+},
+{
+  "type": "node",
+  "id": 10581567236,
+  "lat": 35.5003667,
+  "lon": 128.2194118
+},
+{
+  "type": "node",
+  "id": 10581567237,
+  "lat": 35.5001344,
+  "lon": 128.2194481
+},
+{
+  "type": "node",
+  "id": 7192558696,
+  "lat": 35.5009790,
+  "lon": 128.2225425
+},
+{
+  "type": "node",
+  "id": 10579371701,
+  "lat": 35.5012875,
+  "lon": 128.2224340
+},
+{
+  "type": "node",
+  "id": 10727229418,
+  "lat": 35.5016952,
+  "lon": 128.2238591
+},
+{
+  "type": "node",
+  "id": 10727229419,
+  "lat": 35.5014120,
+  "lon": 128.2240399
+},
+{
+  "type": "node",
+  "id": 13607584312,
+  "lat": 35.5027209,
+  "lon": 128.2268186
+},
+{
+  "type": "node",
+  "id": 13607584313,
+  "lat": 35.5024337,
+  "lon": 128.2269357
+},
+{
+  "type": "node",
+  "id": 13607584307,
+  "lat": 35.5038388,
+  "lon": 128.2309182
+},
+{
+  "type": "node",
+  "id": 13607584310,
+  "lat": 35.5039656,
+  "lon": 128.2313495
+},
+{
+  "type": "node",
+  "id": 7192558694,
+  "lat": 35.5041843,
+  "lon": 128.2322243
+},
+{
+  "type": "node",
+  "id": 10727214130,
+  "lat": 35.5041560,
+  "lon": 128.2309593
+},
+{
+  "type": "node",
+  "id": 10727214132,
+  "lat": 35.5044949,
+  "lon": 128.2322291
+},
+{
+  "type": "node",
+  "id": 13607515598,
+  "lat": 35.5044688,
+  "lon": 128.2320876
+},
+{
+  "type": "node",
+  "id": 13607515599,
+  "lat": 35.5043316,
+  "lon": 128.2315335
+},
+{
+  "type": "node",
+  "id": 13607584309,
+  "lat": 35.5041475,
+  "lon": 128.2320839
+},
+{
+  "type": "node",
+  "id": 7192558693,
+  "lat": 35.5049870,
+  "lon": 128.2391597
+},
+{
+  "type": "node",
+  "id": 10727214133,
+  "lat": 35.5049937,
+  "lon": 128.2354071
+},
+{
+  "type": "node",
+  "id": 10727214135,
+  "lat": 35.5052465,
+  "lon": 128.2391293
+},
+{
+  "type": "node",
+  "id": 13607584311,
+  "lat": 35.5047340,
+  "lon": 128.2354925
+},
+{
+  "type": "node",
+  "id": 7192558692,
+  "lat": 35.5036989,
+  "lon": 128.2679100
+},
+{
+  "type": "node",
+  "id": 10727214136,
+  "lat": 35.5035292,
+  "lon": 128.2755724
+},
+{
+  "type": "node",
+  "id": 7192558691,
+  "lat": 35.5027017,
+  "lon": 128.2856393
+},
+{
+  "type": "node",
+  "id": 10727214137,
+  "lat": 35.5029152,
+  "lon": 128.2857362
+},
+{
+  "type": "node",
+  "id": 13607515586,
+  "lat": 35.5008160,
+  "lon": 128.2922959
+},
+{
+  "type": "node",
+  "id": 13607515587,
+  "lat": 35.5004376,
+  "lon": 128.2923759
+},
+{
+  "type": "node",
+  "id": 13607515588,
+  "lat": 35.5010239,
+  "lon": 128.2910270
+},
+{
+  "type": "node",
+  "id": 13607515589,
+  "lat": 35.5012541,
+  "lon": 128.2912601
+},
+{
+  "type": "node",
+  "id": 13607584761,
+  "lat": 35.5018834,
+  "lon": 128.2889001
+},
+{
+  "type": "node",
+  "id": 13607584762,
+  "lat": 35.5020773,
+  "lon": 128.2890596
+},
+{
+  "type": "node",
+  "id": 13607584763,
+  "lat": 35.5026067,
+  "lon": 128.2875357
+},
+{
+  "type": "node",
+  "id": 13607584764,
+  "lat": 35.5023908,
+  "lon": 128.2874720
+},
+{
+  "type": "node",
+  "id": 14438128617,
+  "lat": 35.5016175,
+  "lon": 128.2895580
+},
+{
+  "type": "node",
+  "id": 10727229422,
+  "lat": 35.4971508,
+  "lon": 128.2999099
+},
+{
+  "type": "node",
+  "id": 10727229423,
+  "lat": 35.4953437,
+  "lon": 128.3037544
+},
+{
+  "type": "node",
+  "id": 10727229428,
+  "lat": 35.4953588,
+  "lon": 128.3047579
+},
+{
+  "type": "node",
+  "id": 10727229429,
+  "lat": 35.4974227,
+  "lon": 128.2999912
+},
+{
+  "type": "node",
+  "id": 10727229430,
+  "lat": 35.4963248,
+  "lon": 128.3023973
+},
+{
+  "type": "node",
+  "id": 10727229421,
+  "lat": 35.4931500,
+  "lon": 128.3104098
+},
+{
+  "type": "node",
+  "id": 10727229424,
+  "lat": 35.4941431,
+  "lon": 128.3071529
+},
+{
+  "type": "node",
+  "id": 10727229426,
+  "lat": 35.4934441,
+  "lon": 128.3110313
+},
+{
+  "type": "node",
+  "id": 10727229427,
+  "lat": 35.4946237,
+  "lon": 128.3072753
+},
+{
+  "type": "node",
+  "id": 10727229420,
+  "lat": 35.4914680,
+  "lon": 128.3167147
+},
+{
+  "type": "node",
+  "id": 10727229425,
+  "lat": 35.4918233,
+  "lon": 128.3167526
+},
+{
+  "type": "node",
+  "id": 7192558689,
+  "lat": 35.4978740,
+  "lon": 128.2984780
+},
+{
+  "type": "node",
+  "id": 7192558690,
+  "lat": 35.4991775,
+  "lon": 128.2954303
+},
+{
+  "type": "node",
+  "id": 10727214138,
+  "lat": 35.4994557,
+  "lon": 128.2955460
+},
+{
+  "type": "node",
+  "id": 10727214139,
+  "lat": 35.4982017,
+  "lon": 128.2985864
+},
+{
+  "type": "node",
+  "id": 7192534284,
+  "lat": 35.4908867,
+  "lon": 128.3195299
+},
+{
+  "type": "node",
+  "id": 10727229408,
+  "lat": 35.4909731,
+  "lon": 128.3251061
+},
+{
+  "type": "node",
+  "id": 10727229417,
+  "lat": 35.4908310,
+  "lon": 128.3201849
+},
+{
+  "type": "node",
+  "id": 10727214140,
+  "lat": 35.4911785,
+  "lon": 128.3198387
+},
+{
+  "type": "node",
+  "id": 10727214141,
+  "lat": 35.4911971,
+  "lon": 128.3251143
+},
+{
+  "type": "node",
+  "id": 10727229416,
+  "lat": 35.4911389,
+  "lon": 128.3202321
+},
+{
+  "type": "node",
+  "id": 7192534283,
+  "lat": 35.4912959,
+  "lon": 128.3299094
+},
+{
+  "type": "node",
+  "id": 10727214142,
+  "lat": 35.4914124,
+  "lon": 128.3299094
+},
+{
+  "type": "node",
+  "id": 10727229409,
+  "lat": 35.4916283,
+  "lon": 128.3320940
+},
+{
+  "type": "node",
+  "id": 10727229410,
+  "lat": 35.4914984,
+  "lon": 128.3321436
+},
+{
+  "type": "node",
+  "id": 14441682237,
+  "lat": 35.4910745,
+  "lon": 128.3269091
+},
+{
+  "type": "node",
+  "id": 14441682238,
+  "lat": 35.4912335,
+  "lon": 128.3268937
+},
+{
+  "type": "node",
+  "id": 14441682272,
+  "lat": 35.4909439,
+  "lon": 128.3388166
+},
+{
+  "type": "node",
+  "id": 7192534282,
+  "lat": 35.4891524,
+  "lon": 128.3433651
+},
+{
+  "type": "node",
+  "id": 10727214144,
+  "lat": 35.4898739,
+  "lon": 128.3417815
+},
+{
+  "type": "node",
+  "id": 14441682257,
+  "lat": 35.4899336,
+  "lon": 128.3412004
+},
+{
+  "type": "node",
+  "id": 14441682275,
+  "lat": 35.4892828,
+  "lon": 128.3434928
+},
+{
+  "type": "node",
+  "id": 14441682276,
+  "lat": 35.4897483,
+  "lon": 128.3416376
+},
+{
+  "type": "node",
+  "id": 14441682280,
+  "lat": 35.4901364,
+  "lon": 128.3411288
+},
+{
+  "type": "node",
+  "id": 7192558685,
+  "lat": 35.4914118,
+  "lon": 128.3358049
+},
+{
+  "type": "node",
+  "id": 10727214143,
+  "lat": 35.4915409,
+  "lon": 128.3358134
+},
+{
+  "type": "node",
+  "id": 10727229411,
+  "lat": 35.4916250,
+  "lon": 128.3340524
+},
+{
+  "type": "node",
+  "id": 10727229414,
+  "lat": 35.4914814,
+  "lon": 128.3340432
+},
+{
+  "type": "node",
+  "id": 10727229415,
+  "lat": 35.4915292,
+  "lon": 128.3332516
+},
+{
+  "type": "node",
+  "id": 14441682219,
+  "lat": 35.4913064,
+  "lon": 128.3379006
+},
+{
+  "type": "node",
+  "id": 14441682220,
+  "lat": 35.4912029,
+  "lon": 128.3378964
+},
+{
+  "type": "node",
+  "id": 14441682236,
+  "lat": 35.4916561,
+  "lon": 128.3332548
+},
+{
+  "type": "node",
+  "id": 14441682271,
+  "lat": 35.4910623,
+  "lon": 128.3388264
+},
+{
+  "type": "node",
+  "id": 14441682273,
+  "lat": 35.4914614,
+  "lon": 128.3368224
+},
+{
+  "type": "node",
+  "id": 14441682274,
+  "lat": 35.4913392,
+  "lon": 128.3368342
 },
 {
   "type": "node",
@@ -592312,6 +599688,924 @@
 },
 {
   "type": "node",
+  "id": 10727214167,
+  "lat": 35.4819085,
+  "lon": 128.3881966
+},
+{
+  "type": "node",
+  "id": 10727214168,
+  "lat": 35.4823840,
+  "lon": 128.3879446
+},
+{
+  "type": "node",
+  "id": 10727214186,
+  "lat": 35.4831661,
+  "lon": 128.3861072
+},
+{
+  "type": "node",
+  "id": 10727214187,
+  "lat": 35.4827798,
+  "lon": 128.3860184
+},
+{
+  "type": "node",
+  "id": 14441682205,
+  "lat": 35.4790458,
+  "lon": 128.3952131
+},
+{
+  "type": "node",
+  "id": 14441682206,
+  "lat": 35.4786476,
+  "lon": 128.3952356
+},
+{
+  "type": "node",
+  "id": 14441682207,
+  "lat": 35.4795353,
+  "lon": 128.3931305
+},
+{
+  "type": "node",
+  "id": 14441682208,
+  "lat": 35.4799391,
+  "lon": 128.3930495
+},
+{
+  "type": "node",
+  "id": 14441682209,
+  "lat": 35.4791192,
+  "lon": 128.3941813
+},
+{
+  "type": "node",
+  "id": 14441682210,
+  "lat": 35.4793968,
+  "lon": 128.3943899
+},
+{
+  "type": "node",
+  "id": 7192534281,
+  "lat": 35.4881961,
+  "lon": 128.3473625
+},
+{
+  "type": "node",
+  "id": 10727214145,
+  "lat": 35.4883706,
+  "lon": 128.3474550
+},
+{
+  "type": "node",
+  "id": 10727214202,
+  "lat": 35.4877903,
+  "lon": 128.3521739
+},
+{
+  "type": "node",
+  "id": 10727214203,
+  "lat": 35.4879902,
+  "lon": 128.3519901
+},
+{
+  "type": "node",
+  "id": 10727214204,
+  "lat": 35.4878225,
+  "lon": 128.3508331
+},
+{
+  "type": "node",
+  "id": 10727229405,
+  "lat": 35.4879934,
+  "lon": 128.3508455
+},
+{
+  "type": "node",
+  "id": 10727229406,
+  "lat": 35.4879370,
+  "lon": 128.3493583
+},
+{
+  "type": "node",
+  "id": 10727229407,
+  "lat": 35.4881104,
+  "lon": 128.3494025
+},
+{
+  "type": "node",
+  "id": 7192534280,
+  "lat": 35.4880555,
+  "lon": 128.3647202
+},
+{
+  "type": "node",
+  "id": 10727214146,
+  "lat": 35.4883736,
+  "lon": 128.3643916
+},
+{
+  "type": "node",
+  "id": 10727214200,
+  "lat": 35.4878933,
+  "lon": 128.3601064
+},
+{
+  "type": "node",
+  "id": 10727214201,
+  "lat": 35.4882378,
+  "lon": 128.3601307
+},
+{
+  "type": "node",
+  "id": 14438128616,
+  "lat": 35.4882944,
+  "lon": 128.3628794
+},
+{
+  "type": "node",
+  "id": 14441682215,
+  "lat": 35.4879065,
+  "lon": 128.3607018
+},
+{
+  "type": "node",
+  "id": 14441682216,
+  "lat": 35.4882214,
+  "lon": 128.3606901
+},
+{
+  "type": "node",
+  "id": 14441682217,
+  "lat": 35.4879315,
+  "lon": 128.3618561
+},
+{
+  "type": "node",
+  "id": 14441682218,
+  "lat": 35.4881979,
+  "lon": 128.3618848
+},
+{
+  "type": "node",
+  "id": 7192534279,
+  "lat": 35.4879286,
+  "lon": 128.3703560
+},
+{
+  "type": "node",
+  "id": 10727214147,
+  "lat": 35.4882186,
+  "lon": 128.3706277
+},
+{
+  "type": "node",
+  "id": 10727214196,
+  "lat": 35.4883185,
+  "lon": 128.3692771
+},
+{
+  "type": "node",
+  "id": 10727214197,
+  "lat": 35.4883423,
+  "lon": 128.3668098
+},
+{
+  "type": "node",
+  "id": 10727214198,
+  "lat": 35.4880176,
+  "lon": 128.3688545
+},
+{
+  "type": "node",
+  "id": 10727214199,
+  "lat": 35.4880387,
+  "lon": 128.3666791
+},
+{
+  "type": "node",
+  "id": 14438128615,
+  "lat": 35.4880222,
+  "lon": 128.3683819
+},
+{
+  "type": "node",
+  "id": 14441682211,
+  "lat": 35.4876912,
+  "lon": 128.3718518
+},
+{
+  "type": "node",
+  "id": 14441682212,
+  "lat": 35.4880149,
+  "lon": 128.3718742
+},
+{
+  "type": "node",
+  "id": 10727214188,
+  "lat": 35.4867532,
+  "lon": 128.3767910
+},
+{
+  "type": "node",
+  "id": 10727214189,
+  "lat": 35.4869425,
+  "lon": 128.3773103
+},
+{
+  "type": "node",
+  "id": 10727214190,
+  "lat": 35.4872311,
+  "lon": 128.3747508
+},
+{
+  "type": "node",
+  "id": 10727214192,
+  "lat": 35.4875340,
+  "lon": 128.3748171
+},
+{
+  "type": "node",
+  "id": 10727214195,
+  "lat": 35.4872754,
+  "lon": 128.3758844
+},
+{
+  "type": "node",
+  "id": 14441682213,
+  "lat": 35.4877032,
+  "lon": 128.3737816
+},
+{
+  "type": "node",
+  "id": 14441682214,
+  "lat": 35.4873848,
+  "lon": 128.3737826
+},
+{
+  "type": "node",
+  "id": 7192534278,
+  "lat": 35.4860744,
+  "lon": 128.3786319
+},
+{
+  "type": "node",
+  "id": 10727214148,
+  "lat": 35.4863371,
+  "lon": 128.3787428
+},
+{
+  "type": "node",
+  "id": 10727214151,
+  "lat": 35.4647540,
+  "lon": 128.4217604
+},
+{
+  "type": "node",
+  "id": 10727214162,
+  "lat": 35.4646310,
+  "lon": 128.4216563
+},
+{
+  "type": "node",
+  "id": 7192534276,
+  "lat": 35.4687070,
+  "lon": 128.4143174
+},
+{
+  "type": "node",
+  "id": 10727214150,
+  "lat": 35.4687842,
+  "lon": 128.4144294
+},
+{
+  "type": "node",
+  "id": 10727214163,
+  "lat": 35.4654887,
+  "lon": 128.4197462
+},
+{
+  "type": "node",
+  "id": 10727214164,
+  "lat": 35.4655928,
+  "lon": 128.4198277
+},
+{
+  "type": "node",
+  "id": 7192534277,
+  "lat": 35.4759068,
+  "lon": 128.4008151
+},
+{
+  "type": "node",
+  "id": 10727214149,
+  "lat": 35.4761897,
+  "lon": 128.4008034
+},
+{
+  "type": "node",
+  "id": 10727214165,
+  "lat": 35.4754525,
+  "lon": 128.4019597
+},
+{
+  "type": "node",
+  "id": 10727214166,
+  "lat": 35.4756342,
+  "lon": 128.4019852
+},
+{
+  "type": "node",
+  "id": 14438128613,
+  "lat": 35.4741628,
+  "lon": 128.4045002
+},
+{
+  "type": "node",
+  "id": 14441682203,
+  "lat": 35.4750534,
+  "lon": 128.4028814
+},
+{
+  "type": "node",
+  "id": 14441682204,
+  "lat": 35.4751695,
+  "lon": 128.4029370
+},
+{
+  "type": "node",
+  "id": 10727214183,
+  "lat": 35.4733893,
+  "lon": 128.4059275
+},
+{
+  "type": "node",
+  "id": 10727214184,
+  "lat": 35.4734658,
+  "lon": 128.4060096
+},
+{
+  "type": "node",
+  "id": 14441682201,
+  "lat": 35.4719382,
+  "lon": 128.4085948
+},
+{
+  "type": "node",
+  "id": 14441682202,
+  "lat": 35.4720290,
+  "lon": 128.4086626
+},
+{
+  "type": "node",
+  "id": 7192534274,
+  "lat": 35.4626859,
+  "lon": 128.4300730
+},
+{
+  "type": "node",
+  "id": 7192534275,
+  "lat": 35.4637399,
+  "lon": 128.4244444
+},
+{
+  "type": "node",
+  "id": 10727214152,
+  "lat": 35.4638983,
+  "lon": 128.4244962
+},
+{
+  "type": "node",
+  "id": 10727214161,
+  "lat": 35.4628314,
+  "lon": 128.4301277
+},
+{
+  "type": "node",
+  "id": 10727214171,
+  "lat": 35.4623951,
+  "lon": 128.4322443
+},
+{
+  "type": "node",
+  "id": 10727214172,
+  "lat": 35.4625298,
+  "lon": 128.4323582
+},
+{
+  "type": "node",
+  "id": 10727214176,
+  "lat": 35.4621098,
+  "lon": 128.4356553
+},
+{
+  "type": "node",
+  "id": 10727214182,
+  "lat": 35.4623125,
+  "lon": 128.4358812
+},
+{
+  "type": "node",
+  "id": 10727214174,
+  "lat": 35.4620132,
+  "lon": 128.4415854
+},
+{
+  "type": "node",
+  "id": 10727214177,
+  "lat": 35.4620063,
+  "lon": 128.4386758
+},
+{
+  "type": "node",
+  "id": 10727214179,
+  "lat": 35.4622254,
+  "lon": 128.4417207
+},
+{
+  "type": "node",
+  "id": 10727214180,
+  "lat": 35.4622238,
+  "lon": 128.4386272
+},
+{
+  "type": "node",
+  "id": 10727214169,
+  "lat": 35.4622196,
+  "lon": 128.4491246
+},
+{
+  "type": "node",
+  "id": 10727214170,
+  "lat": 35.4623780,
+  "lon": 128.4490771
+},
+{
+  "type": "node",
+  "id": 10727214173,
+  "lat": 35.4621298,
+  "lon": 128.4469553
+},
+{
+  "type": "node",
+  "id": 10727214178,
+  "lat": 35.4622795,
+  "lon": 128.4467731
+},
+{
+  "type": "node",
+  "id": 7192534272,
+  "lat": 35.4623912,
+  "lon": 128.4505704
+},
+{
+  "type": "node",
+  "id": 10727214153,
+  "lat": 35.4625026,
+  "lon": 128.4505740
+},
+{
+  "type": "node",
+  "id": 10727214155,
+  "lat": 35.4629813,
+  "lon": 128.4553336
+},
+{
+  "type": "node",
+  "id": 10727214160,
+  "lat": 35.4628354,
+  "lon": 128.4532679
+},
+{
+  "type": "node",
+  "id": 14441682196,
+  "lat": 35.4630762,
+  "lon": 128.4553029
+},
+{
+  "type": "node",
+  "id": 7192534271,
+  "lat": 35.4633025,
+  "lon": 128.4583834
+},
+{
+  "type": "node",
+  "id": 9599175014,
+  "lat": 35.4637733,
+  "lon": 128.4625787
+},
+{
+  "type": "node",
+  "id": 9599175015,
+  "lat": 35.4635015,
+  "lon": 128.4601451
+},
+{
+  "type": "node",
+  "id": 9599201617,
+  "lat": 35.4636696,
+  "lon": 128.4625879
+},
+{
+  "type": "node",
+  "id": 9599201618,
+  "lat": 35.4636747,
+  "lon": 128.4636643
+},
+{
+  "type": "node",
+  "id": 10727214154,
+  "lat": 35.4637665,
+  "lon": 128.4618093
+},
+{
+  "type": "node",
+  "id": 10727214156,
+  "lat": 35.4631782,
+  "lon": 128.4572218
+},
+{
+  "type": "node",
+  "id": 10727214157,
+  "lat": 35.4634085,
+  "lon": 128.4583582
+},
+{
+  "type": "node",
+  "id": 10727214158,
+  "lat": 35.4636620,
+  "lon": 128.4617983
+},
+{
+  "type": "node",
+  "id": 10727214159,
+  "lat": 35.4632864,
+  "lon": 128.4572000
+},
+{
+  "type": "node",
+  "id": 14438128665,
+  "lat": 35.4637839,
+  "lon": 128.4629721
+},
+{
+  "type": "node",
+  "id": 14438128666,
+  "lat": 35.4636666,
+  "lon": 128.4630126
+},
+{
+  "type": "node",
+  "id": 14438128667,
+  "lat": 35.4635957,
+  "lon": 128.4601624
+},
+{
+  "type": "node",
+  "id": 9599175010,
+  "lat": 35.4634202,
+  "lon": 128.4677572
+},
+{
+  "type": "node",
+  "id": 9599175011,
+  "lat": 35.4636310,
+  "lon": 128.4660893
+},
+{
+  "type": "node",
+  "id": 9599175012,
+  "lat": 35.4637536,
+  "lon": 128.4643823
+},
+{
+  "type": "node",
+  "id": 9599175013,
+  "lat": 35.4637834,
+  "lon": 128.4636958
+},
+{
+  "type": "node",
+  "id": 9599201620,
+  "lat": 35.4636541,
+  "lon": 128.4643296
+},
+{
+  "type": "node",
+  "id": 9599201622,
+  "lat": 35.4635237,
+  "lon": 128.4660706
+},
+{
+  "type": "node",
+  "id": 9599201623,
+  "lat": 35.4633231,
+  "lon": 128.4675443
+},
+{
+  "type": "node",
+  "id": 9599201624,
+  "lat": 35.4632168,
+  "lon": 128.4686481
+},
+{
+  "type": "node",
+  "id": 14438128660,
+  "lat": 35.4633073,
+  "lon": 128.4688420
+},
+{
+  "type": "node",
+  "id": 9599175007,
+  "lat": 35.4627340,
+  "lon": 128.4751966
+},
+{
+  "type": "node",
+  "id": 9599175008,
+  "lat": 35.4628514,
+  "lon": 128.4735180
+},
+{
+  "type": "node",
+  "id": 9599175009,
+  "lat": 35.4630765,
+  "lon": 128.4709764
+},
+{
+  "type": "node",
+  "id": 9599201626,
+  "lat": 35.4629425,
+  "lon": 128.4711219
+},
+{
+  "type": "node",
+  "id": 9599201627,
+  "lat": 35.4627370,
+  "lon": 128.4735316
+},
+{
+  "type": "node",
+  "id": 9599201628,
+  "lat": 35.4626049,
+  "lon": 128.4752083
+},
+{
+  "type": "node",
+  "id": 9599175003,
+  "lat": 35.4621201,
+  "lon": 128.4821757
+},
+{
+  "type": "node",
+  "id": 9599175006,
+  "lat": 35.4625431,
+  "lon": 128.4768090
+},
+{
+  "type": "node",
+  "id": 9599201629,
+  "lat": 35.4624120,
+  "lon": 128.4768123
+},
+{
+  "type": "node",
+  "id": 9599201631,
+  "lat": 35.4619936,
+  "lon": 128.4801658
+},
+{
+  "type": "node",
+  "id": 9599201632,
+  "lat": 35.4619955,
+  "lon": 128.4821681
+},
+{
+  "type": "node",
+  "id": 14441682195,
+  "lat": 35.4621352,
+  "lon": 128.4801723
+},
+{
+  "type": "node",
+  "id": 9599174999,
+  "lat": 35.4627989,
+  "lon": 128.4893727
+},
+{
+  "type": "node",
+  "id": 9599175000,
+  "lat": 35.4624579,
+  "lon": 128.4879597
+},
+{
+  "type": "node",
+  "id": 9599175002,
+  "lat": 35.4620912,
+  "lon": 128.4842277
+},
+{
+  "type": "node",
+  "id": 9599201633,
+  "lat": 35.4619751,
+  "lon": 128.4842175
+},
+{
+  "type": "node",
+  "id": 9599201636,
+  "lat": 35.4621763,
+  "lon": 128.4868503
+},
+{
+  "type": "node",
+  "id": 9599201637,
+  "lat": 35.4623505,
+  "lon": 128.4879900
+},
+{
+  "type": "node",
+  "id": 9599201638,
+  "lat": 35.4626543,
+  "lon": 128.4892929
+},
+{
+  "type": "node",
+  "id": 14438128655,
+  "lat": 35.4620165,
+  "lon": 128.4850222
+},
+{
+  "type": "node",
+  "id": 14438128656,
+  "lat": 35.4620556,
+  "lon": 128.4854058
+},
+{
+  "type": "node",
+  "id": 14438128657,
+  "lat": 35.4621585,
+  "lon": 128.4854055
+},
+{
+  "type": "node",
+  "id": 14438128658,
+  "lat": 35.4621304,
+  "lon": 128.4850121
+},
+{
+  "type": "node",
+  "id": 14441682194,
+  "lat": 35.4622786,
+  "lon": 128.4868850
+},
+{
+  "type": "node",
+  "id": 9599174993,
+  "lat": 35.4644161,
+  "lon": 128.4960988
+},
+{
+  "type": "node",
+  "id": 9599174994,
+  "lat": 35.4640597,
+  "lon": 128.4947719
+},
+{
+  "type": "node",
+  "id": 9599174995,
+  "lat": 35.4635923,
+  "lon": 128.4928630
+},
+{
+  "type": "node",
+  "id": 9599174996,
+  "lat": 35.4634167,
+  "lon": 128.4921790
+},
+{
+  "type": "node",
+  "id": 9599174997,
+  "lat": 35.4631758,
+  "lon": 128.4910651
+},
+{
+  "type": "node",
+  "id": 9599201639,
+  "lat": 35.4630526,
+  "lon": 128.4911253
+},
+{
+  "type": "node",
+  "id": 9599201641,
+  "lat": 35.4632976,
+  "lon": 128.4922618
+},
+{
+  "type": "node",
+  "id": 9599201642,
+  "lat": 35.4634771,
+  "lon": 128.4929354
+},
+{
+  "type": "node",
+  "id": 9599201643,
+  "lat": 35.4639583,
+  "lon": 128.4948258
+},
+{
+  "type": "node",
+  "id": 9599201644,
+  "lat": 35.4643355,
+  "lon": 128.4961315
+},
+{
+  "type": "node",
+  "id": 9599174991,
+  "lat": 35.4646710,
+  "lon": 128.4971067
+},
+{
+  "type": "node",
+  "id": 9599201646,
+  "lat": 35.4645960,
+  "lon": 128.4971863
+},
+{
+  "type": "node",
+  "id": 9599174984,
+  "lat": 35.4652548,
+  "lon": 128.5001481
+},
+{
+  "type": "node",
+  "id": 9599174987,
+  "lat": 35.4651844,
+  "lon": 128.4995470
+},
+{
+  "type": "node",
+  "id": 9599174989,
+  "lat": 35.4650832,
+  "lon": 128.4989844
+},
+{
+  "type": "node",
+  "id": 9599174990,
+  "lat": 35.4649113,
+  "lon": 128.4981787
+},
+{
+  "type": "node",
+  "id": 9599201647,
+  "lat": 35.4648202,
+  "lon": 128.4982662
+},
+{
+  "type": "node",
+  "id": 9599201648,
+  "lat": 35.4650684,
+  "lon": 128.4995976
+},
+{
+  "type": "node",
+  "id": 9599201649,
+  "lat": 35.4651343,
+  "lon": 128.5001887
+},
+{
+  "type": "node",
+  "id": 9599201650,
+  "lat": 35.4652622,
+  "lon": 128.5013896
+},
+{
+  "type": "node",
+  "id": 9599201651,
+  "lat": 35.4653149,
+  "lon": 128.5023005
+},
+{
+  "type": "node",
+  "id": 12121923999,
+  "lat": 35.4653854,
+  "lon": 128.5013810
+},
+{
+  "type": "node",
+  "id": 14438128653,
+  "lat": 35.4654171,
+  "lon": 128.5022944
+},
+{
+  "type": "node",
+  "id": 14441682129,
+  "lat": 35.4649682,
+  "lon": 128.4989882
+},
+{
+  "type": "node",
   "id": 9420492456,
   "lat": 35.4620521,
   "lon": 128.5071499
@@ -592343,20 +600637,20 @@
 {
   "type": "node",
   "id": 10976565940,
-  "lat": 35.4586294,
-  "lon": 128.5064425
+  "lat": 35.4586173,
+  "lon": 128.5064316
 },
 {
   "type": "node",
   "id": 10976565941,
-  "lat": 35.4605088,
-  "lon": 128.5068449
+  "lat": 35.4605136,
+  "lon": 128.5068315
 },
 {
   "type": "node",
   "id": 11393701423,
-  "lat": 35.4585961,
-  "lon": 128.5065811
+  "lat": 35.4586001,
+  "lon": 128.5065765
 },
 {
   "type": "node",
@@ -592367,14 +600661,8 @@
 {
   "type": "node",
   "id": 11393701426,
-  "lat": 35.4604880,
-  "lon": 128.5069913
-},
-{
-  "type": "node",
-  "id": 13098071373,
-  "lat": 35.4598234,
-  "lon": 128.5067160
+  "lat": 35.4604882,
+  "lon": 128.5069971
 },
 {
   "type": "node",
@@ -592408,6 +600696,48 @@
 },
 {
   "type": "node",
+  "id": 9599174982,
+  "lat": 35.4654490,
+  "lon": 128.5041439
+},
+{
+  "type": "node",
+  "id": 9599174983,
+  "lat": 35.4654356,
+  "lon": 128.5034342
+},
+{
+  "type": "node",
+  "id": 9599201652,
+  "lat": 35.4653383,
+  "lon": 128.5030072
+},
+{
+  "type": "node",
+  "id": 9599201653,
+  "lat": 35.4653503,
+  "lon": 128.5041737
+},
+{
+  "type": "node",
+  "id": 9599201654,
+  "lat": 35.4652372,
+  "lon": 128.5069634
+},
+{
+  "type": "node",
+  "id": 9599218239,
+  "lat": 35.4654282,
+  "lon": 128.5051348
+},
+{
+  "type": "node",
+  "id": 9599218302,
+  "lat": 35.4652450,
+  "lon": 128.5085010
+},
+{
+  "type": "node",
   "id": 10976565943,
   "lat": 35.4713345,
   "lon": 128.5081425
@@ -592432,39 +600762,99 @@
 },
 {
   "type": "node",
-  "id": 9599201660,
-  "lat": 35.4650897,
-  "lon": 128.5169491
+  "id": 12121923984,
+  "lat": 35.4651302,
+  "lon": 128.5084894
+},
+{
+  "type": "node",
+  "id": 12121923985,
+  "lat": 35.4653535,
+  "lon": 128.5069777
+},
+{
+  "type": "node",
+  "id": 14438128652,
+  "lat": 35.4653325,
+  "lon": 128.5051234
+},
+{
+  "type": "node",
+  "id": 9599174980,
+  "lat": 35.4650155,
+  "lon": 128.5134230
+},
+{
+  "type": "node",
+  "id": 9599201656,
+  "lat": 35.4649562,
+  "lon": 128.5116623
+},
+{
+  "type": "node",
+  "id": 9599201657,
+  "lat": 35.4649154,
+  "lon": 128.5134206
+},
+{
+  "type": "node",
+  "id": 9599201658,
+  "lat": 35.4649444,
+  "lon": 128.5149238
 },
 {
   "type": "node",
   "id": 12121899286,
-  "lat": 35.4652312,
-  "lon": 128.5169370
+  "lat": 35.4650777,
+  "lon": 128.5151024
+},
+{
+  "type": "node",
+  "id": 14441682172,
+  "lat": 35.4650619,
+  "lon": 128.5116712
+},
+{
+  "type": "node",
+  "id": 14441682188,
+  "lat": 35.4650095,
+  "lon": 128.5160117
+},
+{
+  "type": "node",
+  "id": 14441682190,
+  "lat": 35.4650288,
+  "lon": 128.5142281
 },
 {
   "type": "node",
   "id": 12456006609,
-  "lat": 35.4653693,
-  "lon": 128.5182628
+  "lat": 35.4653553,
+  "lon": 128.5182642
 },
 {
   "type": "node",
   "id": 12456006610,
-  "lat": 35.4652581,
-  "lon": 128.5182915
+  "lat": 35.4652449,
+  "lon": 128.5182860
 },
 {
   "type": "node",
-  "id": 13098071369,
-  "lat": 35.4654533,
-  "lon": 128.5195426
+  "id": 14441682189,
+  "lat": 35.4650925,
+  "lon": 128.5170208
+},
+{
+  "type": "node",
+  "id": 14441682191,
+  "lat": 35.4652090,
+  "lon": 128.5169766
 },
 {
   "type": "node",
   "id": 7192534264,
-  "lat": 35.4666579,
-  "lon": 128.5284057
+  "lat": 35.4666699,
+  "lon": 128.5282569
 },
 {
   "type": "node",
@@ -592475,14 +600865,14 @@
 {
   "type": "node",
   "id": 9599201666,
-  "lat": 35.4660117,
-  "lon": 128.5231212
+  "lat": 35.4661416,
+  "lon": 128.5238922
 },
 {
   "type": "node",
   "id": 9767461860,
-  "lat": 35.4662972,
-  "lon": 128.5243007
+  "lat": 35.4663005,
+  "lon": 128.5241552
 },
 {
   "type": "node",
@@ -592493,26 +600883,26 @@
 {
   "type": "node",
   "id": 9767461862,
-  "lat": 35.4663011,
-  "lon": 128.5252297
+  "lat": 35.4663381,
+  "lon": 128.5257603
 },
 {
   "type": "node",
   "id": 9767461863,
-  "lat": 35.4665447,
-  "lon": 128.5255786
+  "lat": 35.4665144,
+  "lon": 128.5256006
 },
 {
   "type": "node",
   "id": 9767461864,
-  "lat": 35.4668223,
-  "lon": 128.5278342
+  "lat": 35.4668911,
+  "lon": 128.5277383
 },
 {
   "type": "node",
-  "id": 9767461933,
-  "lat": 35.4670045,
-  "lon": 128.5291739
+  "id": 14441682187,
+  "lat": 35.4662517,
+  "lon": 128.5248158
 },
 {
   "type": "node",
@@ -592523,8 +600913,8 @@
 {
   "type": "node",
   "id": 436315483,
-  "lat": 35.4730732,
-  "lon": 128.5082820
+  "lat": 35.4729546,
+  "lon": 128.5082690
 },
 {
   "type": "node",
@@ -592547,8 +600937,8 @@
 {
   "type": "node",
   "id": 670194913,
-  "lat": 35.4725703,
-  "lon": 128.5082163
+  "lat": 35.4725746,
+  "lon": 128.5082266
 },
 {
   "type": "node",
@@ -592559,20 +600949,8 @@
 {
   "type": "node",
   "id": 10992191925,
-  "lat": 35.4726119,
-  "lon": 128.5084054
-},
-{
-  "type": "node",
-  "id": 10992191928,
-  "lat": 35.4730675,
-  "lon": 128.5084358
-},
-{
-  "type": "node",
-  "id": 10992191929,
-  "lat": 35.4732537,
-  "lon": 128.5084620
+  "lat": 35.4732814,
+  "lon": 128.5084569
 },
 {
   "type": "node",
@@ -592657,6 +601035,18 @@
   "id": 13098071376,
   "lat": 35.4717753,
   "lon": 128.5083072
+},
+{
+  "type": "node",
+  "id": 14441682142,
+  "lat": 35.4729646,
+  "lon": 128.5084069
+},
+{
+  "type": "node",
+  "id": 14441682143,
+  "lat": 35.4725839,
+  "lon": 128.5083547
 },
 {
   "type": "node",
@@ -592867,18 +601257,6 @@
   "id": 9767461930,
   "lat": 35.4676357,
   "lon": 128.5344389
-},
-{
-  "type": "node",
-  "id": 9767461931,
-  "lat": 35.4673864,
-  "lon": 128.5323051
-},
-{
-  "type": "node",
-  "id": 9767461932,
-  "lat": 35.4671563,
-  "lon": 128.5306303
 },
 {
   "type": "node",
@@ -666322,18 +674700,6 @@
 },
 {
   "type": "node",
-  "id": 10873221135,
-  "lat": 35.9645531,
-  "lon": 128.4527797
-},
-{
-  "type": "node",
-  "id": 10873221136,
-  "lat": 35.9643816,
-  "lon": 128.4529204
-},
-{
-  "type": "node",
   "id": 10873221137,
   "lat": 35.9639778,
   "lon": 128.4531163
@@ -666444,30 +674810,24 @@
   "type": "node",
   "id": 10873221162,
   "lat": 35.9647626,
-  "lon": 128.4528594
-},
-{
-  "type": "node",
-  "id": 10873221163,
-  "lat": 35.9645258,
-  "lon": 128.4530343
+  "lon": 128.4528716
 },
 {
   "type": "node",
   "id": 10873221164,
-  "lat": 35.9642867,
-  "lon": 128.4531732
+  "lat": 35.9642885,
+  "lon": 128.4531566
 },
 {
   "type": "node",
   "id": 10873221165,
-  "lat": 35.9639414,
-  "lon": 128.4533474
+  "lat": 35.9639199,
+  "lon": 128.4533430
 },
 {
   "type": "node",
   "id": 10873221166,
-  "lat": 35.9636230,
+  "lat": 35.9636158,
   "lon": 128.4534887
 },
 {
@@ -666485,20 +674845,20 @@
 {
   "type": "node",
   "id": 10873221668,
-  "lat": 35.9644860,
-  "lon": 128.4528241
+  "lat": 35.9644950,
+  "lon": 128.4528396
 },
 {
   "type": "node",
   "id": 10873221669,
-  "lat": 35.9644873,
-  "lon": 128.4530343
+  "lat": 35.9645513,
+  "lon": 128.4530133
 },
 {
   "type": "node",
   "id": 10873221670,
-  "lat": 35.9641935,
-  "lon": 128.4530176
+  "lat": 35.9640637,
+  "lon": 128.4530751
 },
 {
   "type": "node",
@@ -666517,6 +674877,12 @@
   "id": 10873221673,
   "lat": 35.9634015,
   "lon": 128.4535753
+},
+{
+  "type": "node",
+  "id": 14436614428,
+  "lat": 35.9646765,
+  "lon": 128.4527162
 },
 {
   "type": "node",
@@ -882719,8 +891085,8 @@
 {
   "type": "node",
   "id": 4612733856,
-  "lat": 37.7969521,
-  "lon": 128.1710782
+  "lat": 37.7969753,
+  "lon": 128.1710965
 },
 {
   "type": "node",
@@ -882751,6 +891117,18 @@
   "id": 7717809873,
   "lat": 37.7969560,
   "lon": 128.1747879
+},
+{
+  "type": "node",
+  "id": 14436937042,
+  "lat": 37.7969595,
+  "lon": 128.1727565
+},
+{
+  "type": "node",
+  "id": 14436937049,
+  "lat": 37.7969873,
+  "lon": 128.1716597
 },
 {
   "type": "node",
