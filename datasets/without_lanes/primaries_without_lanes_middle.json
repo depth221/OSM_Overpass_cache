@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-03T19:52:15Z",
-    "timestamp_areas_base": "2026-12-03T13:30:58Z",
+    "timestamp_osm_base": "2026-12-05T01:15:21Z",
+    "timestamp_areas_base": "2026-12-04T18:57:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -21045,12 +21045,6 @@
   "type": "way",
   "id": 180126089,
   "nodes": [
-    4984575380,
-    13911396773,
-    6480188918,
-    1685616423,
-    8485205793,
-    6710377059,
     436849893,
     8154128186,
     6480188912,
@@ -203030,6 +203024,27 @@
     "name:ko": "남대천로",
     "oneway": "no",
     "ref": "59"
+  }
+},
+{
+  "type": "way",
+  "id": 1589503948,
+  "nodes": [
+    4984575380,
+    13911396773,
+    6480188918,
+    1685616423,
+    8485205793,
+    6710377059,
+    436849893
+  ],
+  "tags": {
+    "highway": "primary",
+    "name": "사당로",
+    "name:en": "Sadang-ro",
+    "name:ko": "사당로",
+    "ref": "90",
+    "surface": "asphalt"
   }
 },
 {
