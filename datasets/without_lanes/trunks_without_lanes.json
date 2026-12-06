@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-05T01:08:20Z",
-    "timestamp_areas_base": "2026-12-04T23:27:36Z",
+    "timestamp_osm_base": "2026-12-06T00:22:58Z",
+    "timestamp_areas_base": "2026-12-05T22:02:37Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -316282,42 +316282,6 @@
     "noname": "yes",
     "oneway": "yes",
     "ref": "45"
-  }
-},
-{
-  "type": "way",
-  "id": 1193124016,
-  "nodes": [
-    732065742,
-    9577271991,
-    732065753,
-    9577271990,
-    732065755,
-    9577271989,
-    732065769,
-    9577271988,
-    732065774,
-    732065779,
-    732065785
-  ],
-  "tags": {
-    "alt_name:ko": "두모교",
-    "bridge": "yes",
-    "bridge:name": "두모교",
-    "expressway": "yes",
-    "highway": "trunk",
-    "layer": "1",
-    "maxspeed": "80",
-    "maxspeed:type": "sign",
-    "motorroad": "yes",
-    "name": "강변북로",
-    "name:en": "Gangbyeonbuk-ro",
-    "name:ja": "江辺北路",
-    "name:ko": "강변북로",
-    "name:ko-Latn": "Gangbyeonbuk-ro",
-    "oneway": "yes",
-    "ref": "23;46;70;30",
-    "surface": "asphalt"
   }
 },
 {
@@ -701090,66 +701054,6 @@
   "id": 732065751,
   "lat": 37.5435444,
   "lon": 127.0276490
-},
-{
-  "type": "node",
-  "id": 732065753,
-  "lat": 37.5437373,
-  "lon": 127.0266580
-},
-{
-  "type": "node",
-  "id": 732065755,
-  "lat": 37.5437516,
-  "lon": 127.0261757
-},
-{
-  "type": "node",
-  "id": 732065769,
-  "lat": 37.5437205,
-  "lon": 127.0255967
-},
-{
-  "type": "node",
-  "id": 732065774,
-  "lat": 37.5436314,
-  "lon": 127.0249932
-},
-{
-  "type": "node",
-  "id": 732065779,
-  "lat": 37.5435849,
-  "lon": 127.0247742
-},
-{
-  "type": "node",
-  "id": 732065785,
-  "lat": 37.5434974,
-  "lon": 127.0244307
-},
-{
-  "type": "node",
-  "id": 9577271988,
-  "lat": 37.5436816,
-  "lon": 127.0252891
-},
-{
-  "type": "node",
-  "id": 9577271989,
-  "lat": 37.5437436,
-  "lon": 127.0258827
-},
-{
-  "type": "node",
-  "id": 9577271990,
-  "lat": 37.5437475,
-  "lon": 127.0264121
-},
-{
-  "type": "node",
-  "id": 9577271991,
-  "lat": 37.5437131,
-  "lon": 127.0269192
 },
 {
   "type": "node",
