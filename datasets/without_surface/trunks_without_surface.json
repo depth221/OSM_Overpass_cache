@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-06T00:22:58Z",
-    "timestamp_areas_base": "2026-12-05T17:25:32Z",
+    "timestamp_osm_base": "2026-12-07T00:28:36Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -98109,7 +98109,7 @@
   "id": 299177414,
   "nodes": [
     798566624,
-    798566883
+    14457511783
   ],
   "tags": {
     "bridge": "yes",
@@ -98191,7 +98191,7 @@
   "type": "way",
   "id": 299177416,
   "nodes": [
-    798566628,
+    14457522819,
     13166946000,
     798566629,
     798566745,
@@ -170973,9 +170973,7 @@
     4684704972,
     4684705396,
     4684705394,
-    4684704971,
-    4684704970,
-    2812871912
+    4684704971
   ],
   "tags": {
     "alt_name": "서부간선도로",
@@ -388231,6 +388229,130 @@
     "name:ko": "심학산지하도로",
     "oneway": "yes",
     "ref": "357"
+  }
+},
+{
+  "type": "way",
+  "id": 1590324012,
+  "nodes": [
+    14456753332,
+    4684704970,
+    2812871912
+  ],
+  "tags": {
+    "alt_name": "서부간선도로",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "60",
+    "motorroad": "no",
+    "name": "서부간선로",
+    "name:en": "Seobuganseon-ro",
+    "name:ko": "서부간선로",
+    "name:ko-Latn": "Seobuganseonro",
+    "oneway": "yes",
+    "ref": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1590324013,
+  "nodes": [
+    4684704971,
+    14456753332
+  ],
+  "tags": {
+    "alt_name": "서부간선도로",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "60",
+    "motorroad": "no",
+    "name": "서부간선로",
+    "name:en": "Seobuganseon-ro",
+    "name:ko": "서부간선로",
+    "name:ko-Latn": "Seobuganseonro",
+    "oneway": "yes",
+    "ref": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1590396177,
+  "nodes": [
+    14457511783,
+    14457511784
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "염창교 (Yeomchanggyo)",
+    "bridge:name:en": "Yeomchanggyo",
+    "bridge:name:ko": "염창교",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "layer": "1",
+    "maxspeed": "80",
+    "maxweight": "40",
+    "maxweight:conditional": "10 @ 07:00-09:00",
+    "motorroad": "yes",
+    "name": "올림픽대로",
+    "name:en": "Olympic Boulevard Expressway",
+    "name:ko": "올림픽대로",
+    "name:ko-Latn": "Ollimpikdaero",
+    "oneway": "yes",
+    "ref": "88"
+  }
+},
+{
+  "type": "way",
+  "id": 1590396178,
+  "nodes": [
+    14457511784,
+    798566883
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "염창교 (Yeomchanggyo)",
+    "bridge:name:en": "Yeomchanggyo",
+    "bridge:name:ko": "염창교",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "layer": "1",
+    "maxspeed": "80",
+    "maxweight": "40",
+    "maxweight:conditional": "10 @ 07:00-09:00",
+    "motorroad": "yes",
+    "name": "올림픽대로",
+    "name:en": "Olympic Boulevard Expressway",
+    "name:ko": "올림픽대로",
+    "name:ko-Latn": "Ollimpikdaero",
+    "oneway": "yes",
+    "ref": "88"
+  }
+},
+{
+  "type": "way",
+  "id": 1590401291,
+  "nodes": [
+    798566628,
+    14457522819
+  ],
+  "tags": {
+    "bicycle": "no",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "maxspeed": "80",
+    "maxweight": "40",
+    "maxweight:conditional": "10 @ 07:00-09:00",
+    "motorroad": "yes",
+    "name": "올림픽대로",
+    "name:en": "Olympic-daero",
+    "name:ja": "オリンピック大路",
+    "name:ko": "올림픽대로",
+    "name:ko-Latn": "Ollimpikdaero",
+    "oneway": "yes",
+    "ref": "88"
   }
 },
 {
@@ -728735,6 +728857,12 @@
 },
 {
   "type": "node",
+  "id": 14457522819,
+  "lat": 37.5542917,
+  "lon": 126.8753854
+},
+{
+  "type": "node",
   "id": 4278630764,
   "lat": 37.4383548,
   "lon": 126.8973111
@@ -732605,6 +732733,12 @@
 },
 {
   "type": "node",
+  "id": 14456753332,
+  "lat": 37.5262091,
+  "lon": 126.8830096
+},
+{
+  "type": "node",
   "id": 436393523,
   "lat": 37.5272283,
   "lon": 126.8859204
@@ -734114,6 +734248,18 @@
   "id": 3031379373,
   "lat": 37.5526282,
   "lon": 126.8785679
+},
+{
+  "type": "node",
+  "id": 14457511783,
+  "lat": 37.5529429,
+  "lon": 126.8780680
+},
+{
+  "type": "node",
+  "id": 14457511784,
+  "lat": 37.5529857,
+  "lon": 126.8779437
 },
 {
   "type": "node",
