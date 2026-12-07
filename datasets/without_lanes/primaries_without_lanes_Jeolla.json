@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-06T00:37:19Z",
-    "timestamp_areas_base": "2026-12-05T17:25:32Z",
+    "timestamp_osm_base": "2026-12-07T00:41:38Z",
+    "timestamp_areas_base": "2026-12-06T21:32:35Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -168696,8 +168696,8 @@
 {
   "type": "node",
   "id": 2817308438,
-  "lat": 34.5085060,
-  "lon": 127.3191830
+  "lat": 34.5085094,
+  "lon": 127.3192093
 },
 {
   "type": "node",
