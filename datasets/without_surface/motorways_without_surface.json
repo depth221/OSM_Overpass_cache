@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-23T23:11:06Z",
-    "timestamp_areas_base": "2026-12-23T21:48:51Z",
+    "timestamp_osm_base": "2026-12-24T23:02:15Z",
+    "timestamp_areas_base": "2026-12-24T17:57:21Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -334097,6 +334097,29 @@
 },
 {
   "type": "way",
+  "id": 770583490,
+  "nodes": [
+    14517126376,
+    13598539279,
+    13598539291,
+    14517126378
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
   "id": 771025191,
   "nodes": [
     7197226871,
@@ -383303,6 +383326,59 @@
 },
 {
   "type": "way",
+  "id": 1030264382,
+  "nodes": [
+    9497159132,
+    9497159150,
+    9497159133,
+    9497159151,
+    9497159146,
+    13602056928,
+    9497159134,
+    9497159135,
+    9497159152,
+    9497159153,
+    9497159136,
+    9497159147,
+    9497159137,
+    9497159148,
+    9497159143,
+    9497159149
+  ],
+  "tags": {
+    "highway": "motorway"
+  }
+},
+{
+  "type": "way",
+  "id": 1030264383,
+  "nodes": [
+    9497159139,
+    9497159140,
+    9497159144,
+    9497159141,
+    9497159142,
+    9497159145,
+    602177345
+  ],
+  "tags": {
+    "highway": "motorway"
+  }
+},
+{
+  "type": "way",
+  "id": 1030264384,
+  "nodes": [
+    9497159130,
+    14517126421,
+    9497159154
+  ],
+  "tags": {
+    "highway": "motorway"
+  }
+},
+{
+  "type": "way",
   "id": 1030310866,
   "nodes": [
     436344963,
@@ -386938,6 +387014,1149 @@
     "operator:wikidata": "Q489325",
     "ref": "30",
     "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640602,
+  "nodes": [
+    13397141558,
+    13397141560,
+    9378479925,
+    13397141573,
+    13397141572,
+    13397141571
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640603,
+  "nodes": [
+    10066747142,
+    8380066118
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640604,
+  "nodes": [
+    13397141701,
+    9378479924,
+    10066747156,
+    10066747161,
+    10066747159
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640611,
+  "nodes": [
+    8380066117,
+    10066747152
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640612,
+  "nodes": [
+    10066747160,
+    13397141707,
+    13397141708,
+    10066747142
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640613,
+  "nodes": [
+    10066747159,
+    10066747160
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640616,
+  "nodes": [
+    10066747163,
+    7192619420
+  ],
+  "tags": {
+    "embankment": "yes",
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640617,
+  "nodes": [
+    8380066118,
+    10066747163
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640618,
+  "nodes": [
+    7192619420,
+    13397141850,
+    13397141851,
+    10066747164
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640619,
+  "nodes": [
+    10066747164,
+    9378479923,
+    10066747165,
+    13397141772,
+    13397141773,
+    13397141771,
+    13397141770,
+    7192619421
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640622,
+  "nodes": [
+    10066747170,
+    10066747171
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640623,
+  "nodes": [
+    10066747171,
+    10066747172
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640624,
+  "nodes": [
+    10066747172,
+    10066747173
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640625,
+  "nodes": [
+    10066747173,
+    7192619423,
+    10066747174
+  ],
+  "tags": {
+    "embankment": "yes",
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640626,
+  "nodes": [
+    10066747174,
+    13397141997,
+    13397141995,
+    13397141993,
+    13397141991,
+    13397141989,
+    13397141987,
+    13397141985,
+    13397141983,
+    13397141980,
+    13397141979,
+    13397141977,
+    13397141975,
+    10066747175
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640627,
+  "nodes": [
+    10066747175,
+    7192619422,
+    10066747176
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640628,
+  "nodes": [
+    10066747176,
+    13397141958,
+    13397141959,
+    10066747177
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "2",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640629,
+  "nodes": [
+    13397142117,
+    8293058078,
+    13397142134,
+    10066747178
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640630,
+  "nodes": [
+    10066747178,
+    10066747179
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640631,
+  "nodes": [
+    13397872355,
+    13397872386,
+    7192619427,
+    13397872390,
+    13397872389,
+    7192619428,
+    14516938506
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640632,
+  "nodes": [
+    10066747181,
+    10066747182
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640633,
+  "nodes": [
+    10066747182,
+    7192619429,
+    10066747183
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640634,
+  "nodes": [
+    10066747183,
+    13397888033,
+    13397888031,
+    13397888028,
+    13397888027,
+    13397888025,
+    13397888023,
+    13397888081,
+    10066747184
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640635,
+  "nodes": [
+    14516838189,
+    8293058081,
+    7192619433,
+    13397888483,
+    14516838197,
+    8293058082,
+    7192619434,
+    13127817193,
+    13127817192
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640636,
+  "nodes": [
+    10066747185,
+    10066747186
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640637,
+  "nodes": [
+    13397888533,
+    8293058085,
+    10066747187,
+    11136247847,
+    7192619437,
+    13397888555,
+    9378479920,
+    13397888552,
+    13397888565,
+    10066747188,
+    13397888551,
+    9570092230,
+    13397888568,
+    13397888567,
+    10066747189
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640638,
+  "nodes": [
+    10066747189,
+    10066747190
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640639,
+  "nodes": [
+    14516975819,
+    8263303991,
+    8263191181
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640642,
+  "nodes": [
+    8263304075,
+    13397888607,
+    9378457312,
+    13397888608,
+    10066747194
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640643,
+  "nodes": [
+    10066747194,
+    13397888630,
+    7192619441,
+    10066747195
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640644,
+  "nodes": [
+    10066747195,
+    7192619442
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes",
+    "tunnel:name": "봉황터널"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640645,
+  "nodes": [
+    8263616997,
+    13398250974,
+    13398264342
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640646,
+  "nodes": [
+    10066747196,
+    7192619443,
+    10066747197
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes",
+    "tunnel:name": "금정4터널"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640647,
+  "nodes": [
+    10066747197,
+    7192619445,
+    14517126113
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640648,
+  "nodes": [
+    10066747198,
+    10066747199
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes",
+    "tunnel:name": "금정3터널"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640649,
+  "nodes": [
+    14517126131,
+    7192619448,
+    9378457315,
+    13398250985,
+    9378457316,
+    13398264302,
+    7192619449,
+    10066747200,
+    13398250983,
+    13398250984,
+    7192619450
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640650,
+  "nodes": [
+    7192619451,
+    9378479918,
+    7192619452,
+    11136247885
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640651,
+  "nodes": [
+    13398264317,
+    7192619454,
+    11136247886,
+    14517126296
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640652,
+  "nodes": [
+    10066747203,
+    7192619455,
+    7192619456,
+    14517126306,
+    9497159125,
+    9497159124,
+    7192619457
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640653,
+  "nodes": [
+    7192619457,
+    13398264369,
+    7192619458
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640654,
+  "nodes": [
+    10066747206,
+    9497159120,
+    9497159121,
+    9497159122,
+    9497131714
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640655,
+  "nodes": [
+    7192619458,
+    10066747205
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640656,
+  "nodes": [
+    10066747205,
+    10066747206
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640657,
+  "nodes": [
+    13598538653,
+    7192619459,
+    13598538668,
+    9497131715
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640658,
+  "nodes": [
+    10066747207,
+    10066747209,
+    10066747208
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640659,
+  "nodes": [
+    14517126347,
+    8293058087,
+    7192619461,
+    9497131713,
+    10066747210
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640660,
+  "nodes": [
+    10066747210,
+    10066747211
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640661,
+  "nodes": [
+    10066747211,
+    7192619462,
+    10066747212
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640662,
+  "nodes": [
+    10066747212,
+    9497131716,
+    7192619463,
+    9497159117,
+    9497159118,
+    7192619464,
+    9497159119,
+    10066747216,
+    7192619465,
+    13598538681
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640663,
+  "nodes": [
+    14517126417,
+    7192619467,
+    9497131712,
+    7192619468,
+    13598539294,
+    13598539290,
+    9497131711,
+    7192619469,
+    13598539288,
+    10066747214
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1099640664,
+  "nodes": [
+    10066747214,
+    13598539223,
+    13598539222,
+    13598539221,
+    7192619470
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
   }
 },
 {
@@ -416366,6 +417585,47 @@
     "operator:wikidata": "Q489325",
     "ref": "1",
     "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1168515061,
+  "nodes": [
+    10066747145,
+    8380066120,
+    8380066117
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1168515062,
+  "nodes": [
+    10867258690,
+    10066747145
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
   }
 },
 {
@@ -447936,6 +449196,51 @@
 },
 {
   "type": "way",
+  "id": 1201084340,
+  "nodes": [
+    11136247885,
+    9378479917,
+    10066747202
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1201084341,
+  "nodes": [
+    7192619450,
+    13598538635,
+    7192619451
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes",
+    "tunnel:name": "금정2터널"
+  }
+},
+{
+  "type": "way",
   "id": 1205417637,
   "nodes": [
     436219542,
@@ -453849,6 +455154,50 @@
     "operator:wikidata": "Q489325",
     "ref": "30",
     "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1263352740,
+  "nodes": [
+    10066747177,
+    9378479922,
+    13397141998,
+    13397142084,
+    13397142085,
+    7192619424
+  ],
+  "tags": {
+    "embankment": "yes",
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1263352741,
+  "nodes": [
+    7192619424,
+    11737919204
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
   }
 },
 {
@@ -498864,6 +500213,2477 @@
 },
 {
   "type": "way",
+  "id": 1460693377,
+  "nodes": [
+    13397122916,
+    13397122993,
+    13397122915
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693379,
+  "nodes": [
+    7192619410,
+    10005624091,
+    10891055390,
+    7192619411
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693380,
+  "nodes": [
+    10891055392,
+    10891055393,
+    7192619413,
+    13397122934,
+    13397122944,
+    8380066127
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693388,
+  "nodes": [
+    13397122947,
+    7192619412,
+    10891055391,
+    13397122986,
+    10891055392
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693389,
+  "nodes": [
+    7192619411,
+    13397122947
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693390,
+  "nodes": [
+    13397141532,
+    13397141533,
+    13397141534,
+    13397141510,
+    13397141509,
+    13397122962,
+    13397122963,
+    13397122987,
+    13397122961,
+    13397122960,
+    13397122959,
+    13397122958,
+    13397122957,
+    13397122956
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693391,
+  "nodes": [
+    13397122956,
+    13397122955,
+    13397122954,
+    13397122953,
+    13397122952,
+    13397122951
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693393,
+  "nodes": [
+    13397122951,
+    13397122985,
+    13397122950,
+    13397122949,
+    13397122948
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693394,
+  "nodes": [
+    13397122948,
+    13397122916
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693398,
+  "nodes": [
+    8380066127,
+    13397122945,
+    13397122946,
+    10891055394,
+    10891055395,
+    10891055396,
+    13397122988,
+    7192619414,
+    8380066126,
+    13397141535,
+    13397141507,
+    13397141508,
+    13397141536,
+    7192619415
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693399,
+  "nodes": [
+    7192619415,
+    13397141512,
+    13397141511,
+    9378479926,
+    13397141527
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693400,
+  "nodes": [
+    13397141528,
+    13397141529,
+    13397141530,
+    13397141531,
+    13397141532
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693401,
+  "nodes": [
+    13397141555,
+    13397141557,
+    13397141528
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693403,
+  "nodes": [
+    13397141527,
+    13397141556,
+    7192619416
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693404,
+  "nodes": [
+    13397141559,
+    13397141555
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693405,
+  "nodes": [
+    7192619416,
+    13397141558
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693406,
+  "nodes": [
+    13397141576,
+    13397141575,
+    13397141574,
+    13397141561,
+    13397141562,
+    13397141537,
+    13397141559
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693408,
+  "nodes": [
+    8380066123,
+    7192619417,
+    10066747148,
+    13397141650,
+    10867258690
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693409,
+  "nodes": [
+    13397141571,
+    13397141582,
+    13397141580,
+    13397141584,
+    13397141586,
+    8380066123
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693410,
+  "nodes": [
+    13397141652,
+    13397141651,
+    10066747147,
+    13397141578,
+    13397141577
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693411,
+  "nodes": [
+    13397141577,
+    13397141585,
+    13397141583,
+    13397141579,
+    13397141581,
+    13397141576
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693420,
+  "nodes": [
+    13397141702,
+    13397141668,
+    13397141667,
+    13397141666,
+    13397141665,
+    13397141664
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693421,
+  "nodes": [
+    13397141653,
+    13397141652
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693423,
+  "nodes": [
+    13397141663,
+    13397141654,
+    13397141653
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693424,
+  "nodes": [
+    13397141664,
+    13397141663
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693430,
+  "nodes": [
+    10066747152,
+    7192619419,
+    13132805205,
+    10066747154,
+    10066747143,
+    13397141700
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693431,
+  "nodes": [
+    13397141700,
+    13397141701
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693432,
+  "nodes": [
+    13397141706,
+    13397141684,
+    13397141670,
+    13397141669,
+    13397141703
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693433,
+  "nodes": [
+    13397141703,
+    13397141702
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693436,
+  "nodes": [
+    13397141711,
+    13397141710,
+    13397141709,
+    13397141705
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693437,
+  "nodes": [
+    13397141705,
+    13397141706
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693438,
+  "nodes": [
+    13397141722,
+    13397141721
+  ],
+  "tags": {
+    "embankment": "yes",
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693440,
+  "nodes": [
+    13397141781,
+    13397141780,
+    13397141779,
+    13397141778,
+    13397141777,
+    13397141776,
+    13397141775,
+    13397141774,
+    13397141724,
+    13397141723
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693441,
+  "nodes": [
+    13397141723,
+    13397141848,
+    13397141849,
+    13397141722
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693444,
+  "nodes": [
+    13397141712,
+    13397141711
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693445,
+  "nodes": [
+    13397141721,
+    13397141712
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693454,
+  "nodes": [
+    13397141769,
+    13397141790,
+    10066747168,
+    13397141794,
+    10066747169,
+    10066747170
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693455,
+  "nodes": [
+    7192619421,
+    13397141769
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693465,
+  "nodes": [
+    13397141871,
+    13397141783,
+    13397141784,
+    13397141789,
+    13397141782
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693466,
+  "nodes": [
+    13397141782,
+    13397141781
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693470,
+  "nodes": [
+    13397141873,
+    13397141872
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693471,
+  "nodes": [
+    13397141872,
+    13397141871
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693473,
+  "nodes": [
+    13397141948,
+    13397141974,
+    13397141976,
+    13397141978,
+    13397141981,
+    13397141982,
+    13397141984,
+    13397141986,
+    13397141988,
+    13397141990,
+    13397141992,
+    13397141994,
+    13397141996,
+    13397141947
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693483,
+  "nodes": [
+    13397142109,
+    13397142108,
+    13397142107,
+    13397142106
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693484,
+  "nodes": [
+    13397141961,
+    13397141960,
+    13397141949,
+    13397141948
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693485,
+  "nodes": [
+    13397141947,
+    13397141878
+  ],
+  "tags": {
+    "embankment": "yes",
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693486,
+  "nodes": [
+    13397141878,
+    13397141873
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693489,
+  "nodes": [
+    13397141964,
+    13397141963,
+    13397141962,
+    13397141961
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "2",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693514,
+  "nodes": [
+    11737919204,
+    11737919203,
+    13397142105,
+    13397142104
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693515,
+  "nodes": [
+    13397142104,
+    11737919202
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693517,
+  "nodes": [
+    11737919202,
+    13397142116
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693518,
+  "nodes": [
+    13397142116,
+    13397142117
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693519,
+  "nodes": [
+    13397142137,
+    13397142136,
+    13397142135,
+    13397142111,
+    13397142118
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693520,
+  "nodes": [
+    13397142118,
+    13397142119
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693521,
+  "nodes": [
+    13397142005,
+    13397142082,
+    13397142083,
+    13397142004,
+    13397142003,
+    13397141964
+  ],
+  "tags": {
+    "embankment": "yes",
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693522,
+  "nodes": [
+    13397142106,
+    13397142005
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693527,
+  "nodes": [
+    13397872348,
+    13397872359,
+    13397142139,
+    13397142141,
+    13397142138
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460693528,
+  "nodes": [
+    13397142138,
+    13397142137
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776807,
+  "nodes": [
+    10066747179,
+    7192619425,
+    13397142140,
+    10066747180,
+    9378457305
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776808,
+  "nodes": [
+    9378457305,
+    13397872346
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776814,
+  "nodes": [
+    13397872346,
+    7192619426
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776815,
+  "nodes": [
+    7192619426,
+    13397872355
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776816,
+  "nodes": [
+    14516938509,
+    13397872394,
+    13397872384,
+    13397872393,
+    13397872388,
+    13397872387,
+    13397872385
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776817,
+  "nodes": [
+    13397872349,
+    13397872348
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776827,
+  "nodes": [
+    13397872350,
+    13397872349
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776828,
+  "nodes": [
+    13397872385,
+    13397872350
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776843,
+  "nodes": [
+    14516838185,
+    13397888464,
+    14516838179,
+    14516838180,
+    13397888463,
+    13397888462,
+    13397888461,
+    14516838170,
+    13397888016,
+    14516838153
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776844,
+  "nodes": [
+    13397888015,
+    13397888080,
+    13397888022,
+    13397888024,
+    13397888026,
+    13397888029,
+    13397888030,
+    13397888032,
+    13397888010
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776845,
+  "nodes": [
+    13397888010,
+    13397888004,
+    13397888003
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776846,
+  "nodes": [
+    13397888003,
+    13397888002
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776905,
+  "nodes": [
+    13397888482,
+    8293058083,
+    13397888491,
+    8293058084,
+    13397888513,
+    9497159129,
+    13397888508,
+    10066747185
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776906,
+  "nodes": [
+    13127817192,
+    13397888482
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776907,
+  "nodes": [
+    13397888509,
+    13397888494,
+    13397888514,
+    13397888493,
+    13397888492,
+    13397888490,
+    13397888489
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776908,
+  "nodes": [
+    13397888489,
+    13397888488
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776913,
+  "nodes": [
+    13397888562,
+    13397888561,
+    13397888560,
+    13397888559,
+    13397888566,
+    13397888558,
+    13397888557,
+    13397888556,
+    13397888531,
+    13397888530,
+    13397888499,
+    13397888529,
+    13397888532,
+    13397888528
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776914,
+  "nodes": [
+    13397888510,
+    13397888509
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776920,
+  "nodes": [
+    10066747186,
+    13397888534
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776921,
+  "nodes": [
+    13397888534,
+    13397888533
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776922,
+  "nodes": [
+    13397888511,
+    13397888510
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776923,
+  "nodes": [
+    13397888528,
+    13397888511
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776933,
+  "nodes": [
+    13397888588,
+    13397888583,
+    14516975818
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776934,
+  "nodes": [
+    13397888563,
+    13397888562
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776937,
+  "nodes": [
+    10066747190,
+    14516975821,
+    14516975825,
+    13397888577
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776938,
+  "nodes": [
+    13397888578,
+    14516975833,
+    14516975826,
+    13397888563
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776941,
+  "nodes": [
+    8263196625,
+    7192619440,
+    7262480076,
+    13397888620,
+    13397888615,
+    9378457313,
+    8263304075
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776942,
+  "nodes": [
+    8263191181,
+    8263196625
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776943,
+  "nodes": [
+    13397888624,
+    13397888623,
+    13397888622,
+    13397888621,
+    13397888564,
+    13397888589
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460776944,
+  "nodes": [
+    13397888589,
+    13397888588
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460806958,
+  "nodes": [
+    13397122915,
+    13398150675
+  ],
+  "tags": {
+    "highway": "motorway",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1460806959,
+  "nodes": [
+    13398150676,
+    7192619410
+  ],
+  "tags": {
+    "highway": "motorway",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819072,
+  "nodes": [
+    7192619442,
+    13398250967
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819073,
+  "nodes": [
+    13398250967,
+    8263616997
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819074,
+  "nodes": [
+    13398250975,
+    13398250961
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819076,
+  "nodes": [
+    13398250976,
+    13398250962
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes",
+    "tunnel:name": "금정4터널"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819077,
+  "nodes": [
+    13398250972,
+    13398250975
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819078,
+  "nodes": [
+    13398250961,
+    13397888629
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes",
+    "tunnel:name": "봉황터널"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819079,
+  "nodes": [
+    13397888629,
+    13397888628,
+    13397888627
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819080,
+  "nodes": [
+    13397888627,
+    13397888626,
+    13397888625,
+    13397888624
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819081,
+  "nodes": [
+    13398264301,
+    13398251000,
+    13398250999,
+    13398250998,
+    13398250997,
+    13398264303,
+    13398250996,
+    13398250995,
+    13398250994,
+    13398250993,
+    14517126132
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819082,
+  "nodes": [
+    14517126114,
+    13398250977,
+    13398250976
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819083,
+  "nodes": [
+    13398264343,
+    13398250973,
+    13398250972
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819084,
+  "nodes": [
+    13398250980,
+    13398250979
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes",
+    "tunnel:name": "금정3터널"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819085,
+  "nodes": [
+    13398264307,
+    13398264306,
+    13398264305,
+    13398264304
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819086,
+  "nodes": [
+    13398264304,
+    13598538636,
+    13398264301
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819088,
+  "nodes": [
+    10066747202,
+    7192619453,
+    8293058086,
+    9378479919,
+    13398264316
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819089,
+  "nodes": [
+    13398264316,
+    13598538637,
+    13598538640,
+    13598538641,
+    13398264317
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819090,
+  "nodes": [
+    14517126297,
+    13398264329,
+    13398264348,
+    13398264330,
+    13398264321
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819091,
+  "nodes": [
+    13398264308,
+    13398264307
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819096,
+  "nodes": [
+    13398264342,
+    10066747196
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "만봉천교",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819097,
+  "nodes": [
+    13398250962,
+    13398264343
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "만봉천교",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819100,
+  "nodes": [
+    13398264368,
+    13398264367,
+    14517126305,
+    13398264366,
+    13398264365,
+    13398264322
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819101,
+  "nodes": [
+    13598538655,
+    13598538659,
+    13598538654
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1460819102,
+  "nodes": [
+    13398264371,
+    13398264370,
+    13398264368
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
   "id": 1462840922,
   "nodes": [
     13418240486,
@@ -499676,6 +503496,625 @@
     "operator:wikidata": "Q489325",
     "ref": "20",
     "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947198,
+  "nodes": [
+    13398264320,
+    13398264319,
+    13398264318,
+    13398264308
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947199,
+  "nodes": [
+    13398264321,
+    13598538642,
+    13598538639,
+    13598538638,
+    13398264320
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947201,
+  "nodes": [
+    14517126307,
+    14517126309
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947202,
+  "nodes": [
+    13598538652,
+    13598538653
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947203,
+  "nodes": [
+    13598538666,
+    13598538665,
+    13598538658,
+    13598538657
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947204,
+  "nodes": [
+    13598538657,
+    13598538656
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947205,
+  "nodes": [
+    14517126310,
+    14517126308
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947206,
+  "nodes": [
+    13398264372,
+    13398264371
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947207,
+  "nodes": [
+    13598538654,
+    13398264372
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947209,
+  "nodes": [
+    13598538664,
+    10066747207
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947210,
+  "nodes": [
+    9497131715,
+    13598538664
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947211,
+  "nodes": [
+    13598538676,
+    13598538675,
+    13598538674,
+    13598538673,
+    14517126348
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947212,
+  "nodes": [
+    13598538667,
+    13598538666
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947213,
+  "nodes": [
+    13598538671,
+    13598538670
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947214,
+  "nodes": [
+    13598538670,
+    13598538667
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947215,
+  "nodes": [
+    13598538680,
+    13598538683,
+    13598538686,
+    13598538685,
+    13598538684,
+    13598538682,
+    13598538678
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947216,
+  "nodes": [
+    13598538678,
+    13598538677
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947217,
+  "nodes": [
+    13598538677,
+    13598538676
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947218,
+  "nodes": [
+    14517126371,
+    13598538680
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947219,
+  "nodes": [
+    13598538681,
+    14517126370
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947220,
+  "nodes": [
+    14517126379,
+    13598539292,
+    13598539280,
+    14517126377
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947221,
+  "nodes": [
+    7192619466,
+    10066747213
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947226,
+  "nodes": [
+    13598538679,
+    13598538687
+  ],
+  "tags": {
+    "highway": "motorway",
+    "layer": "-1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947227,
+  "nodes": [
+    13598539275,
+    13598539287,
+    13598539274,
+    13598538691,
+    13598539289,
+    13598539293,
+    13598538690,
+    13598538689,
+    13598538688,
+    14517126418
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947228,
+  "nodes": [
+    13598539276,
+    13598539286,
+    13598539285,
+    13598539284,
+    13598539275
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1482947229,
+  "nodes": [
+    13602056935,
+    13602097688,
+    9497159130,
+    9497159139
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1483327010,
+  "nodes": [
+    13602056928,
+    13602056929,
+    13602056930,
+    13602056931,
+    13602056932,
+    13602056933,
+    13602056934
+  ],
+  "tags": {
+    "highway": "motorway",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1483327031,
+  "nodes": [
+    14517126398,
+    13602097690,
+    13602097710,
+    13602097706,
+    13602097708,
+    14517126400
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1483327032,
+  "nodes": [
+    14517126401,
+    13602097709,
+    13602097707,
+    13602097705,
+    14517126399
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
   }
 },
 {
@@ -504422,6 +508861,1445 @@
   }
 },
 {
+  "type": "way",
+  "id": 1597154478,
+  "nodes": [
+    13397142119,
+    13397142110
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597154479,
+  "nodes": [
+    13397142110,
+    13397142109
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158556,
+  "nodes": [
+    10066747184,
+    14516838151
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158557,
+  "nodes": [
+    14516838151,
+    14516838150
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158558,
+  "nodes": [
+    14516838152,
+    13397888015
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158559,
+  "nodes": [
+    14516838153,
+    14516838152
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158569,
+  "nodes": [
+    13397888488,
+    13397888487,
+    13397888486,
+    13397888485,
+    14516838196,
+    13397888484,
+    13397888477,
+    13397888466,
+    14516838182
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158570,
+  "nodes": [
+    14516838182,
+    14516838181
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158573,
+  "nodes": [
+    14516838181,
+    13397888465,
+    14516938510,
+    14516838184
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158574,
+  "nodes": [
+    14516838150,
+    14516838171,
+    7192619430,
+    7662512313,
+    13397888456,
+    14516838177,
+    14516838178,
+    7192619431,
+    14516838187
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158575,
+  "nodes": [
+    14516838187,
+    14516838186
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158576,
+  "nodes": [
+    14516838184,
+    14516838185
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158577,
+  "nodes": [
+    14516838186,
+    14516938512,
+    7192619432,
+    14516838188
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158578,
+  "nodes": [
+    14516838188,
+    14516838189
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158588,
+  "nodes": [
+    14516938507,
+    10066747181
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158589,
+  "nodes": [
+    14516938506,
+    14516938507
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158590,
+  "nodes": [
+    13397888002,
+    14516938508
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597158591,
+  "nodes": [
+    14516938508,
+    14516938509
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597162168,
+  "nodes": [
+    13397888577,
+    14516975819
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597162169,
+  "nodes": [
+    14516975818,
+    13397888578
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171276,
+  "nodes": [
+    14517126109,
+    10066747198
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171277,
+  "nodes": [
+    13398250979,
+    14517126110
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171278,
+  "nodes": [
+    14517126111,
+    9378457314,
+    14517126109
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171279,
+  "nodes": [
+    14517126110,
+    13398250978,
+    14517126112
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171280,
+  "nodes": [
+    14517126113,
+    14517126116
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171281,
+  "nodes": [
+    14517126115,
+    14517126114
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171282,
+  "nodes": [
+    14517126112,
+    14517126115
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171283,
+  "nodes": [
+    14517126116,
+    14517126111
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171287,
+  "nodes": [
+    10066747199,
+    9497159127,
+    7192619446,
+    13398250987,
+    13398250982,
+    9497159126,
+    13398264344,
+    7192619447,
+    14517126119
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171288,
+  "nodes": [
+    14517126120,
+    13398250991,
+    14466780090,
+    13398250990,
+    13398250989,
+    13398250988,
+    13398250981,
+    13398250980
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171290,
+  "nodes": [
+    14517126119,
+    13398250986,
+    14517126133,
+    14517126131
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171291,
+  "nodes": [
+    14517126132,
+    14517126134,
+    13398250992,
+    14517126120
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171308,
+  "nodes": [
+    13398264323,
+    14517126303,
+    14517126295
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171309,
+  "nodes": [
+    14517126295,
+    14517126297
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171310,
+  "nodes": [
+    14517126294,
+    11136247928,
+    9497159123
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171311,
+  "nodes": [
+    14517126296,
+    14517126294
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171314,
+  "nodes": [
+    9497159123,
+    10066747203
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171315,
+  "nodes": [
+    13398264322,
+    13398264323
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171316,
+  "nodes": [
+    9497131714,
+    14517126307
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171317,
+  "nodes": [
+    14517126308,
+    13598538655
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171318,
+  "nodes": [
+    14517126309,
+    13598538652
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171319,
+  "nodes": [
+    13598538656,
+    14517126310
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171330,
+  "nodes": [
+    13912535169,
+    13912535168,
+    14517126345
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171331,
+  "nodes": [
+    14517126346,
+    14517126344,
+    13912535172,
+    13912535170
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171332,
+  "nodes": [
+    14517126345,
+    14517126347
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171333,
+  "nodes": [
+    14517126348,
+    14517126346
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171341,
+  "nodes": [
+    14517126369,
+    7192619466
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171342,
+  "nodes": [
+    13598538687,
+    14517126368
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171343,
+  "nodes": [
+    14517126370,
+    14517126369
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171344,
+  "nodes": [
+    14517126368,
+    14517126371
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171345,
+  "nodes": [
+    14517126372,
+    13598539277,
+    13598539282,
+    13598539276
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171346,
+  "nodes": [
+    7192619470,
+    13598539283,
+    11136247945,
+    14517126373
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171347,
+  "nodes": [
+    14517126373,
+    14517126374
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171348,
+  "nodes": [
+    14517126375,
+    14517126372
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171349,
+  "nodes": [
+    14517126374,
+    14517126376
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171350,
+  "nodes": [
+    14517126377,
+    14517126375
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171351,
+  "nodes": [
+    14517126378,
+    7192619472
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171352,
+  "nodes": [
+    13598539278,
+    14517126379
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171355,
+  "nodes": [
+    7192619472,
+    14517126381,
+    14517126398
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171356,
+  "nodes": [
+    14517126399,
+    13598539278
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171357,
+  "nodes": [
+    14517126400,
+    10066747215
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171358,
+  "nodes": [
+    10066747215,
+    14517126401
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171359,
+  "nodes": [
+    9497159149,
+    13602056935
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171365,
+  "nodes": [
+    10066747208,
+    13912535165,
+    7192619460
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171366,
+  "nodes": [
+    7192619460,
+    13912535169
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171367,
+  "nodes": [
+    14517126416,
+    13598538672,
+    14517126314,
+    13598538671
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171368,
+  "nodes": [
+    13912535170,
+    13912535171,
+    14517126416
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171369,
+  "nodes": [
+    10066747213,
+    14517126417
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171370,
+  "nodes": [
+    14517126418,
+    13598538679
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "yes",
+    "ref": "255"
+  }
+},
+{
+  "type": "way",
+  "id": 1597171374,
+  "nodes": [
+    10066747215,
+    13602097689,
+    13602097711,
+    9497159139
+  ],
+  "tags": {
+    "highway": "motorway",
+    "name": "강진광주고속도로",
+    "name:en": "Gangjin-Gwangju Expressway",
+    "name:ko": "강진광주고속도로",
+    "name:ko-Hani": "康津光州高速道路",
+    "name:zh": "康津光州高速公路",
+    "name:zh-Hant": "康津光州高速公路",
+    "oneway": "no",
+    "ref": "255"
+  }
+},
+{
   "type": "node",
   "id": 602056770,
   "lat": 34.7327395,
@@ -504432,6 +510310,4476 @@
   "id": 602056773,
   "lat": 34.7319991,
   "lon": 126.5870138
+},
+{
+  "type": "node",
+  "id": 602177345,
+  "lat": 34.6966398,
+  "lon": 126.7498507
+},
+{
+  "type": "node",
+  "id": 9497159130,
+  "lat": 34.6978362,
+  "lon": 126.7531197
+},
+{
+  "type": "node",
+  "id": 9497159132,
+  "lat": 34.6970203,
+  "lon": 126.7477871
+},
+{
+  "type": "node",
+  "id": 9497159133,
+  "lat": 34.6965102,
+  "lon": 126.7487467
+},
+{
+  "type": "node",
+  "id": 9497159134,
+  "lat": 34.6950827,
+  "lon": 126.7496172
+},
+{
+  "type": "node",
+  "id": 9497159135,
+  "lat": 34.6948379,
+  "lon": 126.7497661
+},
+{
+  "type": "node",
+  "id": 9497159136,
+  "lat": 34.6943229,
+  "lon": 126.7506989
+},
+{
+  "type": "node",
+  "id": 9497159137,
+  "lat": 34.6943019,
+  "lon": 126.7514996
+},
+{
+  "type": "node",
+  "id": 9497159140,
+  "lat": 34.6972470,
+  "lon": 126.7525919
+},
+{
+  "type": "node",
+  "id": 9497159141,
+  "lat": 34.6966020,
+  "lon": 126.7518727
+},
+{
+  "type": "node",
+  "id": 9497159142,
+  "lat": 34.6965022,
+  "lon": 126.7514758
+},
+{
+  "type": "node",
+  "id": 9497159143,
+  "lat": 34.6946055,
+  "lon": 126.7523746
+},
+{
+  "type": "node",
+  "id": 9497159144,
+  "lat": 34.6968529,
+  "lon": 126.7522735
+},
+{
+  "type": "node",
+  "id": 9497159145,
+  "lat": 34.6965415,
+  "lon": 126.7507046
+},
+{
+  "type": "node",
+  "id": 9497159146,
+  "lat": 34.6958483,
+  "lon": 126.7492144
+},
+{
+  "type": "node",
+  "id": 9497159147,
+  "lat": 34.6943005,
+  "lon": 126.7510495
+},
+{
+  "type": "node",
+  "id": 9497159148,
+  "lat": 34.6944448,
+  "lon": 126.7519886
+},
+{
+  "type": "node",
+  "id": 9497159149,
+  "lat": 34.6947863,
+  "lon": 126.7526989
+},
+{
+  "type": "node",
+  "id": 9497159150,
+  "lat": 34.6968124,
+  "lon": 126.7483098
+},
+{
+  "type": "node",
+  "id": 9497159151,
+  "lat": 34.6961792,
+  "lon": 126.7490179
+},
+{
+  "type": "node",
+  "id": 9497159152,
+  "lat": 34.6945898,
+  "lon": 126.7499892
+},
+{
+  "type": "node",
+  "id": 9497159153,
+  "lat": 34.6944194,
+  "lon": 126.7504047
+},
+{
+  "type": "node",
+  "id": 13602056928,
+  "lat": 34.6951870,
+  "lon": 126.7495623
+},
+{
+  "type": "node",
+  "id": 13602056929,
+  "lat": 34.6954780,
+  "lon": 126.7495856
+},
+{
+  "type": "node",
+  "id": 13602056930,
+  "lat": 34.6957518,
+  "lon": 126.7497182
+},
+{
+  "type": "node",
+  "id": 13602056931,
+  "lat": 34.6959246,
+  "lon": 126.7499759
+},
+{
+  "type": "node",
+  "id": 13602056932,
+  "lat": 34.6959963,
+  "lon": 126.7502986
+},
+{
+  "type": "node",
+  "id": 13602056933,
+  "lat": 34.6959748,
+  "lon": 126.7506686
+},
+{
+  "type": "node",
+  "id": 13602056934,
+  "lat": 34.6958976,
+  "lon": 126.7511433
+},
+{
+  "type": "node",
+  "id": 13602056935,
+  "lat": 34.6953945,
+  "lon": 126.7531753
+},
+{
+  "type": "node",
+  "id": 9497159154,
+  "lat": 34.6945281,
+  "lon": 126.7542772
+},
+{
+  "type": "node",
+  "id": 13602097688,
+  "lat": 34.6961803,
+  "lon": 126.7532778
+},
+{
+  "type": "node",
+  "id": 14517126421,
+  "lat": 34.6947241,
+  "lon": 126.7542086
+},
+{
+  "type": "node",
+  "id": 9497159139,
+  "lat": 34.6982006,
+  "lon": 126.7530355
+},
+{
+  "type": "node",
+  "id": 10066747215,
+  "lat": 34.6998236,
+  "lon": 126.7523454
+},
+{
+  "type": "node",
+  "id": 13602097689,
+  "lat": 34.6995207,
+  "lon": 126.7526195
+},
+{
+  "type": "node",
+  "id": 13602097690,
+  "lat": 34.7039266,
+  "lon": 126.7494177
+},
+{
+  "type": "node",
+  "id": 13602097705,
+  "lat": 34.7035478,
+  "lon": 126.7501695
+},
+{
+  "type": "node",
+  "id": 13602097706,
+  "lat": 34.7023140,
+  "lon": 126.7495638
+},
+{
+  "type": "node",
+  "id": 13602097707,
+  "lat": 34.7024005,
+  "lon": 126.7504429
+},
+{
+  "type": "node",
+  "id": 13602097708,
+  "lat": 34.7014558,
+  "lon": 126.7502758
+},
+{
+  "type": "node",
+  "id": 13602097709,
+  "lat": 34.7017053,
+  "lon": 126.7508676
+},
+{
+  "type": "node",
+  "id": 13602097710,
+  "lat": 34.7031287,
+  "lon": 126.7493828
+},
+{
+  "type": "node",
+  "id": 13602097711,
+  "lat": 34.6991274,
+  "lon": 126.7528332
+},
+{
+  "type": "node",
+  "id": 14517126381,
+  "lat": 34.7043783,
+  "lon": 126.7496013
+},
+{
+  "type": "node",
+  "id": 14517126398,
+  "lat": 34.7043021,
+  "lon": 126.7495704
+},
+{
+  "type": "node",
+  "id": 14517126399,
+  "lat": 34.7036245,
+  "lon": 126.7501805
+},
+{
+  "type": "node",
+  "id": 14517126400,
+  "lat": 34.7007727,
+  "lon": 126.7511420
+},
+{
+  "type": "node",
+  "id": 14517126401,
+  "lat": 34.7009770,
+  "lon": 126.7514396
+},
+{
+  "type": "node",
+  "id": 7192619472,
+  "lat": 34.7063512,
+  "lon": 126.7504035
+},
+{
+  "type": "node",
+  "id": 13598539278,
+  "lat": 34.7063224,
+  "lon": 126.7505661
+},
+{
+  "type": "node",
+  "id": 13598539291,
+  "lat": 34.7111044,
+  "lon": 126.7516030
+},
+{
+  "type": "node",
+  "id": 13598539292,
+  "lat": 34.7108814,
+  "lon": 126.7516806
+},
+{
+  "type": "node",
+  "id": 14517126378,
+  "lat": 34.7102351,
+  "lon": 126.7513836
+},
+{
+  "type": "node",
+  "id": 14517126379,
+  "lat": 34.7100180,
+  "lon": 126.7514695
+},
+{
+  "type": "node",
+  "id": 13598539279,
+  "lat": 34.7124302,
+  "lon": 126.7519235
+},
+{
+  "type": "node",
+  "id": 13598539280,
+  "lat": 34.7122569,
+  "lon": 126.7520185
+},
+{
+  "type": "node",
+  "id": 14517126374,
+  "lat": 34.7162368,
+  "lon": 126.7528943
+},
+{
+  "type": "node",
+  "id": 14517126375,
+  "lat": 34.7162062,
+  "lon": 126.7530286
+},
+{
+  "type": "node",
+  "id": 14517126376,
+  "lat": 34.7148855,
+  "lon": 126.7525497
+},
+{
+  "type": "node",
+  "id": 14517126377,
+  "lat": 34.7147480,
+  "lon": 126.7526557
+},
+{
+  "type": "node",
+  "id": 14517126372,
+  "lat": 34.7173478,
+  "lon": 126.7533207
+},
+{
+  "type": "node",
+  "id": 14517126373,
+  "lat": 34.7173726,
+  "lon": 126.7531840
+},
+{
+  "type": "node",
+  "id": 11136247945,
+  "lat": 34.7216689,
+  "lon": 126.7542797
+},
+{
+  "type": "node",
+  "id": 13598539277,
+  "lat": 34.7216341,
+  "lon": 126.7544171
+},
+{
+  "type": "node",
+  "id": 7192619466,
+  "lat": 34.7446236,
+  "lon": 126.7464963
+},
+{
+  "type": "node",
+  "id": 13598538680,
+  "lat": 34.7488486,
+  "lon": 126.7429921
+},
+{
+  "type": "node",
+  "id": 13598538681,
+  "lat": 34.7487451,
+  "lon": 126.7427283
+},
+{
+  "type": "node",
+  "id": 14517126368,
+  "lat": 34.7453409,
+  "lon": 126.7461620
+},
+{
+  "type": "node",
+  "id": 14517126369,
+  "lat": 34.7454008,
+  "lon": 126.7457858
+},
+{
+  "type": "node",
+  "id": 14517126370,
+  "lat": 34.7468487,
+  "lon": 126.7444621
+},
+{
+  "type": "node",
+  "id": 14517126371,
+  "lat": 34.7467633,
+  "lon": 126.7448712
+},
+{
+  "type": "node",
+  "id": 7192619470,
+  "lat": 34.7262946,
+  "lon": 126.7549846
+},
+{
+  "type": "node",
+  "id": 10066747214,
+  "lat": 34.7275530,
+  "lon": 126.7550303
+},
+{
+  "type": "node",
+  "id": 13598539221,
+  "lat": 34.7266017,
+  "lon": 126.7549982
+},
+{
+  "type": "node",
+  "id": 13598539222,
+  "lat": 34.7269262,
+  "lon": 126.7550156
+},
+{
+  "type": "node",
+  "id": 13598539223,
+  "lat": 34.7272575,
+  "lon": 126.7550260
+},
+{
+  "type": "node",
+  "id": 13598539275,
+  "lat": 34.7275073,
+  "lon": 126.7551478
+},
+{
+  "type": "node",
+  "id": 13598539276,
+  "lat": 34.7262607,
+  "lon": 126.7551011
+},
+{
+  "type": "node",
+  "id": 13598539282,
+  "lat": 34.7243512,
+  "lon": 126.7548768
+},
+{
+  "type": "node",
+  "id": 13598539283,
+  "lat": 34.7243686,
+  "lon": 126.7547438
+},
+{
+  "type": "node",
+  "id": 13598539284,
+  "lat": 34.7272171,
+  "lon": 126.7551369
+},
+{
+  "type": "node",
+  "id": 13598539285,
+  "lat": 34.7268912,
+  "lon": 126.7551247
+},
+{
+  "type": "node",
+  "id": 13598539286,
+  "lat": 34.7265588,
+  "lon": 126.7551122
+},
+{
+  "type": "node",
+  "id": 13598539287,
+  "lat": 34.7282157,
+  "lon": 126.7551139
+},
+{
+  "type": "node",
+  "id": 13598539288,
+  "lat": 34.7281920,
+  "lon": 126.7550010
+},
+{
+  "type": "node",
+  "id": 7192619468,
+  "lat": 34.7369195,
+  "lon": 126.7526157
+},
+{
+  "type": "node",
+  "id": 13598538690,
+  "lat": 34.7370054,
+  "lon": 126.7527229
+},
+{
+  "type": "node",
+  "id": 7192619469,
+  "lat": 34.7313283,
+  "lon": 126.7546212
+},
+{
+  "type": "node",
+  "id": 9497131711,
+  "lat": 34.7327801,
+  "lon": 126.7543092
+},
+{
+  "type": "node",
+  "id": 13598538691,
+  "lat": 34.7327598,
+  "lon": 126.7544717
+},
+{
+  "type": "node",
+  "id": 13598539274,
+  "lat": 34.7313552,
+  "lon": 126.7547504
+},
+{
+  "type": "node",
+  "id": 13598539289,
+  "lat": 34.7343566,
+  "lon": 126.7539851
+},
+{
+  "type": "node",
+  "id": 13598539290,
+  "lat": 34.7343012,
+  "lon": 126.7538543
+},
+{
+  "type": "node",
+  "id": 13598539293,
+  "lat": 34.7357133,
+  "lon": 126.7534065
+},
+{
+  "type": "node",
+  "id": 13598539294,
+  "lat": 34.7356055,
+  "lon": 126.7532860
+},
+{
+  "type": "node",
+  "id": 7192619467,
+  "lat": 34.7407789,
+  "lon": 126.7500387
+},
+{
+  "type": "node",
+  "id": 9497131712,
+  "lat": 34.7390044,
+  "lon": 126.7513537
+},
+{
+  "type": "node",
+  "id": 10066747213,
+  "lat": 34.7425272,
+  "lon": 126.7484618
+},
+{
+  "type": "node",
+  "id": 13598538679,
+  "lat": 34.7427808,
+  "lon": 126.7485595
+},
+{
+  "type": "node",
+  "id": 13598538688,
+  "lat": 34.7408516,
+  "lon": 126.7502058
+},
+{
+  "type": "node",
+  "id": 13598538689,
+  "lat": 34.7390632,
+  "lon": 126.7515083
+},
+{
+  "type": "node",
+  "id": 14517126417,
+  "lat": 34.7411797,
+  "lon": 126.7496772
+},
+{
+  "type": "node",
+  "id": 14517126418,
+  "lat": 34.7412955,
+  "lon": 126.7498270
+},
+{
+  "type": "node",
+  "id": 13598538687,
+  "lat": 34.7447441,
+  "lon": 126.7466907
+},
+{
+  "type": "node",
+  "id": 7192619463,
+  "lat": 34.7567996,
+  "lon": 126.7389483
+},
+{
+  "type": "node",
+  "id": 7192619464,
+  "lat": 34.7534500,
+  "lon": 126.7393345
+},
+{
+  "type": "node",
+  "id": 9497159117,
+  "lat": 34.7553075,
+  "lon": 126.7389977
+},
+{
+  "type": "node",
+  "id": 9497159118,
+  "lat": 34.7546540,
+  "lon": 126.7390511
+},
+{
+  "type": "node",
+  "id": 9497159119,
+  "lat": 34.7528975,
+  "lon": 126.7394965
+},
+{
+  "type": "node",
+  "id": 10066747216,
+  "lat": 34.7522065,
+  "lon": 126.7398948
+},
+{
+  "type": "node",
+  "id": 13598538684,
+  "lat": 34.7566105,
+  "lon": 126.7392687
+},
+{
+  "type": "node",
+  "id": 13598538685,
+  "lat": 34.7547602,
+  "lon": 126.7394232
+},
+{
+  "type": "node",
+  "id": 13598538686,
+  "lat": 34.7532904,
+  "lon": 126.7397486
+},
+{
+  "type": "node",
+  "id": 7192619465,
+  "lat": 34.7513343,
+  "lon": 126.7406006
+},
+{
+  "type": "node",
+  "id": 13598538683,
+  "lat": 34.7523017,
+  "lon": 126.7401978
+},
+{
+  "type": "node",
+  "id": 9497131716,
+  "lat": 34.7586136,
+  "lon": 126.7394022
+},
+{
+  "type": "node",
+  "id": 13598538682,
+  "lat": 34.7585807,
+  "lon": 126.7397477
+},
+{
+  "type": "node",
+  "id": 7192619462,
+  "lat": 34.7621791,
+  "lon": 126.7405772
+},
+{
+  "type": "node",
+  "id": 10066747211,
+  "lat": 34.7630091,
+  "lon": 126.7407847
+},
+{
+  "type": "node",
+  "id": 10066747212,
+  "lat": 34.7614483,
+  "lon": 126.7404128
+},
+{
+  "type": "node",
+  "id": 13598538677,
+  "lat": 34.7625120,
+  "lon": 126.7409445
+},
+{
+  "type": "node",
+  "id": 13598538678,
+  "lat": 34.7613587,
+  "lon": 126.7407154
+},
+{
+  "type": "node",
+  "id": 7192619461,
+  "lat": 34.7679535,
+  "lon": 126.7416739
+},
+{
+  "type": "node",
+  "id": 9497131713,
+  "lat": 34.7660513,
+  "lon": 126.7414297
+},
+{
+  "type": "node",
+  "id": 10066747210,
+  "lat": 34.7655651,
+  "lon": 126.7413301
+},
+{
+  "type": "node",
+  "id": 13598538674,
+  "lat": 34.7679499,
+  "lon": 126.7418355
+},
+{
+  "type": "node",
+  "id": 13598538675,
+  "lat": 34.7660353,
+  "lon": 126.7416766
+},
+{
+  "type": "node",
+  "id": 13598538676,
+  "lat": 34.7653626,
+  "lon": 126.7415743
+},
+{
+  "type": "node",
+  "id": 8293058087,
+  "lat": 34.7728551,
+  "lon": 126.7413744
+},
+{
+  "type": "node",
+  "id": 13598538673,
+  "lat": 34.7728660,
+  "lon": 126.7415184
+},
+{
+  "type": "node",
+  "id": 13912535168,
+  "lat": 34.7765345,
+  "lon": 126.7410997
+},
+{
+  "type": "node",
+  "id": 13912535172,
+  "lat": 34.7765338,
+  "lon": 126.7412318
+},
+{
+  "type": "node",
+  "id": 14517126344,
+  "lat": 34.7756569,
+  "lon": 126.7413003
+},
+{
+  "type": "node",
+  "id": 14517126345,
+  "lat": 34.7743338,
+  "lon": 126.7412640
+},
+{
+  "type": "node",
+  "id": 14517126346,
+  "lat": 34.7743446,
+  "lon": 126.7414029
+},
+{
+  "type": "node",
+  "id": 14517126347,
+  "lat": 34.7730667,
+  "lon": 126.7413586
+},
+{
+  "type": "node",
+  "id": 14517126348,
+  "lat": 34.7731029,
+  "lon": 126.7414999
+},
+{
+  "type": "node",
+  "id": 7192619460,
+  "lat": 34.7796806,
+  "lon": 126.7408976
+},
+{
+  "type": "node",
+  "id": 10066747208,
+  "lat": 34.7823592,
+  "lon": 126.7409497
+},
+{
+  "type": "node",
+  "id": 10066747209,
+  "lat": 34.7824968,
+  "lon": 126.7409735
+},
+{
+  "type": "node",
+  "id": 13598538671,
+  "lat": 34.7823366,
+  "lon": 126.7410839
+},
+{
+  "type": "node",
+  "id": 13598538672,
+  "lat": 34.7809140,
+  "lon": 126.7410755
+},
+{
+  "type": "node",
+  "id": 13912535165,
+  "lat": 34.7817144,
+  "lon": 126.7409030
+},
+{
+  "type": "node",
+  "id": 13912535169,
+  "lat": 34.7790915,
+  "lon": 126.7409143
+},
+{
+  "type": "node",
+  "id": 13912535170,
+  "lat": 34.7790766,
+  "lon": 126.7410677
+},
+{
+  "type": "node",
+  "id": 13912535171,
+  "lat": 34.7796017,
+  "lon": 126.7410418
+},
+{
+  "type": "node",
+  "id": 14517126314,
+  "lat": 34.7817063,
+  "lon": 126.7410534
+},
+{
+  "type": "node",
+  "id": 14517126416,
+  "lat": 34.7796762,
+  "lon": 126.7410437
+},
+{
+  "type": "node",
+  "id": 7192619459,
+  "lat": 34.7874594,
+  "lon": 126.7411550
+},
+{
+  "type": "node",
+  "id": 9497131715,
+  "lat": 34.7858074,
+  "lon": 126.7414511
+},
+{
+  "type": "node",
+  "id": 10066747207,
+  "lat": 34.7847648,
+  "lon": 126.7413489
+},
+{
+  "type": "node",
+  "id": 13598538652,
+  "lat": 34.7891757,
+  "lon": 126.7405888
+},
+{
+  "type": "node",
+  "id": 13598538653,
+  "lat": 34.7889676,
+  "lon": 126.7406633
+},
+{
+  "type": "node",
+  "id": 13598538656,
+  "lat": 34.7892381,
+  "lon": 126.7406868
+},
+{
+  "type": "node",
+  "id": 13598538657,
+  "lat": 34.7890308,
+  "lon": 126.7407672
+},
+{
+  "type": "node",
+  "id": 13598538658,
+  "lat": 34.7874647,
+  "lon": 126.7412479
+},
+{
+  "type": "node",
+  "id": 13598538664,
+  "lat": 34.7856466,
+  "lon": 126.7414641
+},
+{
+  "type": "node",
+  "id": 13598538665,
+  "lat": 34.7867643,
+  "lon": 126.7414048
+},
+{
+  "type": "node",
+  "id": 13598538666,
+  "lat": 34.7858119,
+  "lon": 126.7415584
+},
+{
+  "type": "node",
+  "id": 13598538667,
+  "lat": 34.7856510,
+  "lon": 126.7415662
+},
+{
+  "type": "node",
+  "id": 13598538668,
+  "lat": 34.7867514,
+  "lon": 126.7413140
+},
+{
+  "type": "node",
+  "id": 13598538670,
+  "lat": 34.7848841,
+  "lon": 126.7414913
+},
+{
+  "type": "node",
+  "id": 9497131714,
+  "lat": 34.7930682,
+  "lon": 126.7389839
+},
+{
+  "type": "node",
+  "id": 9497159121,
+  "lat": 34.7956751,
+  "lon": 126.7382751
+},
+{
+  "type": "node",
+  "id": 9497159122,
+  "lat": 34.7942582,
+  "lon": 126.7385835
+},
+{
+  "type": "node",
+  "id": 13598538655,
+  "lat": 34.7932433,
+  "lon": 126.7391943
+},
+{
+  "type": "node",
+  "id": 13598538659,
+  "lat": 34.7957451,
+  "lon": 126.7386238
+},
+{
+  "type": "node",
+  "id": 14517126307,
+  "lat": 34.7914710,
+  "lon": 126.7396451
+},
+{
+  "type": "node",
+  "id": 14517126308,
+  "lat": 34.7914213,
+  "lon": 126.7398729
+},
+{
+  "type": "node",
+  "id": 14517126309,
+  "lat": 34.7901805,
+  "lon": 126.7401794
+},
+{
+  "type": "node",
+  "id": 14517126310,
+  "lat": 34.7902457,
+  "lon": 126.7403108
+},
+{
+  "type": "node",
+  "id": 7192619458,
+  "lat": 34.8005041,
+  "lon": 126.7380613
+},
+{
+  "type": "node",
+  "id": 9497159120,
+  "lat": 34.7969653,
+  "lon": 126.7381385
+},
+{
+  "type": "node",
+  "id": 10066747205,
+  "lat": 34.7991698,
+  "lon": 126.7380322
+},
+{
+  "type": "node",
+  "id": 10066747206,
+  "lat": 34.7985593,
+  "lon": 126.7380410
+},
+{
+  "type": "node",
+  "id": 13398264371,
+  "lat": 34.8005177,
+  "lon": 126.7382479
+},
+{
+  "type": "node",
+  "id": 13398264372,
+  "lat": 34.7989993,
+  "lon": 126.7382667
+},
+{
+  "type": "node",
+  "id": 13598538654,
+  "lat": 34.7982764,
+  "lon": 126.7383589
+},
+{
+  "type": "node",
+  "id": 7192619457,
+  "lat": 34.8051522,
+  "lon": 126.7390133
+},
+{
+  "type": "node",
+  "id": 9497159124,
+  "lat": 34.8088836,
+  "lon": 126.7399771
+},
+{
+  "type": "node",
+  "id": 13398264368,
+  "lat": 34.8050811,
+  "lon": 126.7391879
+},
+{
+  "type": "node",
+  "id": 13398264369,
+  "lat": 34.8030274,
+  "lon": 126.7384213
+},
+{
+  "type": "node",
+  "id": 13398264370,
+  "lat": 34.8029696,
+  "lon": 126.7385941
+},
+{
+  "type": "node",
+  "id": 7192619455,
+  "lat": 34.8155761,
+  "lon": 126.7408007
+},
+{
+  "type": "node",
+  "id": 7192619456,
+  "lat": 34.8139616,
+  "lon": 126.7409243
+},
+{
+  "type": "node",
+  "id": 9497159125,
+  "lat": 34.8119638,
+  "lon": 126.7407945
+},
+{
+  "type": "node",
+  "id": 13398264365,
+  "lat": 34.8155205,
+  "lon": 126.7409752
+},
+{
+  "type": "node",
+  "id": 13398264366,
+  "lat": 34.8140080,
+  "lon": 126.7411189
+},
+{
+  "type": "node",
+  "id": 13398264367,
+  "lat": 34.8119622,
+  "lon": 126.7410643
+},
+{
+  "type": "node",
+  "id": 14517126305,
+  "lat": 34.8127464,
+  "lon": 126.7412097
+},
+{
+  "type": "node",
+  "id": 14517126306,
+  "lat": 34.8127699,
+  "lon": 126.7409392
+},
+{
+  "type": "node",
+  "id": 11136247886,
+  "lat": 34.8225436,
+  "lon": 126.7392147
+},
+{
+  "type": "node",
+  "id": 11136247928,
+  "lat": 34.8189046,
+  "lon": 126.7400094
+},
+{
+  "type": "node",
+  "id": 13398264329,
+  "lat": 34.8209088,
+  "lon": 126.7397462
+},
+{
+  "type": "node",
+  "id": 13398264348,
+  "lat": 34.8212431,
+  "lon": 126.7396696
+},
+{
+  "type": "node",
+  "id": 14517126294,
+  "lat": 34.8199231,
+  "lon": 126.7397870
+},
+{
+  "type": "node",
+  "id": 14517126295,
+  "lat": 34.8199605,
+  "lon": 126.7399684
+},
+{
+  "type": "node",
+  "id": 14517126296,
+  "lat": 34.8203961,
+  "lon": 126.7396837
+},
+{
+  "type": "node",
+  "id": 14517126297,
+  "lat": 34.8204347,
+  "lon": 126.7398573
+},
+{
+  "type": "node",
+  "id": 9497159123,
+  "lat": 34.8170409,
+  "lon": 126.7404967
+},
+{
+  "type": "node",
+  "id": 10066747203,
+  "lat": 34.8161574,
+  "lon": 126.7406791
+},
+{
+  "type": "node",
+  "id": 13398264322,
+  "lat": 34.8163445,
+  "lon": 126.7408021
+},
+{
+  "type": "node",
+  "id": 13398264323,
+  "lat": 34.8172393,
+  "lon": 126.7406062
+},
+{
+  "type": "node",
+  "id": 14517126303,
+  "lat": 34.8196554,
+  "lon": 126.7400751
+},
+{
+  "type": "node",
+  "id": 7192619454,
+  "lat": 34.8227203,
+  "lon": 126.7391704
+},
+{
+  "type": "node",
+  "id": 8293058086,
+  "lat": 34.8287175,
+  "lon": 126.7375661
+},
+{
+  "type": "node",
+  "id": 9378479919,
+  "lat": 34.8270604,
+  "lon": 126.7380546
+},
+{
+  "type": "node",
+  "id": 13398264316,
+  "lat": 34.8263272,
+  "lon": 126.7382716
+},
+{
+  "type": "node",
+  "id": 13398264317,
+  "lat": 34.8251295,
+  "lon": 126.7385717
+},
+{
+  "type": "node",
+  "id": 13398264319,
+  "lat": 34.8287435,
+  "lon": 126.7377353
+},
+{
+  "type": "node",
+  "id": 13398264320,
+  "lat": 34.8263382,
+  "lon": 126.7383946
+},
+{
+  "type": "node",
+  "id": 13398264321,
+  "lat": 34.8251433,
+  "lon": 126.7386860
+},
+{
+  "type": "node",
+  "id": 13398264330,
+  "lat": 34.8227707,
+  "lon": 126.7393195
+},
+{
+  "type": "node",
+  "id": 13598538637,
+  "lat": 34.8260370,
+  "lon": 126.7383443
+},
+{
+  "type": "node",
+  "id": 13598538638,
+  "lat": 34.8260563,
+  "lon": 126.7384634
+},
+{
+  "type": "node",
+  "id": 13598538639,
+  "lat": 34.8257547,
+  "lon": 126.7385369
+},
+{
+  "type": "node",
+  "id": 13598538640,
+  "lat": 34.8257449,
+  "lon": 126.7384175
+},
+{
+  "type": "node",
+  "id": 13598538641,
+  "lat": 34.8254372,
+  "lon": 126.7384946
+},
+{
+  "type": "node",
+  "id": 13598538642,
+  "lat": 34.8254490,
+  "lon": 126.7386114
+},
+{
+  "type": "node",
+  "id": 7192619453,
+  "lat": 34.8325577,
+  "lon": 126.7367869
+},
+{
+  "type": "node",
+  "id": 10066747202,
+  "lat": 34.8349049,
+  "lon": 126.7363444
+},
+{
+  "type": "node",
+  "id": 13398264308,
+  "lat": 34.8347842,
+  "lon": 126.7366479
+},
+{
+  "type": "node",
+  "id": 13398264318,
+  "lat": 34.8325657,
+  "lon": 126.7370002
+},
+{
+  "type": "node",
+  "id": 9378479917,
+  "lat": 34.8411855,
+  "lon": 126.7364291
+},
+{
+  "type": "node",
+  "id": 11136247885,
+  "lat": 34.8458871,
+  "lon": 126.7365976
+},
+{
+  "type": "node",
+  "id": 13398264307,
+  "lat": 34.8457539,
+  "lon": 126.7368239
+},
+{
+  "type": "node",
+  "id": 7192619452,
+  "lat": 34.8490712,
+  "lon": 126.7373354
+},
+{
+  "type": "node",
+  "id": 9378479918,
+  "lat": 34.8527530,
+  "lon": 126.7377719
+},
+{
+  "type": "node",
+  "id": 13398264305,
+  "lat": 34.8527317,
+  "lon": 126.7379758
+},
+{
+  "type": "node",
+  "id": 13398264306,
+  "lat": 34.8490786,
+  "lon": 126.7375390
+},
+{
+  "type": "node",
+  "id": 7192619451,
+  "lat": 34.8602488,
+  "lon": 126.7373196
+},
+{
+  "type": "node",
+  "id": 13398264304,
+  "lat": 34.8602277,
+  "lon": 126.7375269
+},
+{
+  "type": "node",
+  "id": 7192619449,
+  "lat": 34.8669640,
+  "lon": 126.7388938
+},
+{
+  "type": "node",
+  "id": 7192619450,
+  "lat": 34.8641474,
+  "lon": 126.7379779
+},
+{
+  "type": "node",
+  "id": 10066747200,
+  "lat": 34.8649079,
+  "lon": 126.7382289
+},
+{
+  "type": "node",
+  "id": 13398250983,
+  "lat": 34.8646036,
+  "lon": 126.7381198
+},
+{
+  "type": "node",
+  "id": 13398250984,
+  "lat": 34.8642720,
+  "lon": 126.7380115
+},
+{
+  "type": "node",
+  "id": 13398250997,
+  "lat": 34.8669396,
+  "lon": 126.7390356
+},
+{
+  "type": "node",
+  "id": 13398250998,
+  "lat": 34.8648809,
+  "lon": 126.7383516
+},
+{
+  "type": "node",
+  "id": 13398250999,
+  "lat": 34.8645753,
+  "lon": 126.7382484
+},
+{
+  "type": "node",
+  "id": 13398251000,
+  "lat": 34.8642532,
+  "lon": 126.7381513
+},
+{
+  "type": "node",
+  "id": 13398264301,
+  "lat": 34.8641348,
+  "lon": 126.7381234
+},
+{
+  "type": "node",
+  "id": 13398264302,
+  "lat": 34.8682758,
+  "lon": 126.7394387
+},
+{
+  "type": "node",
+  "id": 13398264303,
+  "lat": 34.8682287,
+  "lon": 126.7395838
+},
+{
+  "type": "node",
+  "id": 13598538635,
+  "lat": 34.8623713,
+  "lon": 126.7375836
+},
+{
+  "type": "node",
+  "id": 13598538636,
+  "lat": 34.8623074,
+  "lon": 126.7377548
+},
+{
+  "type": "node",
+  "id": 7192619448,
+  "lat": 34.8735779,
+  "lon": 126.7434342
+},
+{
+  "type": "node",
+  "id": 9378457315,
+  "lat": 34.8725346,
+  "lon": 126.7424743
+},
+{
+  "type": "node",
+  "id": 9378457316,
+  "lat": 34.8694865,
+  "lon": 126.7401663
+},
+{
+  "type": "node",
+  "id": 13398250985,
+  "lat": 34.8703786,
+  "lon": 126.7407929
+},
+{
+  "type": "node",
+  "id": 13398250986,
+  "lat": 34.8749569,
+  "lon": 126.7450039
+},
+{
+  "type": "node",
+  "id": 13398250992,
+  "lat": 34.8748249,
+  "lon": 126.7450239
+},
+{
+  "type": "node",
+  "id": 13398250993,
+  "lat": 34.8734582,
+  "lon": 126.7435621
+},
+{
+  "type": "node",
+  "id": 13398250994,
+  "lat": 34.8724736,
+  "lon": 126.7426327
+},
+{
+  "type": "node",
+  "id": 13398250995,
+  "lat": 34.8703372,
+  "lon": 126.7409124
+},
+{
+  "type": "node",
+  "id": 13398250996,
+  "lat": 34.8694548,
+  "lon": 126.7403163
+},
+{
+  "type": "node",
+  "id": 14517126131,
+  "lat": 34.8738941,
+  "lon": 126.7437751
+},
+{
+  "type": "node",
+  "id": 14517126132,
+  "lat": 34.8736987,
+  "lon": 126.7437828
+},
+{
+  "type": "node",
+  "id": 14517126133,
+  "lat": 34.8744932,
+  "lon": 126.7444420
+},
+{
+  "type": "node",
+  "id": 14517126134,
+  "lat": 34.8743726,
+  "lon": 126.7444934
+},
+{
+  "type": "node",
+  "id": 7192619447,
+  "lat": 34.8793754,
+  "lon": 126.7502979
+},
+{
+  "type": "node",
+  "id": 9497159126,
+  "lat": 34.8805514,
+  "lon": 126.7514500
+},
+{
+  "type": "node",
+  "id": 13398250982,
+  "lat": 34.8815415,
+  "lon": 126.7523117
+},
+{
+  "type": "node",
+  "id": 13398250989,
+  "lat": 34.8814476,
+  "lon": 126.7524736
+},
+{
+  "type": "node",
+  "id": 13398250990,
+  "lat": 34.8804772,
+  "lon": 126.7516435
+},
+{
+  "type": "node",
+  "id": 13398250991,
+  "lat": 34.8792592,
+  "lon": 126.7505203
+},
+{
+  "type": "node",
+  "id": 13398264344,
+  "lat": 34.8801480,
+  "lon": 126.7510549
+},
+{
+  "type": "node",
+  "id": 14466780090,
+  "lat": 34.8800540,
+  "lon": 126.7512532
+},
+{
+  "type": "node",
+  "id": 14517126119,
+  "lat": 34.8781285,
+  "lon": 126.7488039
+},
+{
+  "type": "node",
+  "id": 14517126120,
+  "lat": 34.8778904,
+  "lon": 126.7488236
+},
+{
+  "type": "node",
+  "id": 7192619446,
+  "lat": 34.8837487,
+  "lon": 126.7537830
+},
+{
+  "type": "node",
+  "id": 9497159127,
+  "lat": 34.8854159,
+  "lon": 126.7547350
+},
+{
+  "type": "node",
+  "id": 10066747199,
+  "lat": 34.8875070,
+  "lon": 126.7557680
+},
+{
+  "type": "node",
+  "id": 13398250980,
+  "lat": 34.8877834,
+  "lon": 126.7561357
+},
+{
+  "type": "node",
+  "id": 13398250981,
+  "lat": 34.8836888,
+  "lon": 126.7539690
+},
+{
+  "type": "node",
+  "id": 13398250987,
+  "lat": 34.8829187,
+  "lon": 126.7532728
+},
+{
+  "type": "node",
+  "id": 13398250988,
+  "lat": 34.8828666,
+  "lon": 126.7534707
+},
+{
+  "type": "node",
+  "id": 7192619445,
+  "lat": 34.8937641,
+  "lon": 126.7585769
+},
+{
+  "type": "node",
+  "id": 9378457314,
+  "lat": 34.8917728,
+  "lon": 126.7575670
+},
+{
+  "type": "node",
+  "id": 10066747198,
+  "lat": 34.8905832,
+  "lon": 126.7570101
+},
+{
+  "type": "node",
+  "id": 13398250977,
+  "lat": 34.8937170,
+  "lon": 126.7587479
+},
+{
+  "type": "node",
+  "id": 13398250978,
+  "lat": 34.8917018,
+  "lon": 126.7577857
+},
+{
+  "type": "node",
+  "id": 13398250979,
+  "lat": 34.8904413,
+  "lon": 126.7572212
+},
+{
+  "type": "node",
+  "id": 14517126109,
+  "lat": 34.8908810,
+  "lon": 126.7571523
+},
+{
+  "type": "node",
+  "id": 14517126110,
+  "lat": 34.8907577,
+  "lon": 126.7573704
+},
+{
+  "type": "node",
+  "id": 14517126111,
+  "lat": 34.8927038,
+  "lon": 126.7580392
+},
+{
+  "type": "node",
+  "id": 14517126112,
+  "lat": 34.8926464,
+  "lon": 126.7582367
+},
+{
+  "type": "node",
+  "id": 14517126113,
+  "lat": 34.8932340,
+  "lon": 126.7583080
+},
+{
+  "type": "node",
+  "id": 14517126114,
+  "lat": 34.8931725,
+  "lon": 126.7584802
+},
+{
+  "type": "node",
+  "id": 14517126115,
+  "lat": 34.8927972,
+  "lon": 126.7583087
+},
+{
+  "type": "node",
+  "id": 14517126116,
+  "lat": 34.8928311,
+  "lon": 126.7581037
+},
+{
+  "type": "node",
+  "id": 10066747197,
+  "lat": 34.8949981,
+  "lon": 126.7590569
+},
+{
+  "type": "node",
+  "id": 13398250976,
+  "lat": 34.8949810,
+  "lon": 126.7592639
+},
+{
+  "type": "node",
+  "id": 7192619443,
+  "lat": 34.9155605,
+  "lon": 126.7650646
+},
+{
+  "type": "node",
+  "id": 10066747196,
+  "lat": 34.9165452,
+  "lon": 126.7653243
+},
+{
+  "type": "node",
+  "id": 13398250962,
+  "lat": 34.9163166,
+  "lon": 126.7656067
+},
+{
+  "type": "node",
+  "id": 13398250973,
+  "lat": 34.9189761,
+  "lon": 126.7662644
+},
+{
+  "type": "node",
+  "id": 13398250974,
+  "lat": 34.9195232,
+  "lon": 126.7660598
+},
+{
+  "type": "node",
+  "id": 13398264342,
+  "lat": 34.9180301,
+  "lon": 126.7656355
+},
+{
+  "type": "node",
+  "id": 13398264343,
+  "lat": 34.9177934,
+  "lon": 126.7659281
+},
+{
+  "type": "node",
+  "id": 8263616997,
+  "lat": 34.9207233,
+  "lon": 126.7664100
+},
+{
+  "type": "node",
+  "id": 13398250972,
+  "lat": 34.9206438,
+  "lon": 126.7667564
+},
+{
+  "type": "node",
+  "id": 7192619442,
+  "lat": 34.9248554,
+  "lon": 126.7677969
+},
+{
+  "type": "node",
+  "id": 13398250961,
+  "lat": 34.9245165,
+  "lon": 126.7680420
+},
+{
+  "type": "node",
+  "id": 13398250967,
+  "lat": 34.9219998,
+  "lon": 126.7667887
+},
+{
+  "type": "node",
+  "id": 13398250975,
+  "lat": 34.9221559,
+  "lon": 126.7672202
+},
+{
+  "type": "node",
+  "id": 7192619441,
+  "lat": 34.9309767,
+  "lon": 126.7703793
+},
+{
+  "type": "node",
+  "id": 10066747195,
+  "lat": 34.9287572,
+  "lon": 126.7693929
+},
+{
+  "type": "node",
+  "id": 13397888628,
+  "lat": 34.9318753,
+  "lon": 126.7709077
+},
+{
+  "type": "node",
+  "id": 13397888629,
+  "lat": 34.9287063,
+  "lon": 126.7697128
+},
+{
+  "type": "node",
+  "id": 13397888630,
+  "lat": 34.9333297,
+  "lon": 126.7712613
+},
+{
+  "type": "node",
+  "id": 8263304075,
+  "lat": 34.9374081,
+  "lon": 126.7721950
+},
+{
+  "type": "node",
+  "id": 9378457312,
+  "lat": 34.9357519,
+  "lon": 126.7719197
+},
+{
+  "type": "node",
+  "id": 9378457313,
+  "lat": 34.9383251,
+  "lon": 126.7722555
+},
+{
+  "type": "node",
+  "id": 10066747194,
+  "lat": 34.9342250,
+  "lon": 126.7715226
+},
+{
+  "type": "node",
+  "id": 13397888607,
+  "lat": 34.9364664,
+  "lon": 126.7720700
+},
+{
+  "type": "node",
+  "id": 13397888608,
+  "lat": 34.9351154,
+  "lon": 126.7717673
+},
+{
+  "type": "node",
+  "id": 13397888615,
+  "lat": 34.9392526,
+  "lon": 126.7722857
+},
+{
+  "type": "node",
+  "id": 13397888623,
+  "lat": 34.9392508,
+  "lon": 126.7723934
+},
+{
+  "type": "node",
+  "id": 13397888624,
+  "lat": 34.9374278,
+  "lon": 126.7723333
+},
+{
+  "type": "node",
+  "id": 13397888625,
+  "lat": 34.9364486,
+  "lon": 126.7721991
+},
+{
+  "type": "node",
+  "id": 13397888626,
+  "lat": 34.9351205,
+  "lon": 126.7719187
+},
+{
+  "type": "node",
+  "id": 13397888627,
+  "lat": 34.9342460,
+  "lon": 126.7716627
+},
+{
+  "type": "node",
+  "id": 7192619440,
+  "lat": 34.9429429,
+  "lon": 126.7718686
+},
+{
+  "type": "node",
+  "id": 7262480076,
+  "lat": 34.9415365,
+  "lon": 126.7721179
+},
+{
+  "type": "node",
+  "id": 8263191181,
+  "lat": 34.9449454,
+  "lon": 126.7712625
+},
+{
+  "type": "node",
+  "id": 8263196625,
+  "lat": 34.9446526,
+  "lon": 126.7713658
+},
+{
+  "type": "node",
+  "id": 13397888564,
+  "lat": 34.9429680,
+  "lon": 126.7719761
+},
+{
+  "type": "node",
+  "id": 13397888588,
+  "lat": 34.9449710,
+  "lon": 126.7713688
+},
+{
+  "type": "node",
+  "id": 13397888589,
+  "lat": 34.9446751,
+  "lon": 126.7714605
+},
+{
+  "type": "node",
+  "id": 13397888620,
+  "lat": 34.9407046,
+  "lon": 126.7722187
+},
+{
+  "type": "node",
+  "id": 13397888621,
+  "lat": 34.9415580,
+  "lon": 126.7722382
+},
+{
+  "type": "node",
+  "id": 13397888622,
+  "lat": 34.9406809,
+  "lon": 126.7723191
+},
+{
+  "type": "node",
+  "id": 8263303991,
+  "lat": 34.9487068,
+  "lon": 126.7699536
+},
+{
+  "type": "node",
+  "id": 13397888577,
+  "lat": 34.9519042,
+  "lon": 126.7688570
+},
+{
+  "type": "node",
+  "id": 13397888578,
+  "lat": 34.9519813,
+  "lon": 126.7689841
+},
+{
+  "type": "node",
+  "id": 13397888583,
+  "lat": 34.9487164,
+  "lon": 126.7700740
+},
+{
+  "type": "node",
+  "id": 14516975818,
+  "lat": 34.9516874,
+  "lon": 126.7690822
+},
+{
+  "type": "node",
+  "id": 14516975819,
+  "lat": 34.9516294,
+  "lon": 126.7689512
+},
+{
+  "type": "node",
+  "id": 14516975825,
+  "lat": 34.9527390,
+  "lon": 126.7685762
+},
+{
+  "type": "node",
+  "id": 14516975833,
+  "lat": 34.9520536,
+  "lon": 126.7689592
+},
+{
+  "type": "node",
+  "id": 10066747189,
+  "lat": 34.9579547,
+  "lon": 126.7668205
+},
+{
+  "type": "node",
+  "id": 10066747190,
+  "lat": 34.9576349,
+  "lon": 126.7669292
+},
+{
+  "type": "node",
+  "id": 13397888561,
+  "lat": 34.9598903,
+  "lon": 126.7664318
+},
+{
+  "type": "node",
+  "id": 13397888562,
+  "lat": 34.9579303,
+  "lon": 126.7669408
+},
+{
+  "type": "node",
+  "id": 13397888563,
+  "lat": 34.9576093,
+  "lon": 126.7670438
+},
+{
+  "type": "node",
+  "id": 13397888567,
+  "lat": 34.9588253,
+  "lon": 126.7665632
+},
+{
+  "type": "node",
+  "id": 13397888568,
+  "lat": 34.9598882,
+  "lon": 126.7663061
+},
+{
+  "type": "node",
+  "id": 14516975821,
+  "lat": 34.9544207,
+  "lon": 126.7680105
+},
+{
+  "type": "node",
+  "id": 14516975826,
+  "lat": 34.9542881,
+  "lon": 126.7681888
+},
+{
+  "type": "node",
+  "id": 9570092230,
+  "lat": 34.9605663,
+  "lon": 126.7662051
+},
+{
+  "type": "node",
+  "id": 10066747188,
+  "lat": 34.9624095,
+  "lon": 126.7661064
+},
+{
+  "type": "node",
+  "id": 13397888551,
+  "lat": 34.9611819,
+  "lon": 126.7661322
+},
+{
+  "type": "node",
+  "id": 13397888559,
+  "lat": 34.9624233,
+  "lon": 126.7662269
+},
+{
+  "type": "node",
+  "id": 13397888560,
+  "lat": 34.9611968,
+  "lon": 126.7662653
+},
+{
+  "type": "node",
+  "id": 13397888565,
+  "lat": 34.9633687,
+  "lon": 126.7662033
+},
+{
+  "type": "node",
+  "id": 9378479920,
+  "lat": 34.9653842,
+  "lon": 126.7666466
+},
+{
+  "type": "node",
+  "id": 13397888552,
+  "lat": 34.9643344,
+  "lon": 126.7663668
+},
+{
+  "type": "node",
+  "id": 13397888555,
+  "lat": 34.9666222,
+  "lon": 126.7671203
+},
+{
+  "type": "node",
+  "id": 13397888556,
+  "lat": 34.9666048,
+  "lon": 126.7672140
+},
+{
+  "type": "node",
+  "id": 13397888557,
+  "lat": 34.9653537,
+  "lon": 126.7667522
+},
+{
+  "type": "node",
+  "id": 13397888558,
+  "lat": 34.9643174,
+  "lon": 126.7664794
+},
+{
+  "type": "node",
+  "id": 13397888566,
+  "lat": 34.9633804,
+  "lon": 126.7663184
+},
+{
+  "type": "node",
+  "id": 7192619437,
+  "lat": 34.9675503,
+  "lon": 126.7675974
+},
+{
+  "type": "node",
+  "id": 11136247847,
+  "lat": 34.9722773,
+  "lon": 126.7704621
+},
+{
+  "type": "node",
+  "id": 13397888499,
+  "lat": 34.9722132,
+  "lon": 126.7705909
+},
+{
+  "type": "node",
+  "id": 13397888530,
+  "lat": 34.9717370,
+  "lon": 126.7702724
+},
+{
+  "type": "node",
+  "id": 13397888531,
+  "lat": 34.9675049,
+  "lon": 126.7676981
+},
+{
+  "type": "node",
+  "id": 10066747187,
+  "lat": 34.9744595,
+  "lon": 126.7719242
+},
+{
+  "type": "node",
+  "id": 13397888529,
+  "lat": 34.9743325,
+  "lon": 126.7720083
+},
+{
+  "type": "node",
+  "id": 8293058085,
+  "lat": 34.9766004,
+  "lon": 126.7734875
+},
+{
+  "type": "node",
+  "id": 10066747185,
+  "lat": 34.9789417,
+  "lon": 126.7760955
+},
+{
+  "type": "node",
+  "id": 10066747186,
+  "lat": 34.9785422,
+  "lon": 126.7755766
+},
+{
+  "type": "node",
+  "id": 13397888508,
+  "lat": 34.9793365,
+  "lon": 126.7766502
+},
+{
+  "type": "node",
+  "id": 13397888509,
+  "lat": 34.9788564,
+  "lon": 126.7761381
+},
+{
+  "type": "node",
+  "id": 13397888510,
+  "lat": 34.9784488,
+  "lon": 126.7756231
+},
+{
+  "type": "node",
+  "id": 13397888511,
+  "lat": 34.9767526,
+  "lon": 126.7738629
+},
+{
+  "type": "node",
+  "id": 13397888528,
+  "lat": 34.9766212,
+  "lon": 126.7737367
+},
+{
+  "type": "node",
+  "id": 13397888532,
+  "lat": 34.9765097,
+  "lon": 126.7736444
+},
+{
+  "type": "node",
+  "id": 13397888533,
+  "lat": 34.9767379,
+  "lon": 126.7736216
+},
+{
+  "type": "node",
+  "id": 13397888534,
+  "lat": 34.9768637,
+  "lon": 126.7737488
+},
+{
+  "type": "node",
+  "id": 9497159129,
+  "lat": 34.9801218,
+  "lon": 126.7778416
+},
+{
+  "type": "node",
+  "id": 13397888494,
+  "lat": 34.9800275,
+  "lon": 126.7779157
+},
+{
+  "type": "node",
+  "id": 13397888513,
+  "lat": 34.9806044,
+  "lon": 126.7787196
+},
+{
+  "type": "node",
+  "id": 13397888514,
+  "lat": 34.9805198,
+  "lon": 126.7787781
+},
+{
+  "type": "node",
+  "id": 8293058083,
+  "lat": 34.9822941,
+  "lon": 126.7828017
+},
+{
+  "type": "node",
+  "id": 8293058084,
+  "lat": 34.9813145,
+  "lon": 126.7802180
+},
+{
+  "type": "node",
+  "id": 13127817192,
+  "lat": 34.9826892,
+  "lon": 126.7843776
+},
+{
+  "type": "node",
+  "id": 13127817193,
+  "lat": 34.9828991,
+  "lon": 126.7854036
+},
+{
+  "type": "node",
+  "id": 13397888482,
+  "lat": 34.9826148,
+  "lon": 126.7840521
+},
+{
+  "type": "node",
+  "id": 13397888487,
+  "lat": 34.9828382,
+  "lon": 126.7854164
+},
+{
+  "type": "node",
+  "id": 13397888488,
+  "lat": 34.9826119,
+  "lon": 126.7844030
+},
+{
+  "type": "node",
+  "id": 13397888489,
+  "lat": 34.9825395,
+  "lon": 126.7840768
+},
+{
+  "type": "node",
+  "id": 13397888490,
+  "lat": 34.9822031,
+  "lon": 126.7828608
+},
+{
+  "type": "node",
+  "id": 13397888491,
+  "lat": 34.9819464,
+  "lon": 126.7817223
+},
+{
+  "type": "node",
+  "id": 13397888492,
+  "lat": 34.9818652,
+  "lon": 126.7818014
+},
+{
+  "type": "node",
+  "id": 13397888493,
+  "lat": 34.9812399,
+  "lon": 126.7802731
+},
+{
+  "type": "node",
+  "id": 7192619434,
+  "lat": 34.9831317,
+  "lon": 126.7869767
+},
+{
+  "type": "node",
+  "id": 8293058082,
+  "lat": 34.9833879,
+  "lon": 126.7893755
+},
+{
+  "type": "node",
+  "id": 13397888485,
+  "lat": 34.9833003,
+  "lon": 126.7893914
+},
+{
+  "type": "node",
+  "id": 13397888486,
+  "lat": 34.9830423,
+  "lon": 126.7869645
+},
+{
+  "type": "node",
+  "id": 14516838196,
+  "lat": 34.9836687,
+  "lon": 126.7919531
+},
+{
+  "type": "node",
+  "id": 14516838197,
+  "lat": 34.9837442,
+  "lon": 126.7919197
+},
+{
+  "type": "node",
+  "id": 7192619433,
+  "lat": 34.9851757,
+  "lon": 126.7977420
+},
+{
+  "type": "node",
+  "id": 13397888477,
+  "lat": 34.9849430,
+  "lon": 126.7974629
+},
+{
+  "type": "node",
+  "id": 13397888483,
+  "lat": 34.9841698,
+  "lon": 126.7943371
+},
+{
+  "type": "node",
+  "id": 13397888484,
+  "lat": 34.9840787,
+  "lon": 126.7943879
+},
+{
+  "type": "node",
+  "id": 8293058081,
+  "lat": 34.9856567,
+  "lon": 126.7992565
+},
+{
+  "type": "node",
+  "id": 13397888466,
+  "lat": 34.9855413,
+  "lon": 126.7992830
+},
+{
+  "type": "node",
+  "id": 14516838182,
+  "lat": 34.9860354,
+  "lon": 126.8003518
+},
+{
+  "type": "node",
+  "id": 14516838189,
+  "lat": 34.9861361,
+  "lon": 126.8002916
+},
+{
+  "type": "node",
+  "id": 7192619431,
+  "lat": 34.9894779,
+  "lon": 126.8052459
+},
+{
+  "type": "node",
+  "id": 7192619432,
+  "lat": 34.9872909,
+  "lon": 126.8021825
+},
+{
+  "type": "node",
+  "id": 13397888464,
+  "lat": 34.9893941,
+  "lon": 126.8053202
+},
+{
+  "type": "node",
+  "id": 13397888465,
+  "lat": 34.9872184,
+  "lon": 126.8022739
+},
+{
+  "type": "node",
+  "id": 14516838178,
+  "lat": 34.9897393,
+  "lon": 126.8055009
+},
+{
+  "type": "node",
+  "id": 14516838179,
+  "lat": 34.9896661,
+  "lon": 126.8055929
+},
+{
+  "type": "node",
+  "id": 14516838181,
+  "lat": 34.9866773,
+  "lon": 126.8013489
+},
+{
+  "type": "node",
+  "id": 14516838184,
+  "lat": 34.9884231,
+  "lon": 126.8043319
+},
+{
+  "type": "node",
+  "id": 14516838185,
+  "lat": 34.9886995,
+  "lon": 126.8046133
+},
+{
+  "type": "node",
+  "id": 14516838186,
+  "lat": 34.9884586,
+  "lon": 126.8042149
+},
+{
+  "type": "node",
+  "id": 14516838187,
+  "lat": 34.9887291,
+  "lon": 126.8044885
+},
+{
+  "type": "node",
+  "id": 14516838188,
+  "lat": 34.9867706,
+  "lon": 126.8012727
+},
+{
+  "type": "node",
+  "id": 14516938510,
+  "lat": 34.9873856,
+  "lon": 126.8025427
+},
+{
+  "type": "node",
+  "id": 14516938512,
+  "lat": 34.9874777,
+  "lon": 126.8024997
+},
+{
+  "type": "node",
+  "id": 7192619430,
+  "lat": 34.9929388,
+  "lon": 126.8084883
+},
+{
+  "type": "node",
+  "id": 7662512313,
+  "lat": 34.9911718,
+  "lon": 126.8069104
+},
+{
+  "type": "node",
+  "id": 13397888456,
+  "lat": 34.9904862,
+  "lon": 126.8062297
+},
+{
+  "type": "node",
+  "id": 13397888461,
+  "lat": 34.9928622,
+  "lon": 126.8085817
+},
+{
+  "type": "node",
+  "id": 13397888462,
+  "lat": 34.9910714,
+  "lon": 126.8070023
+},
+{
+  "type": "node",
+  "id": 13397888463,
+  "lat": 34.9903697,
+  "lon": 126.8062984
+},
+{
+  "type": "node",
+  "id": 14516838177,
+  "lat": 34.9899538,
+  "lon": 126.8057102
+},
+{
+  "type": "node",
+  "id": 14516838180,
+  "lat": 34.9899094,
+  "lon": 126.8058368
+},
+{
+  "type": "node",
+  "id": 13397888016,
+  "lat": 34.9973773,
+  "lon": 126.8109356
+},
+{
+  "type": "node",
+  "id": 14516838170,
+  "lat": 34.9940039,
+  "lon": 126.8092781
+},
+{
+  "type": "node",
+  "id": 14516838171,
+  "lat": 34.9940740,
+  "lon": 126.8091660
+},
+{
+  "type": "node",
+  "id": 10066747183,
+  "lat": 35.0055115,
+  "lon": 126.8147975
+},
+{
+  "type": "node",
+  "id": 10066747184,
+  "lat": 35.0024196,
+  "lon": 126.8132882
+},
+{
+  "type": "node",
+  "id": 13397888010,
+  "lat": 35.0055412,
+  "lon": 126.8149417
+},
+{
+  "type": "node",
+  "id": 13397888015,
+  "lat": 35.0024401,
+  "lon": 126.8134224
+},
+{
+  "type": "node",
+  "id": 13397888022,
+  "lat": 35.0032926,
+  "lon": 126.8138401
+},
+{
+  "type": "node",
+  "id": 13397888023,
+  "lat": 35.0032669,
+  "lon": 126.8137018
+},
+{
+  "type": "node",
+  "id": 13397888024,
+  "lat": 35.0036580,
+  "lon": 126.8140191
+},
+{
+  "type": "node",
+  "id": 13397888025,
+  "lat": 35.0036392,
+  "lon": 126.8138835
+},
+{
+  "type": "node",
+  "id": 13397888026,
+  "lat": 35.0040256,
+  "lon": 126.8141992
+},
+{
+  "type": "node",
+  "id": 13397888027,
+  "lat": 35.0040116,
+  "lon": 126.8140653
+},
+{
+  "type": "node",
+  "id": 13397888028,
+  "lat": 35.0044158,
+  "lon": 126.8142626
+},
+{
+  "type": "node",
+  "id": 13397888029,
+  "lat": 35.0044168,
+  "lon": 126.8143908
+},
+{
+  "type": "node",
+  "id": 13397888030,
+  "lat": 35.0047857,
+  "lon": 126.8145716
+},
+{
+  "type": "node",
+  "id": 13397888031,
+  "lat": 35.0047742,
+  "lon": 126.8144376
+},
+{
+  "type": "node",
+  "id": 13397888032,
+  "lat": 35.0051635,
+  "lon": 126.8147566
+},
+{
+  "type": "node",
+  "id": 13397888033,
+  "lat": 35.0051429,
+  "lon": 126.8146175
+},
+{
+  "type": "node",
+  "id": 13397888080,
+  "lat": 35.0028664,
+  "lon": 126.8136356
+},
+{
+  "type": "node",
+  "id": 13397888081,
+  "lat": 35.0028287,
+  "lon": 126.8134879
+},
+{
+  "type": "node",
+  "id": 14516838150,
+  "lat": 35.0007627,
+  "lon": 126.8124585
+},
+{
+  "type": "node",
+  "id": 14516838151,
+  "lat": 35.0010433,
+  "lon": 126.8126008
+},
+{
+  "type": "node",
+  "id": 14516838152,
+  "lat": 35.0010071,
+  "lon": 126.8127182
+},
+{
+  "type": "node",
+  "id": 14516838153,
+  "lat": 35.0007210,
+  "lon": 126.8125666
+},
+{
+  "type": "node",
+  "id": 7192619428,
+  "lat": 35.0122346,
+  "lon": 126.8181063
+},
+{
+  "type": "node",
+  "id": 7192619429,
+  "lat": 35.0085166,
+  "lon": 126.8162768
+},
+{
+  "type": "node",
+  "id": 10066747181,
+  "lat": 35.0098550,
+  "lon": 126.8169252
+},
+{
+  "type": "node",
+  "id": 10066747182,
+  "lat": 35.0096367,
+  "lon": 126.8168152
+},
+{
+  "type": "node",
+  "id": 13397872394,
+  "lat": 35.0117344,
+  "lon": 126.8179749
+},
+{
+  "type": "node",
+  "id": 13397888002,
+  "lat": 35.0097832,
+  "lon": 126.8170192
+},
+{
+  "type": "node",
+  "id": 13397888003,
+  "lat": 35.0095690,
+  "lon": 126.8169106
+},
+{
+  "type": "node",
+  "id": 13397888004,
+  "lat": 35.0084732,
+  "lon": 126.8163745
+},
+{
+  "type": "node",
+  "id": 14516938506,
+  "lat": 35.0109527,
+  "lon": 126.8174701
+},
+{
+  "type": "node",
+  "id": 14516938507,
+  "lat": 35.0107260,
+  "lon": 126.8173575
+},
+{
+  "type": "node",
+  "id": 14516938508,
+  "lat": 35.0106756,
+  "lon": 126.8174563
+},
+{
+  "type": "node",
+  "id": 14516938509,
+  "lat": 35.0109140,
+  "lon": 126.8175677
+},
+{
+  "type": "node",
+  "id": 13397872384,
+  "lat": 35.0131510,
+  "lon": 126.8186951
+},
+{
+  "type": "node",
+  "id": 7192619426,
+  "lat": 35.0185560,
+  "lon": 126.8206395
+},
+{
+  "type": "node",
+  "id": 7192619427,
+  "lat": 35.0162220,
+  "lon": 126.8199376
+},
+{
+  "type": "node",
+  "id": 13397872350,
+  "lat": 35.0184928,
+  "lon": 126.8207566
+},
+{
+  "type": "node",
+  "id": 13397872355,
+  "lat": 35.0183267,
+  "lon": 126.8205819
+},
+{
+  "type": "node",
+  "id": 13397872385,
+  "lat": 35.0182687,
+  "lon": 126.8206967
+},
+{
+  "type": "node",
+  "id": 13397872386,
+  "lat": 35.0175666,
+  "lon": 126.8203730
+},
+{
+  "type": "node",
+  "id": 13397872387,
+  "lat": 35.0175536,
+  "lon": 126.8204955
+},
+{
+  "type": "node",
+  "id": 13397872388,
+  "lat": 35.0161927,
+  "lon": 126.8200623
+},
+{
+  "type": "node",
+  "id": 13397872389,
+  "lat": 35.0137606,
+  "lon": 126.8188235
+},
+{
+  "type": "node",
+  "id": 13397872390,
+  "lat": 35.0151088,
+  "lon": 126.8194769
+},
+{
+  "type": "node",
+  "id": 13397872393,
+  "lat": 35.0150559,
+  "lon": 126.8196012
+},
+{
+  "type": "node",
+  "id": 9378457305,
+  "lat": 35.0202750,
+  "lon": 126.8210670
+},
+{
+  "type": "node",
+  "id": 10066747180,
+  "lat": 35.0224070,
+  "lon": 126.8216058
+},
+{
+  "type": "node",
+  "id": 13397142139,
+  "lat": 35.0253475,
+  "lon": 126.8224639
+},
+{
+  "type": "node",
+  "id": 13397142140,
+  "lat": 35.0254080,
+  "lon": 126.8223482
+},
+{
+  "type": "node",
+  "id": 13397872346,
+  "lat": 35.0198726,
+  "lon": 126.8209731
+},
+{
+  "type": "node",
+  "id": 13397872348,
+  "lat": 35.0202564,
+  "lon": 126.8211858
+},
+{
+  "type": "node",
+  "id": 13397872349,
+  "lat": 35.0198538,
+  "lon": 126.8210888
+},
+{
+  "type": "node",
+  "id": 13397872359,
+  "lat": 35.0236186,
+  "lon": 126.8220299
+},
+{
+  "type": "node",
+  "id": 7192619425,
+  "lat": 35.0267925,
+  "lon": 126.8226973
+},
+{
+  "type": "node",
+  "id": 8293058078,
+  "lat": 35.0296130,
+  "lon": 126.8237967
+},
+{
+  "type": "node",
+  "id": 10066747178,
+  "lat": 35.0277554,
+  "lon": 126.8229904
+},
+{
+  "type": "node",
+  "id": 10066747179,
+  "lat": 35.0275804,
+  "lon": 126.8229317
+},
+{
+  "type": "node",
+  "id": 13397142111,
+  "lat": 35.0311763,
+  "lon": 126.8247959
+},
+{
+  "type": "node",
+  "id": 13397142134,
+  "lat": 35.0289491,
+  "lon": 126.8234706
+},
+{
+  "type": "node",
+  "id": 13397142135,
+  "lat": 35.0295730,
+  "lon": 126.8239138
+},
+{
+  "type": "node",
+  "id": 13397142136,
+  "lat": 35.0288677,
+  "lon": 126.8235796
+},
+{
+  "type": "node",
+  "id": 13397142137,
+  "lat": 35.0277544,
+  "lon": 126.8231299
+},
+{
+  "type": "node",
+  "id": 13397142138,
+  "lat": 35.0275796,
+  "lon": 126.8230706
+},
+{
+  "type": "node",
+  "id": 13397142141,
+  "lat": 35.0267772,
+  "lon": 126.8228268
+},
+{
+  "type": "node",
+  "id": 7192619424,
+  "lat": 35.0374956,
+  "lon": 126.8280440
+},
+{
+  "type": "node",
+  "id": 11737919202,
+  "lat": 35.0350964,
+  "lon": 126.8268116
+},
+{
+  "type": "node",
+  "id": 11737919203,
+  "lat": 35.0367105,
+  "lon": 126.8277053
+},
+{
+  "type": "node",
+  "id": 11737919204,
+  "lat": 35.0371922,
+  "lon": 126.8279148
+},
+{
+  "type": "node",
+  "id": 13397142005,
+  "lat": 35.0374974,
+  "lon": 126.8281783
+},
+{
+  "type": "node",
+  "id": 13397142082,
+  "lat": 35.0382311,
+  "lon": 126.8284650
+},
+{
+  "type": "node",
+  "id": 13397142085,
+  "lat": 35.0382760,
+  "lon": 126.8283409
+},
+{
+  "type": "node",
+  "id": 13397142104,
+  "lat": 35.0351687,
+  "lon": 126.8268550
+},
+{
+  "type": "node",
+  "id": 13397142105,
+  "lat": 35.0361221,
+  "lon": 126.8273997
+},
+{
+  "type": "node",
+  "id": 13397142106,
+  "lat": 35.0371917,
+  "lon": 126.8280489
+},
+{
+  "type": "node",
+  "id": 13397142107,
+  "lat": 35.0366956,
+  "lon": 126.8278253
+},
+{
+  "type": "node",
+  "id": 13397142108,
+  "lat": 35.0360830,
+  "lon": 126.8275150
+},
+{
+  "type": "node",
+  "id": 13397142109,
+  "lat": 35.0351204,
+  "lon": 126.8269776
+},
+{
+  "type": "node",
+  "id": 13397142110,
+  "lat": 35.0350485,
+  "lon": 126.8269350
+},
+{
+  "type": "node",
+  "id": 13397142116,
+  "lat": 35.0334019,
+  "lon": 126.8258886
+},
+{
+  "type": "node",
+  "id": 13397142117,
+  "lat": 35.0331524,
+  "lon": 126.8257563
+},
+{
+  "type": "node",
+  "id": 13397142118,
+  "lat": 35.0331273,
+  "lon": 126.8258739
+},
+{
+  "type": "node",
+  "id": 13397142119,
+  "lat": 35.0333751,
+  "lon": 126.8260125
+},
+{
+  "type": "node",
+  "id": 8380066118,
+  "lat": 35.0737918,
+  "lon": 126.8244622
+},
+{
+  "type": "node",
+  "id": 10066747142,
+  "lat": 35.0752163,
+  "lon": 126.8240932
+},
+{
+  "type": "node",
+  "id": 10066747159,
+  "lat": 35.0779832,
+  "lon": 126.8235134
+},
+{
+  "type": "node",
+  "id": 10066747160,
+  "lat": 35.0776733,
+  "lon": 126.8235638
+},
+{
+  "type": "node",
+  "id": 10066747163,
+  "lat": 35.0731782,
+  "lon": 126.8246146
+},
+{
+  "type": "node",
+  "id": 13397141705,
+  "lat": 35.0776850,
+  "lon": 126.8236766
+},
+{
+  "type": "node",
+  "id": 13397141706,
+  "lat": 35.0779945,
+  "lon": 126.8236234
+},
+{
+  "type": "node",
+  "id": 13397141707,
+  "lat": 35.0766297,
+  "lon": 126.8237551
+},
+{
+  "type": "node",
+  "id": 13397141708,
+  "lat": 35.0759251,
+  "lon": 126.8239163
+},
+{
+  "type": "node",
+  "id": 13397141709,
+  "lat": 35.0766457,
+  "lon": 126.8238654
+},
+{
+  "type": "node",
+  "id": 13397141710,
+  "lat": 35.0759479,
+  "lon": 126.8240232
+},
+{
+  "type": "node",
+  "id": 13397141711,
+  "lat": 35.0752650,
+  "lon": 126.8241945
+},
+{
+  "type": "node",
+  "id": 13397141712,
+  "lat": 35.0738296,
+  "lon": 126.8245512
+},
+{
+  "type": "node",
+  "id": 13397141721,
+  "lat": 35.0731990,
+  "lon": 126.8247152
+},
+{
+  "type": "node",
+  "id": 9378479924,
+  "lat": 35.0828330,
+  "lon": 126.8227191
+},
+{
+  "type": "node",
+  "id": 10066747143,
+  "lat": 35.0834896,
+  "lon": 126.8226543
+},
+{
+  "type": "node",
+  "id": 10066747154,
+  "lat": 35.0840750,
+  "lon": 126.8226353
+},
+{
+  "type": "node",
+  "id": 10066747156,
+  "lat": 35.0811971,
+  "lon": 126.8229754
+},
+{
+  "type": "node",
+  "id": 10066747161,
+  "lat": 35.0793069,
+  "lon": 126.8232589
+},
+{
+  "type": "node",
+  "id": 13132805205,
+  "lat": 35.0844886,
+  "lon": 126.8226433
+},
+{
+  "type": "node",
+  "id": 13397141666,
+  "lat": 35.0844897,
+  "lon": 126.8227640
+},
+{
+  "type": "node",
+  "id": 13397141667,
+  "lat": 35.0840608,
+  "lon": 126.8227595
+},
+{
+  "type": "node",
+  "id": 13397141668,
+  "lat": 35.0834843,
+  "lon": 126.8227769
+},
+{
+  "type": "node",
+  "id": 13397141669,
+  "lat": 35.0828453,
+  "lon": 126.8228398
+},
+{
+  "type": "node",
+  "id": 13397141670,
+  "lat": 35.0812003,
+  "lon": 126.8230931
+},
+{
+  "type": "node",
+  "id": 13397141684,
+  "lat": 35.0795241,
+  "lon": 126.8233704
+},
+{
+  "type": "node",
+  "id": 13397141700,
+  "lat": 35.0831385,
+  "lon": 126.8226812
+},
+{
+  "type": "node",
+  "id": 13397141701,
+  "lat": 35.0830554,
+  "lon": 126.8226897
+},
+{
+  "type": "node",
+  "id": 13397141702,
+  "lat": 35.0831475,
+  "lon": 126.8228075
+},
+{
+  "type": "node",
+  "id": 13397141703,
+  "lat": 35.0830640,
+  "lon": 126.8228154
+},
+{
+  "type": "node",
+  "id": 7192619419,
+  "lat": 35.0849758,
+  "lon": 126.8226787
+},
+{
+  "type": "node",
+  "id": 8380066117,
+  "lat": 35.0861515,
+  "lon": 126.8228657
+},
+{
+  "type": "node",
+  "id": 8380066120,
+  "lat": 35.0869422,
+  "lon": 126.8230794
+},
+{
+  "type": "node",
+  "id": 10066747145,
+  "lat": 35.0878125,
+  "lon": 126.8233650
+},
+{
+  "type": "node",
+  "id": 10066747147,
+  "lat": 35.0910648,
+  "lon": 126.8246649
+},
+{
+  "type": "node",
+  "id": 10066747148,
+  "lat": 35.0910931,
+  "lon": 126.8245441
+},
+{
+  "type": "node",
+  "id": 10066747152,
+  "lat": 35.0857495,
+  "lon": 126.8227898
+},
+{
+  "type": "node",
+  "id": 10867258690,
+  "lat": 35.0881139,
+  "lon": 126.8234672
+},
+{
+  "type": "node",
+  "id": 13397141650,
+  "lat": 35.0900693,
+  "lon": 126.8241851
+},
+{
+  "type": "node",
+  "id": 13397141651,
+  "lat": 35.0900396,
+  "lon": 126.8242806
+},
+{
+  "type": "node",
+  "id": 13397141652,
+  "lat": 35.0880928,
+  "lon": 126.8235600
+},
+{
+  "type": "node",
+  "id": 13397141653,
+  "lat": 35.0877917,
+  "lon": 126.8234619
+},
+{
+  "type": "node",
+  "id": 13397141654,
+  "lat": 35.0869265,
+  "lon": 126.8231736
+},
+{
+  "type": "node",
+  "id": 13397141663,
+  "lat": 35.0861633,
+  "lon": 126.8229728
+},
+{
+  "type": "node",
+  "id": 13397141664,
+  "lat": 35.0857518,
+  "lon": 126.8228890
+},
+{
+  "type": "node",
+  "id": 13397141665,
+  "lat": 35.0849765,
+  "lon": 126.8227906
+},
+{
+  "type": "node",
+  "id": 7192619422,
+  "lat": 35.0439130,
+  "lon": 126.8291873
+},
+{
+  "type": "node",
+  "id": 9378479922,
+  "lat": 35.0406353,
+  "lon": 126.8289861
+},
+{
+  "type": "node",
+  "id": 10066747175,
+  "lat": 35.0452472,
+  "lon": 126.8290843
+},
+{
+  "type": "node",
+  "id": 10066747176,
+  "lat": 35.0425037,
+  "lon": 126.8292009
+},
+{
+  "type": "node",
+  "id": 10066747177,
+  "lat": 35.0412551,
+  "lon": 126.8290775
+},
+{
+  "type": "node",
+  "id": 13397141948,
+  "lat": 35.0452548,
+  "lon": 126.8292042
+},
+{
+  "type": "node",
+  "id": 13397141949,
+  "lat": 35.0445037,
+  "lon": 126.8292815
+},
+{
+  "type": "node",
+  "id": 13397141958,
+  "lat": 35.0421019,
+  "lon": 126.8291752
+},
+{
+  "type": "node",
+  "id": 13397141959,
+  "lat": 35.0416634,
+  "lon": 126.8291318
+},
+{
+  "type": "node",
+  "id": 13397141960,
+  "lat": 35.0439102,
+  "lon": 126.8293272
+},
+{
+  "type": "node",
+  "id": 13397141961,
+  "lat": 35.0425440,
+  "lon": 126.8293172
+},
+{
+  "type": "node",
+  "id": 13397141962,
+  "lat": 35.0421459,
+  "lon": 126.8292919
+},
+{
+  "type": "node",
+  "id": 13397141963,
+  "lat": 35.0416973,
+  "lon": 126.8292418
+},
+{
+  "type": "node",
+  "id": 13397141964,
+  "lat": 35.0412946,
+  "lon": 126.8291888
+},
+{
+  "type": "node",
+  "id": 13397141998,
+  "lat": 35.0398721,
+  "lon": 126.8288057
+},
+{
+  "type": "node",
+  "id": 13397142003,
+  "lat": 35.0406095,
+  "lon": 126.8290977
+},
+{
+  "type": "node",
+  "id": 13397142004,
+  "lat": 35.0398532,
+  "lon": 126.8289421
+},
+{
+  "type": "node",
+  "id": 13397142083,
+  "lat": 35.0390139,
+  "lon": 126.8287280
+},
+{
+  "type": "node",
+  "id": 13397142084,
+  "lat": 35.0390302,
+  "lon": 126.8285944
+},
+{
+  "type": "node",
+  "id": 7192619423,
+  "lat": 35.0511937,
+  "lon": 126.8283628
+},
+{
+  "type": "node",
+  "id": 10066747174,
+  "lat": 35.0505333,
+  "lon": 126.8284379
+},
+{
+  "type": "node",
+  "id": 13397141947,
+  "lat": 35.0505416,
+  "lon": 126.8285571
+},
+{
+  "type": "node",
+  "id": 13397141974,
+  "lat": 35.0456500,
+  "lon": 126.8291582
+},
+{
+  "type": "node",
+  "id": 13397141975,
+  "lat": 35.0456517,
+  "lon": 126.8290349
+},
+{
+  "type": "node",
+  "id": 13397141976,
+  "lat": 35.0460400,
+  "lon": 126.8291103
+},
+{
+  "type": "node",
+  "id": 13397141977,
+  "lat": 35.0460370,
+  "lon": 126.8289878
+},
+{
+  "type": "node",
+  "id": 13397141978,
+  "lat": 35.0464268,
+  "lon": 126.8290628
+},
+{
+  "type": "node",
+  "id": 13397141979,
+  "lat": 35.0464246,
+  "lon": 126.8289404
+},
+{
+  "type": "node",
+  "id": 13397141980,
+  "lat": 35.0468134,
+  "lon": 126.8288928
+},
+{
+  "type": "node",
+  "id": 13397141981,
+  "lat": 35.0468122,
+  "lon": 126.8290154
+},
+{
+  "type": "node",
+  "id": 13397141982,
+  "lat": 35.0471842,
+  "lon": 126.8289697
+},
+{
+  "type": "node",
+  "id": 13397141983,
+  "lat": 35.0471802,
+  "lon": 126.8288480
+},
+{
+  "type": "node",
+  "id": 13397141984,
+  "lat": 35.0476308,
+  "lon": 126.8289148
+},
+{
+  "type": "node",
+  "id": 13397141985,
+  "lat": 35.0476313,
+  "lon": 126.8287928
+},
+{
+  "type": "node",
+  "id": 13397141986,
+  "lat": 35.0480793,
+  "lon": 126.8288597
+},
+{
+  "type": "node",
+  "id": 13397141987,
+  "lat": 35.0480783,
+  "lon": 126.8287381
+},
+{
+  "type": "node",
+  "id": 13397141988,
+  "lat": 35.0485147,
+  "lon": 126.8288062
+},
+{
+  "type": "node",
+  "id": 13397141989,
+  "lat": 35.0485186,
+  "lon": 126.8286843
+},
+{
+  "type": "node",
+  "id": 13397141990,
+  "lat": 35.0489560,
+  "lon": 126.8287519
+},
+{
+  "type": "node",
+  "id": 13397141991,
+  "lat": 35.0489599,
+  "lon": 126.8286303
+},
+{
+  "type": "node",
+  "id": 13397141992,
+  "lat": 35.0493978,
+  "lon": 126.8286977
+},
+{
+  "type": "node",
+  "id": 13397141993,
+  "lat": 35.0493896,
+  "lon": 126.8285778
+},
+{
+  "type": "node",
+  "id": 13397141994,
+  "lat": 35.0497894,
+  "lon": 126.8286495
+},
+{
+  "type": "node",
+  "id": 13397141995,
+  "lat": 35.0497866,
+  "lon": 126.8285292
+},
+{
+  "type": "node",
+  "id": 13397141996,
+  "lat": 35.0501655,
+  "lon": 126.8286033
+},
+{
+  "type": "node",
+  "id": 13397141997,
+  "lat": 35.0501599,
+  "lon": 126.8284836
+},
+{
+  "type": "node",
+  "id": 10066747169,
+  "lat": 35.0563961,
+  "lon": 126.8277140
+},
+{
+  "type": "node",
+  "id": 10066747170,
+  "lat": 35.0559168,
+  "lon": 126.8277818
+},
+{
+  "type": "node",
+  "id": 10066747171,
+  "lat": 35.0555520,
+  "lon": 126.8278274
+},
+{
+  "type": "node",
+  "id": 10066747172,
+  "lat": 35.0528921,
+  "lon": 126.8281497
+},
+{
+  "type": "node",
+  "id": 10066747173,
+  "lat": 35.0526365,
+  "lon": 126.8281804
+},
+{
+  "type": "node",
+  "id": 13397141783,
+  "lat": 35.0564040,
+  "lon": 126.8278495
+},
+{
+  "type": "node",
+  "id": 13397141784,
+  "lat": 35.0578353,
+  "lon": 126.8276747
+},
+{
+  "type": "node",
+  "id": 13397141871,
+  "lat": 35.0559429,
+  "lon": 126.8278990
+},
+{
+  "type": "node",
+  "id": 13397141872,
+  "lat": 35.0555802,
+  "lon": 126.8279407
+},
+{
+  "type": "node",
+  "id": 13397141873,
+  "lat": 35.0528452,
+  "lon": 126.8282823
+},
+{
+  "type": "node",
+  "id": 13397141878,
+  "lat": 35.0525880,
+  "lon": 126.8283105
+},
+{
+  "type": "node",
+  "id": 7192619421,
+  "lat": 35.0620695,
+  "lon": 126.8270218
+},
+{
+  "type": "node",
+  "id": 10066747168,
+  "lat": 35.0602472,
+  "lon": 126.8272355
+},
+{
+  "type": "node",
+  "id": 13397141769,
+  "lat": 35.0618389,
+  "lon": 126.8270443
+},
+{
+  "type": "node",
+  "id": 13397141770,
+  "lat": 35.0624846,
+  "lon": 126.8269879
+},
+{
+  "type": "node",
+  "id": 13397141771,
+  "lat": 35.0639373,
+  "lon": 126.8268107
+},
+{
+  "type": "node",
+  "id": 13397141773,
+  "lat": 35.0650261,
+  "lon": 126.8266353
+},
+{
+  "type": "node",
+  "id": 13397141777,
+  "lat": 35.0649717,
+  "lon": 126.8267725
+},
+{
+  "type": "node",
+  "id": 13397141778,
+  "lat": 35.0646815,
+  "lon": 126.8268228
+},
+{
+  "type": "node",
+  "id": 13397141779,
+  "lat": 35.0641073,
+  "lon": 126.8269198
+},
+{
+  "type": "node",
+  "id": 13397141780,
+  "lat": 35.0634608,
+  "lon": 126.8269952
+},
+{
+  "type": "node",
+  "id": 13397141781,
+  "lat": 35.0620896,
+  "lon": 126.8271592
+},
+{
+  "type": "node",
+  "id": 13397141782,
+  "lat": 35.0618570,
+  "lon": 126.8271894
+},
+{
+  "type": "node",
+  "id": 13397141789,
+  "lat": 35.0595936,
+  "lon": 126.8274625
+},
+{
+  "type": "node",
+  "id": 13397141790,
+  "lat": 35.0609432,
+  "lon": 126.8271519
+},
+{
+  "type": "node",
+  "id": 13397141794,
+  "lat": 35.0592214,
+  "lon": 126.8273630
+},
+{
+  "type": "node",
+  "id": 7192619420,
+  "lat": 35.0703359,
+  "lon": 126.8253202
+},
+{
+  "type": "node",
+  "id": 9378479923,
+  "lat": 35.0683670,
+  "lon": 126.8258325
+},
+{
+  "type": "node",
+  "id": 10066747164,
+  "lat": 35.0689561,
+  "lon": 126.8256735
+},
+{
+  "type": "node",
+  "id": 10066747165,
+  "lat": 35.0665403,
+  "lon": 126.8262831
+},
+{
+  "type": "node",
+  "id": 13397141722,
+  "lat": 35.0704311,
+  "lon": 126.8254283
+},
+{
+  "type": "node",
+  "id": 13397141723,
+  "lat": 35.0691025,
+  "lon": 126.8257672
+},
+{
+  "type": "node",
+  "id": 13397141724,
+  "lat": 35.0683905,
+  "lon": 126.8259373
+},
+{
+  "type": "node",
+  "id": 13397141772,
+  "lat": 35.0652777,
+  "lon": 126.8265795
+},
+{
+  "type": "node",
+  "id": 13397141774,
+  "lat": 35.0665564,
+  "lon": 126.8264182
+},
+{
+  "type": "node",
+  "id": 13397141775,
+  "lat": 35.0657722,
+  "lon": 126.8266033
+},
+{
+  "type": "node",
+  "id": 13397141776,
+  "lat": 35.0653844,
+  "lon": 126.8266878
+},
+{
+  "type": "node",
+  "id": 13397141848,
+  "lat": 35.0696115,
+  "lon": 126.8256374
+},
+{
+  "type": "node",
+  "id": 13397141849,
+  "lat": 35.0699586,
+  "lon": 126.8255489
+},
+{
+  "type": "node",
+  "id": 13397141850,
+  "lat": 35.0698825,
+  "lon": 126.8254363
+},
+{
+  "type": "node",
+  "id": 13397141851,
+  "lat": 35.0695381,
+  "lon": 126.8255244
+},
+{
+  "type": "node",
+  "id": 7192619417,
+  "lat": 35.0921363,
+  "lon": 126.8249450
+},
+{
+  "type": "node",
+  "id": 13397141578,
+  "lat": 35.0920962,
+  "lon": 126.8250516
+},
+{
+  "type": "node",
+  "id": 8380066123,
+  "lat": 35.0934562,
+  "lon": 126.8254064
+},
+{
+  "type": "node",
+  "id": 13397141571,
+  "lat": 35.0957554,
+  "lon": 126.8262277
+},
+{
+  "type": "node",
+  "id": 13397141576,
+  "lat": 35.0955788,
+  "lon": 126.8262989
+},
+{
+  "type": "node",
+  "id": 13397141577,
+  "lat": 35.0932660,
+  "lon": 126.8254642
+},
+{
+  "type": "node",
+  "id": 13397141579,
+  "lat": 35.0948296,
+  "lon": 126.8260285
+},
+{
+  "type": "node",
+  "id": 13397141580,
+  "lat": 35.0949411,
+  "lon": 126.8259368
+},
+{
+  "type": "node",
+  "id": 13397141581,
+  "lat": 35.0952377,
+  "lon": 126.8261758
+},
+{
+  "type": "node",
+  "id": 13397141582,
+  "lat": 35.0953482,
+  "lon": 126.8260822
+},
+{
+  "type": "node",
+  "id": 13397141583,
+  "lat": 35.0943038,
+  "lon": 126.8258387
+},
+{
+  "type": "node",
+  "id": 13397141584,
+  "lat": 35.0944098,
+  "lon": 126.8257470
+},
+{
+  "type": "node",
+  "id": 13397141585,
+  "lat": 35.0937638,
+  "lon": 126.8256439
+},
+{
+  "type": "node",
+  "id": 13397141586,
+  "lat": 35.0938562,
+  "lon": 126.8255493
+},
+{
+  "type": "node",
+  "id": 9378479925,
+  "lat": 35.1021907,
+  "lon": 126.8284041
+},
+{
+  "type": "node",
+  "id": 13397141561,
+  "lat": 35.1021725,
+  "lon": 126.8285362
+},
+{
+  "type": "node",
+  "id": 13397141562,
+  "lat": 35.1042541,
+  "lon": 126.8291112
+},
+{
+  "type": "node",
+  "id": 13397141572,
+  "lat": 35.0983023,
+  "lon": 126.8271837
+},
+{
+  "type": "node",
+  "id": 13397141573,
+  "lat": 35.0999465,
+  "lon": 126.8277577
+},
+{
+  "type": "node",
+  "id": 13397141574,
+  "lat": 35.0999246,
+  "lon": 126.8278579
+},
+{
+  "type": "node",
+  "id": 13397141575,
+  "lat": 35.0982830,
+  "lon": 126.8272784
+},
+{
+  "type": "node",
+  "id": 7192619416,
+  "lat": 35.1087059,
+  "lon": 126.8298955
+},
+{
+  "type": "node",
+  "id": 9378479926,
+  "lat": 35.1100757,
+  "lon": 126.8303462
+},
+{
+  "type": "node",
+  "id": 13397141511,
+  "lat": 35.1105321,
+  "lon": 126.8305453
+},
+{
+  "type": "node",
+  "id": 13397141527,
+  "lat": 35.1095770,
+  "lon": 126.8301472
+},
+{
+  "type": "node",
+  "id": 13397141528,
+  "lat": 35.1096202,
+  "lon": 126.8302990
+},
+{
+  "type": "node",
+  "id": 13397141529,
+  "lat": 35.1100783,
+  "lon": 126.8304783
+},
+{
+  "type": "node",
+  "id": 13397141530,
+  "lat": 35.1105429,
+  "lon": 126.8306899
+},
+{
+  "type": "node",
+  "id": 13397141537,
+  "lat": 35.1069877,
+  "lon": 126.8296480
+},
+{
+  "type": "node",
+  "id": 13397141555,
+  "lat": 35.1086383,
+  "lon": 126.8299933
+},
+{
+  "type": "node",
+  "id": 13397141556,
+  "lat": 35.1092577,
+  "lon": 126.8300428
+},
+{
+  "type": "node",
+  "id": 13397141557,
+  "lat": 35.1092238,
+  "lon": 126.8301622
+},
+{
+  "type": "node",
+  "id": 13397141558,
+  "lat": 35.1084408,
+  "lon": 126.8298333
+},
+{
+  "type": "node",
+  "id": 13397141559,
+  "lat": 35.1083742,
+  "lon": 126.8299311
+},
+{
+  "type": "node",
+  "id": 13397141560,
+  "lat": 35.1070069,
+  "lon": 126.8295463
+},
+{
+  "type": "node",
+  "id": 7192619415,
+  "lat": 35.1113381,
+  "lon": 126.8309789
+},
+{
+  "type": "node",
+  "id": 13397141512,
+  "lat": 35.1109616,
+  "lon": 126.8307647
+},
+{
+  "type": "node",
+  "id": 13397141531,
+  "lat": 35.1109568,
+  "lon": 126.8308980
+},
+{
+  "type": "node",
+  "id": 13397141532,
+  "lat": 35.1113887,
+  "lon": 126.8311493
+},
+{
+  "type": "node",
+  "id": 13397141533,
+  "lat": 35.1119526,
+  "lon": 126.8315142
+},
+{
+  "type": "node",
+  "id": 13397141536,
+  "lat": 35.1119584,
+  "lon": 126.8313865
+},
+{
+  "type": "node",
+  "id": 8380066126,
+  "lat": 35.1141458,
+  "lon": 126.8333121
+},
+{
+  "type": "node",
+  "id": 13397122962,
+  "lat": 35.1141018,
+  "lon": 126.8334043
+},
+{
+  "type": "node",
+  "id": 13397141507,
+  "lat": 35.1131093,
+  "lon": 126.8322881
+},
+{
+  "type": "node",
+  "id": 13397141508,
+  "lat": 35.1128251,
+  "lon": 126.8320493
+},
+{
+  "type": "node",
+  "id": 13397141509,
+  "lat": 35.1136076,
+  "lon": 126.8328998
+},
+{
+  "type": "node",
+  "id": 13397141510,
+  "lat": 35.1130518,
+  "lon": 126.8323859
+},
+{
+  "type": "node",
+  "id": 13397141534,
+  "lat": 35.1127822,
+  "lon": 126.8321479
+},
+{
+  "type": "node",
+  "id": 13397141535,
+  "lat": 35.1136612,
+  "lon": 126.8328142
+},
+{
+  "type": "node",
+  "id": 7192619414,
+  "lat": 35.1176372,
+  "lon": 126.8371565
+},
+{
+  "type": "node",
+  "id": 10891055396,
+  "lat": 35.1188552,
+  "lon": 126.8383176
+},
+{
+  "type": "node",
+  "id": 13397122963,
+  "lat": 35.1175686,
+  "lon": 126.8372335
+},
+{
+  "type": "node",
+  "id": 13397122987,
+  "lat": 35.1180826,
+  "lon": 126.8377544
+},
+{
+  "type": "node",
+  "id": 13397122988,
+  "lat": 35.1181189,
+  "lon": 126.8376563
+},
+{
+  "type": "node",
+  "id": 7192619410,
+  "lat": 35.1270729,
+  "lon": 126.8383494
+},
+{
+  "type": "node",
+  "id": 10005624091,
+  "lat": 35.1268546,
+  "lon": 126.8383677
+},
+{
+  "type": "node",
+  "id": 7192619413,
+  "lat": 35.1221152,
+  "lon": 126.8396448
+},
+{
+  "type": "node",
+  "id": 8380066127,
+  "lat": 35.1209644,
+  "lon": 126.8394715
+},
+{
+  "type": "node",
+  "id": 10891055391,
+  "lat": 35.1236445,
+  "lon": 126.8394553
+},
+{
+  "type": "node",
+  "id": 10891055392,
+  "lat": 35.1230487,
+  "lon": 126.8395842
+},
+{
+  "type": "node",
+  "id": 10891055393,
+  "lat": 35.1225449,
+  "lon": 126.8396395
+},
+{
+  "type": "node",
+  "id": 10891055394,
+  "lat": 35.1196565,
+  "lon": 126.8389169
+},
+{
+  "type": "node",
+  "id": 10891055395,
+  "lat": 35.1193023,
+  "lon": 126.8386807
+},
+{
+  "type": "node",
+  "id": 13397122934,
+  "lat": 35.1217355,
+  "lon": 126.8396177
+},
+{
+  "type": "node",
+  "id": 13397122944,
+  "lat": 35.1213789,
+  "lon": 126.8395619
+},
+{
+  "type": "node",
+  "id": 13397122945,
+  "lat": 35.1205867,
+  "lon": 126.8393603
+},
+{
+  "type": "node",
+  "id": 13397122946,
+  "lat": 35.1201613,
+  "lon": 126.8391862
+},
+{
+  "type": "node",
+  "id": 13397122950,
+  "lat": 35.1236527,
+  "lon": 126.8395833
+},
+{
+  "type": "node",
+  "id": 13397122951,
+  "lat": 35.1230013,
+  "lon": 126.8397210
+},
+{
+  "type": "node",
+  "id": 13397122952,
+  "lat": 35.1225075,
+  "lon": 126.8397607
+},
+{
+  "type": "node",
+  "id": 13397122953,
+  "lat": 35.1220543,
+  "lon": 126.8397747
+},
+{
+  "type": "node",
+  "id": 13397122954,
+  "lat": 35.1217022,
+  "lon": 126.8397418
+},
+{
+  "type": "node",
+  "id": 13397122955,
+  "lat": 35.1213392,
+  "lon": 126.8396884
+},
+{
+  "type": "node",
+  "id": 13397122956,
+  "lat": 35.1208886,
+  "lon": 126.8395857
+},
+{
+  "type": "node",
+  "id": 13397122957,
+  "lat": 35.1205766,
+  "lon": 126.8394793
+},
+{
+  "type": "node",
+  "id": 13397122958,
+  "lat": 35.1201317,
+  "lon": 126.8392922
+},
+{
+  "type": "node",
+  "id": 13397122959,
+  "lat": 35.1196036,
+  "lon": 126.8390113
+},
+{
+  "type": "node",
+  "id": 13397122960,
+  "lat": 35.1192574,
+  "lon": 126.8387751
+},
+{
+  "type": "node",
+  "id": 13397122961,
+  "lat": 35.1188146,
+  "lon": 126.8384152
+},
+{
+  "type": "node",
+  "id": 13397122985,
+  "lat": 35.1233311,
+  "lon": 126.8396594
+},
+{
+  "type": "node",
+  "id": 13397122986,
+  "lat": 35.1233365,
+  "lon": 126.8395349
+},
+{
+  "type": "node",
+  "id": 7192619411,
+  "lat": 35.1249237,
+  "lon": 126.8390556
+},
+{
+  "type": "node",
+  "id": 7192619412,
+  "lat": 35.1242006,
+  "lon": 126.8392953
+},
+{
+  "type": "node",
+  "id": 10891055390,
+  "lat": 35.1261171,
+  "lon": 126.8386077
+},
+{
+  "type": "node",
+  "id": 13397122915,
+  "lat": 35.1270746,
+  "lon": 126.8384928
+},
+{
+  "type": "node",
+  "id": 13397122916,
+  "lat": 35.1249498,
+  "lon": 126.8391777
+},
+{
+  "type": "node",
+  "id": 13397122947,
+  "lat": 35.1248604,
+  "lon": 126.8390801
+},
+{
+  "type": "node",
+  "id": 13397122948,
+  "lat": 35.1248820,
+  "lon": 126.8392004
+},
+{
+  "type": "node",
+  "id": 13397122949,
+  "lat": 35.1242181,
+  "lon": 126.8394117
+},
+{
+  "type": "node",
+  "id": 13397122993,
+  "lat": 35.1265838,
+  "lon": 126.8385840
+},
+{
+  "type": "node",
+  "id": 13398150675,
+  "lat": 35.1276534,
+  "lon": 126.8384686
+},
+{
+  "type": "node",
+  "id": 13398150676,
+  "lat": 35.1276758,
+  "lon": 126.8384054
 },
 {
   "type": "node",
