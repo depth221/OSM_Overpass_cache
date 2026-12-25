@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API via overpass-rust v.0.3.7",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T23:08:18Z",
-    "timestamp_areas_base": "2026-12-24T19:32:36Z",
+    "timestamp_osm_base": "2026-12-25T23:05:08Z",
+    "timestamp_areas_base": "2026-12-25T22:45:50Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -121654,28 +121654,6 @@
     "layer": "1",
     "name": "거가대로",
     "name:en": "Geoga-daero",
-    "name:ko": "거가대로",
-    "name:ko-Latn": "Geogadaero",
-    "oneway": "yes",
-    "ref": "58"
-  }
-},
-{
-  "type": "way",
-  "id": 415770215,
-  "nodes": [
-    1426913592,
-    1426913590,
-    4167255930,
-    1426913584,
-    2488893646
-  ],
-  "tags": {
-    "expressway": "yes",
-    "highway": "trunk",
-    "name": "거가대로",
-    "name:en": "Geoga-daero",
-    "name:ja": "巨加大路",
     "name:ko": "거가대로",
     "name:ko-Latn": "Geogadaero",
     "oneway": "yes",
@@ -509650,12 +509628,6 @@
 },
 {
   "type": "node",
-  "id": 1426913584,
-  "lat": 35.0317661,
-  "lon": 128.8230745
-},
-{
-  "type": "node",
   "id": 1426913585,
   "lat": 35.0317412,
   "lon": 128.8231679
@@ -509746,12 +509718,6 @@
 },
 {
   "type": "node",
-  "id": 4167255930,
-  "lat": 35.0328119,
-  "lon": 128.8239681
-},
-{
-  "type": "node",
   "id": 1426913587,
   "lat": 35.0340981,
   "lon": 128.8251978
@@ -509761,12 +509727,6 @@
   "id": 1426913589,
   "lat": 35.0346644,
   "lon": 128.8255646
-},
-{
-  "type": "node",
-  "id": 1426913590,
-  "lat": 35.0333517,
-  "lon": 128.8244022
 },
 {
   "type": "node",
