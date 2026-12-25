@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T23:02:15Z",
-    "timestamp_areas_base": "2026-12-24T17:57:21Z",
+    "timestamp_osm_base": "2026-12-25T23:00:04Z",
+    "timestamp_areas_base": "2026-12-25T21:34:43Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -45672,7 +45672,9 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
-    "oneway": "yes"
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -45705,6 +45707,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -45731,7 +45734,9 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
-    "oneway": "yes"
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -45754,6 +45759,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -45778,7 +45784,9 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
-    "oneway": "yes"
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -45799,7 +45807,9 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
-    "oneway": "yes"
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -45827,6 +45837,8 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14",
     "tunnel": "yes"
   }
 },
@@ -45848,7 +45860,9 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
-    "oneway": "yes"
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -45876,7 +45890,9 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
-    "oneway": "yes"
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -45903,6 +45919,8 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14",
     "tunnel": "yes"
   }
 },
@@ -45924,6 +45942,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -45956,6 +45975,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -293754,6 +293774,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "tunnel": "yes"
   }
@@ -334088,11 +334109,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -383639,6 +383659,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -383668,6 +383689,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -404984,11 +405006,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -405022,10 +405043,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405058,10 +405078,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405091,10 +405110,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405125,10 +405143,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405160,10 +405177,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405194,10 +405210,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405233,11 +405248,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -405273,11 +405287,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -405301,10 +405314,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405328,10 +405340,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405358,11 +405369,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -405392,11 +405402,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -405421,10 +405430,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405449,10 +405457,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405488,10 +405495,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405527,10 +405533,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405555,10 +405560,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405583,10 +405587,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405622,10 +405625,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405654,6 +405656,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -405689,10 +405692,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405730,9 +405732,8 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
-    "ref": "14",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -405776,9 +405777,8 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
-    "ref": "14",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -405810,11 +405810,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -405841,10 +405840,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405871,10 +405869,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405899,10 +405896,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405927,10 +405923,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -405960,11 +405955,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -405993,11 +405987,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -406023,10 +406016,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -406051,10 +406043,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -406081,10 +406072,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -406111,10 +406101,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -406139,10 +406128,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -406167,10 +406155,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -406201,11 +406188,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -406234,11 +406220,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -408148,6 +408133,7 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -408169,6 +408155,7 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -408196,10 +408183,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -408225,11 +408211,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -408262,10 +408247,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -408294,6 +408278,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -408317,6 +408302,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -408345,11 +408331,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -408383,11 +408368,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -408417,6 +408401,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -408447,10 +408432,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -408473,6 +408457,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -408498,6 +408483,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -408526,10 +408512,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -408553,6 +408538,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -408582,10 +408568,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -408610,10 +408595,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -408634,6 +408618,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -408661,11 +408646,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -408687,6 +408671,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -408714,10 +408699,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -408738,6 +408722,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -408766,11 +408751,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -408792,6 +408776,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -408821,10 +408806,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -408847,6 +408831,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -408876,11 +408861,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -408905,6 +408889,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -408933,11 +408918,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -408959,6 +408943,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -408987,10 +408972,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -409011,6 +408995,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -409048,6 +409033,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -409089,10 +409075,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -409114,6 +409099,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -409142,11 +409128,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -409171,10 +409156,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -409195,6 +409179,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -455342,6 +455327,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "tunnel": "yes"
   }
@@ -455369,6 +455355,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "tunnel": "yes"
   }
@@ -455394,6 +455381,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14"
   }
 },
@@ -455419,6 +455407,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14"
   }
 },
@@ -455451,6 +455440,8 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14",
     "tunnel": "yes"
   }
 },
@@ -467001,6 +466992,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -467025,6 +467017,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -478581,6 +478574,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -478603,6 +478597,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -504139,10 +504134,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -504163,6 +504157,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -504191,6 +504186,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -504225,11 +504221,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -504250,6 +504245,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -504276,10 +504272,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -504305,11 +504300,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -504331,6 +504325,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -504354,6 +504349,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -504380,10 +504376,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -504408,10 +504403,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -504432,6 +504426,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -504458,10 +504453,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -504489,10 +504483,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -504516,6 +504509,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -504538,6 +504532,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -504561,6 +504556,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -504589,11 +504585,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -504623,9 +504618,8 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
-    "ref": "14",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -504656,9 +504650,8 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
-    "ref": "14",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -507551,6 +507544,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507575,6 +507569,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507601,6 +507596,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507636,6 +507632,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507660,6 +507657,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507696,6 +507694,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507720,6 +507719,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507746,6 +507746,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507771,6 +507772,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507795,6 +507797,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507819,6 +507822,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507844,6 +507848,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507870,6 +507875,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -507898,10 +507904,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -507924,6 +507929,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508015,6 +508021,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508041,6 +508048,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508063,6 +508071,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508089,10 +508098,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508113,6 +508121,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508139,10 +508148,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508168,11 +508176,10 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
-    "tunnel": "yes",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "tunnel": "yes"
   }
 },
 {
@@ -508194,6 +508201,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02",
     "tunnel": "yes"
@@ -508218,6 +508226,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508245,10 +508254,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508269,6 +508277,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508295,10 +508304,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508323,10 +508331,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508347,6 +508354,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508369,6 +508377,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508395,10 +508404,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508421,6 +508429,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508449,10 +508458,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508477,9 +508485,8 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
-    "ref": "14",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -508504,9 +508511,8 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
-    "ref": "14",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -508526,6 +508532,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14"
   }
 },
@@ -508546,6 +508553,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14"
   }
 },
@@ -508566,6 +508574,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14"
   }
 },
@@ -508586,6 +508595,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14"
   }
 },
@@ -508608,6 +508618,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508628,7 +508639,9 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
-    "oneway": "yes"
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -508649,7 +508662,9 @@
     "name:zh": "咸陽蔚山高速公路",
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
-    "oneway": "yes"
+    "oneway": "yes",
+    "operator": "한국도로공사",
+    "ref": "14"
   }
 },
 {
@@ -508669,6 +508684,7 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
     "start_date": "2026-12-02"
   }
@@ -508694,10 +508710,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508723,10 +508738,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508751,10 +508765,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
@@ -508780,10 +508793,9 @@
     "name:zh-Hans": "咸阳蔚山高速公路",
     "name:zh-Hant": "咸陽蔚山高速公路",
     "oneway": "yes",
+    "operator": "한국도로공사",
     "ref": "14",
-    "start_date": "2026-12-02",
-    "wikidata": "Q6840459",
-    "wikipedia": "ko:함양울산고속도로"
+    "start_date": "2026-12-02"
   }
 },
 {
