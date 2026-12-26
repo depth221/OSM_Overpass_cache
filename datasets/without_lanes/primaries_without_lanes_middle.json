@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-25T23:07:09Z",
-    "timestamp_areas_base": "2026-12-25T21:34:43Z",
+    "timestamp_osm_base": "2026-12-26T22:18:19Z",
+    "timestamp_areas_base": "2026-12-26T19:17:13Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -6530,9 +6530,7 @@
   "type": "way",
   "id": 47234014,
   "nodes": [
-    601728848,
-    9567413799,
-    601728826
+    601728848
   ],
   "tags": {
     "bicycle": "no",
@@ -6556,6 +6554,7 @@
   "id": 47234015,
   "nodes": [
     601728850,
+    14523974677,
     9567413794,
     601728833
   ],
@@ -15867,18 +15866,11 @@
   "id": 86096521,
   "nodes": [
     601728826,
-    601728849,
-    601728847
+    14523974682
   ],
   "tags": {
     "bicycle": "no",
-    "bridge": "yes",
-    "bridge:name": "영동대교 (Yeongdongdaegyo)",
-    "bridge:name:en": "Yeongdongdaegyo",
-    "bridge:name:ko": "영동대교",
-    "bridge:name:ko-Latn": "Yeongdongdaegyo",
     "highway": "primary",
-    "layer": "1",
     "name": "동일로",
     "name:en": "Dongil-ro",
     "name:ja": "永東大橋",
@@ -15897,20 +15889,21 @@
   "nodes": [
     601728827,
     9567413800,
-    601728850
+    14524040533
   ],
   "tags": {
-    "bridge": "yes",
-    "bridge:structure": "beam",
+    "bicycle": "no",
     "highway": "primary",
     "lane_markings": "yes",
-    "layer": "1",
-    "name": "영동대교북단고가차도",
-    "name:ko": "영동대교북단고가차도",
+    "name": "동일로",
+    "name:en": "Dongil-ro",
+    "name:ko": "동일로",
     "name:ko-Latn": "Dongil-ro",
     "oneway": "yes",
     "ref": "47",
-    "surface": "asphalt"
+    "surface": "asphalt",
+    "wikidata": "Q12593533",
+    "wikipedia": "ko:동일로"
   }
 },
 {
@@ -20131,24 +20124,6 @@
     "ref": "92",
     "surface": "asphalt",
     "tunnel": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 174870618,
-  "nodes": [
-    436864158,
-    1855204537
-  ],
-  "tags": {
-    "bridge": "viaduct",
-    "highway": "primary",
-    "layer": "1",
-    "name": "왕십리로",
-    "name:en": "Wangsimni-ro",
-    "name:ja": "往十里路",
-    "name:ko": "왕십리로",
-    "oneway": "yes"
   }
 },
 {
@@ -40103,7 +40078,8 @@
     "name": "태백산로",
     "name:en": "Taebaeksan-ro",
     "name:ko": "태백산로",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -46033,7 +46009,8 @@
     "name": "태백산로",
     "name:en": "Taebaeksan-ro",
     "name:ko": "태백산로",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -64504,8 +64481,7 @@
   "id": 520474654,
   "nodes": [
     601728852,
-    9567413796,
-    9567413792,
+    14523974671,
     601728848
   ],
   "tags": {
@@ -66076,7 +66052,8 @@
     "name": "태백산로",
     "name:en": "Taebaeksan-ro",
     "name:ko": "태백산로",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -66093,7 +66070,8 @@
     "bridge:structure": "beam",
     "highway": "primary",
     "layer": "1",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -89569,7 +89547,8 @@
     "bridge:structure": "beam",
     "highway": "primary",
     "layer": "1",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -94751,7 +94730,7 @@
   "id": 603067515,
   "nodes": [
     601728855,
-    601728827
+    14523974693
   ],
   "tags": {
     "bridge": "yes",
@@ -108970,7 +108949,8 @@
     "name": "태백산로",
     "name:en": "Taebaeksan-ro",
     "name:ko": "태백산로",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -108986,7 +108966,8 @@
     "bridge:name:ko": "칠랑교",
     "highway": "primary",
     "layer": "1",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -149051,24 +149032,6 @@
 },
 {
   "type": "way",
-  "id": 1040130975,
-  "nodes": [
-    9577113362,
-    9577113361
-  ],
-  "tags": {
-    "bridge": "viaduct",
-    "highway": "primary",
-    "layer": "1",
-    "name": "왕십리로",
-    "name:en": "Wangsimni-ro",
-    "name:ja": "往十里路",
-    "name:ko": "왕십리로",
-    "oneway": "yes"
-  }
-},
-{
-  "type": "way",
   "id": 1042092115,
   "nodes": [
     9593164252,
@@ -167560,7 +167523,8 @@
     "name": "태백산로",
     "name:en": "Taebaeksan-ro",
     "name:ko": "태백산로",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -193001,6 +192965,7 @@
     "bridge": "yes",
     "highway": "primary",
     "layer": "1",
+    "name": "춘화대교",
     "ref": "5"
   }
 },
@@ -197488,7 +197453,8 @@
     "name": "태백산로",
     "name:en": "Taebaeksan-ro",
     "name:ko": "태백산로",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -197505,7 +197471,8 @@
     "name": "태백산로",
     "name:en": "Taebaeksan-ro",
     "name:ko": "태백산로",
-    "ref": "31"
+    "ref": "31",
+    "surface": "asphalt"
   }
 },
 {
@@ -203392,6 +203359,153 @@
     "name:ko": "영서로",
     "oneway": "yes",
     "ref": "5;56"
+  }
+},
+{
+  "type": "way",
+  "id": 1597776168,
+  "nodes": [
+    14523974693,
+    601728827
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "동일로",
+    "name:en": "Dongil-ro",
+    "name:ko": "동일로",
+    "name:ko-Latn": "Dongil-ro",
+    "oneway": "yes",
+    "ref": "47",
+    "surface": "asphalt",
+    "wikidata": "Q12593533",
+    "wikipedia": "ko:동일로"
+  }
+},
+{
+  "type": "way",
+  "id": 1597776172,
+  "nodes": [
+    14523974682,
+    601728849,
+    601728847
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "bridge:name": "영동대교 (Yeongdongdaegyo)",
+    "bridge:name:en": "Yeongdongdaegyo",
+    "bridge:name:ko": "영동대교",
+    "bridge:name:ko-Latn": "Yeongdongdaegyo",
+    "highway": "primary",
+    "layer": "1",
+    "name": "동일로",
+    "name:en": "Dongil-ro",
+    "name:ja": "永東大橋",
+    "name:ko": "동일로",
+    "not:name": "영동대로 (Yeongdong-daero)",
+    "oneway": "yes",
+    "ref": "47",
+    "surface": "asphalt",
+    "wikidata": "Q12593533",
+    "wikipedia": "ko:동일로"
+  }
+},
+{
+  "type": "way",
+  "id": 1597776174,
+  "nodes": [
+    601728848,
+    14523974699
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "layer": "1",
+    "name": "동일로",
+    "name:en": "Dongil-ro",
+    "name:ko": "동일로",
+    "name:ko-Latn": "Dongil-ro",
+    "oneway": "yes",
+    "ref": "47",
+    "surface": "asphalt",
+    "wikidata": "Q12593533",
+    "wikipedia": "ko:동일로"
+  }
+},
+{
+  "type": "way",
+  "id": 1597776175,
+  "nodes": [
+    601728850
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "bridge:structure": "beam",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "layer": "1",
+    "name": "동일로",
+    "name:en": "Dongil-ro",
+    "name:ko": "동일로",
+    "name:ko-Latn": "Dongil-ro",
+    "oneway": "yes",
+    "ref": "47",
+    "surface": "asphalt",
+    "wikidata": "Q12593533",
+    "wikipedia": "ko:동일로"
+  }
+},
+{
+  "type": "way",
+  "id": 1597776176,
+  "nodes": [
+    14523974699,
+    14524040529,
+    601728826
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "name": "동일로",
+    "name:en": "Dongil-ro",
+    "name:ko": "동일로",
+    "name:ko-Latn": "Dongil-ro",
+    "oneway": "yes",
+    "ref": "47",
+    "surface": "asphalt",
+    "wikidata": "Q12593533",
+    "wikipedia": "ko:동일로"
+  }
+},
+{
+  "type": "way",
+  "id": 1597776179,
+  "nodes": [
+    14524040533,
+    601728850
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "bridge:structure": "beam",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "layer": "1",
+    "name": "동일로",
+    "name:en": "Dongil-ro",
+    "name:ko": "동일로",
+    "name:ko-Latn": "Dongil-ro",
+    "oneway": "yes",
+    "ref": "47",
+    "surface": "asphalt",
+    "wikidata": "Q12593533",
+    "wikipedia": "ko:동일로"
   }
 },
 {
@@ -342110,33 +342224,9 @@
 },
 {
   "type": "node",
-  "id": 436864158,
-  "lat": 37.5394392,
-  "lon": 127.0437412
-},
-{
-  "type": "node",
-  "id": 1855204537,
-  "lat": 37.5383680,
-  "lon": 127.0436701
-},
-{
-  "type": "node",
-  "id": 9577113361,
-  "lat": 37.5394380,
-  "lon": 127.0437832
-},
-{
-  "type": "node",
-  "id": 9577113362,
-  "lat": 37.5383644,
-  "lon": 127.0437104
-},
-{
-  "type": "node",
   "id": 601728826,
-  "lat": 37.5348039,
-  "lon": 127.0597644
+  "lat": 37.5350338,
+  "lon": 127.0598910
 },
 {
   "type": "node",
@@ -342164,15 +342254,39 @@
 },
 {
   "type": "node",
-  "id": 9567413799,
-  "lat": 37.5350726,
-  "lon": 127.0599303
+  "id": 9567413800,
+  "lat": 37.5352050,
+  "lon": 127.0600889
 },
 {
   "type": "node",
-  "id": 9567413800,
-  "lat": 37.5350501,
-  "lon": 127.0599987
+  "id": 14523974682,
+  "lat": 37.5347424,
+  "lon": 127.0597213
+},
+{
+  "type": "node",
+  "id": 14523974693,
+  "lat": 37.5347069,
+  "lon": 127.0598352
+},
+{
+  "type": "node",
+  "id": 14524040529,
+  "lat": 37.5354730,
+  "lon": 127.0601460
+},
+{
+  "type": "node",
+  "id": 14523974699,
+  "lat": 37.5362981,
+  "lon": 127.0606020
+},
+{
+  "type": "node",
+  "id": 14524040533,
+  "lat": 37.5362717,
+  "lon": 127.0606784
 },
 {
   "type": "node",
@@ -342399,20 +342513,20 @@
 {
   "type": "node",
   "id": 601728848,
-  "lat": 37.5390967,
-  "lon": 127.0621781
+  "lat": 37.5381911,
+  "lon": 127.0616709
 },
 {
   "type": "node",
   "id": 601728850,
-  "lat": 37.5390710,
-  "lon": 127.0622453
+  "lat": 37.5381663,
+  "lon": 127.0617368
 },
 {
   "type": "node",
   "id": 601728852,
-  "lat": 37.5395520,
-  "lon": 127.0624259
+  "lat": 37.5393880,
+  "lon": 127.0623341
 },
 {
   "type": "node",
@@ -342428,21 +342542,9 @@
 },
 {
   "type": "node",
-  "id": 9567413792,
-  "lat": 37.5393878,
-  "lon": 127.0623425
-},
-{
-  "type": "node",
   "id": 9567413794,
-  "lat": 37.5393636,
-  "lon": 127.0624104
-},
-{
-  "type": "node",
-  "id": 9567413796,
-  "lat": 37.5394399,
-  "lon": 127.0623722
+  "lat": 37.5393537,
+  "lon": 127.0624342
 },
 {
   "type": "node",
@@ -342467,6 +342569,18 @@
   "id": 10968066084,
   "lat": 37.5421536,
   "lon": 127.0640701
+},
+{
+  "type": "node",
+  "id": 14523974671,
+  "lat": 37.5391031,
+  "lon": 127.0622005
+},
+{
+  "type": "node",
+  "id": 14523974677,
+  "lat": 37.5390401,
+  "lon": 127.0622527
 },
 {
   "type": "node",
@@ -479254,7 +479368,7 @@
   "type": "node",
   "id": 6411777942,
   "lat": 37.1190319,
-  "lon": 128.8418140
+  "lon": 128.8418325
 },
 {
   "type": "node",
@@ -544538,21 +544652,15 @@
 },
 {
   "type": "node",
-  "id": 436696107,
-  "lat": 38.0018588,
-  "lon": 127.6378520
-},
-{
-  "type": "node",
   "id": 436696108,
-  "lat": 38.0022328,
-  "lon": 127.6369463
+  "lat": 38.0020488,
+  "lon": 127.6373899
 },
 {
   "type": "node",
   "id": 436696109,
-  "lat": 38.0032840,
-  "lon": 127.6348220
+  "lat": 38.0032270,
+  "lon": 127.6348547
 },
 {
   "type": "node",
@@ -544569,7 +544677,7 @@
 {
   "type": "node",
   "id": 4185105154,
-  "lat": 38.0031252,
+  "lat": 38.0030976,
   "lon": 127.6350974
 },
 {
@@ -544587,20 +544695,20 @@
 {
   "type": "node",
   "id": 7483731337,
-  "lat": 38.0034691,
-  "lon": 127.6345440
+  "lat": 38.0034544,
+  "lon": 127.6345907
 },
 {
   "type": "node",
   "id": 8689295424,
-  "lat": 38.0027077,
-  "lon": 127.6359346
+  "lat": 38.0026047,
+  "lon": 127.6360443
 },
 {
   "type": "node",
   "id": 10992413802,
-  "lat": 38.0029928,
-  "lon": 127.6353584
+  "lat": 38.0029450,
+  "lon": 127.6353817
 },
 {
   "type": "node",
@@ -544611,20 +544719,20 @@
 {
   "type": "node",
   "id": 12511863863,
-  "lat": 38.0025080,
-  "lon": 127.6363345
+  "lat": 38.0023792,
+  "lon": 127.6365633
 },
 {
   "type": "node",
   "id": 12511890157,
-  "lat": 38.0033150,
-  "lon": 127.6347754
+  "lat": 38.0033297,
+  "lon": 127.6346820
 },
 {
   "type": "node",
   "id": 12511911946,
-  "lat": 38.0027810,
-  "lon": 127.6357815
+  "lat": 38.0027571,
+  "lon": 127.6357348
 },
 {
   "type": "node",
@@ -544786,7 +544894,13 @@
   "type": "node",
   "id": 436696105,
   "lat": 38.0015250,
-  "lon": 127.6386798
+  "lon": 127.6386938
+},
+{
+  "type": "node",
+  "id": 436696107,
+  "lat": 38.0017594,
+  "lon": 127.6381088
 },
 {
   "type": "node",
