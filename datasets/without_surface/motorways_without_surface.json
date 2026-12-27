@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API via overpass-rust v.0.3.7",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-26T21:58:52Z",
-    "timestamp_areas_base": "2026-12-26T19:17:13Z",
+    "timestamp_osm_base": "2026-12-27T22:25:20Z",
+    "timestamp_areas_base": "2026-12-27T22:04:06Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -80066,217 +80066,6 @@
     "layer": "1",
     "maxspeed": "100",
     "maxspeed:hgv": "80",
-    "minspeed": "50",
-    "name": "영동고속도로",
-    "name:el": "Αυτοκινητόδρομος Γιόνγκντονγκ",
-    "name:en": "Yeongdong Expressway",
-    "name:ja": "嶺東高速道路",
-    "name:ko": "영동고속도로",
-    "name:ko-Hani": "嶺東高速道路",
-    "name:ko-Latn": "Yeongdonggosokdoro",
-    "name:zh": "嶺東高速公路",
-    "name:zh-Hans": "岭东高速公路",
-    "name:zh-Hant": "嶺東高速公路",
-    "oneway": "yes",
-    "operator": "한국도로공사",
-    "operator:en": "Korea Expressway Corporation",
-    "operator:ko": "한국도로공사",
-    "operator:short": "ex",
-    "operator:type": "public",
-    "operator:website": "https://www.ex.co.kr",
-    "operator:wikidata": "Q489325",
-    "ref": "50",
-    "toll": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 52646810,
-  "nodes": [
-    436281757,
-    436281758,
-    436281760,
-    436281761,
-    436281763,
-    436281764
-  ],
-  "tags": {
-    "highway": "motorway",
-    "lanes": "2",
-    "maxspeed": "100",
-    "maxspeed:hgv": "80",
-    "maxspeed:variable": "weather",
-    "minspeed": "50",
-    "name": "영동고속도로",
-    "name:el": "Αυτοκινητόδρομος Γιόνγκντονγκ",
-    "name:en": "Yeongdong Expressway",
-    "name:ja": "嶺東高速道路",
-    "name:ko": "영동고속도로",
-    "name:ko-Hani": "嶺東高速道路",
-    "name:ko-Latn": "Yeongdonggosokdoro",
-    "name:zh": "嶺東高速公路",
-    "name:zh-Hans": "岭东高速公路",
-    "name:zh-Hant": "嶺東高速公路",
-    "oneway": "yes",
-    "operator": "한국도로공사",
-    "operator:en": "Korea Expressway Corporation",
-    "operator:ko": "한국도로공사",
-    "operator:short": "ex",
-    "operator:type": "public",
-    "operator:website": "https://www.ex.co.kr",
-    "operator:wikidata": "Q489325",
-    "ref": "50",
-    "toll": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 52646811,
-  "nodes": [
-    436279421,
-    436279418,
-    436279417,
-    436279416,
-    436279415,
-    436283453
-  ],
-  "tags": {
-    "highway": "motorway",
-    "lanes": "2",
-    "maxspeed": "100",
-    "maxspeed:hgv": "80",
-    "minspeed": "50",
-    "name": "영동고속도로",
-    "name:el": "Αυτοκινητόδρομος Γιόνγκντονγκ",
-    "name:en": "Yeongdong Expressway",
-    "name:ja": "嶺東高速道路",
-    "name:ko": "영동고속도로",
-    "name:ko-Hani": "嶺東高速道路",
-    "name:ko-Latn": "Yeongdonggosokdoro",
-    "name:zh": "嶺東高速公路",
-    "name:zh-Hans": "岭东高速公路",
-    "name:zh-Hant": "嶺東高速公路",
-    "oneway": "yes",
-    "operator": "한국도로공사",
-    "operator:en": "Korea Expressway Corporation",
-    "operator:ko": "한국도로공사",
-    "operator:short": "ex",
-    "operator:type": "public",
-    "operator:website": "https://www.ex.co.kr",
-    "operator:wikidata": "Q489325",
-    "ref": "50",
-    "toll": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 52646812,
-  "nodes": [
-    436279422,
-    436279421
-  ],
-  "tags": {
-    "bridge": "yes",
-    "bridge:name": "횡계1교",
-    "bridge:name:ko": "횡계1교",
-    "bridge:structure": "beam",
-    "highway": "motorway",
-    "lanes": "2",
-    "layer": "1",
-    "maxspeed": "100",
-    "maxspeed:hgv": "80",
-    "minspeed": "50",
-    "name": "영동고속도로",
-    "name:el": "Αυτοκινητόδρομος Γιόνγκντονγκ",
-    "name:en": "Yeongdong Expressway",
-    "name:ja": "嶺東高速道路",
-    "name:ko": "영동고속도로",
-    "name:ko-Hani": "嶺東高速道路",
-    "name:ko-Latn": "Yeongdonggosokdoro",
-    "name:zh": "嶺東高速公路",
-    "name:zh-Hans": "岭东高速公路",
-    "name:zh-Hant": "嶺東高速公路",
-    "oneway": "yes",
-    "operator": "한국도로공사",
-    "operator:en": "Korea Expressway Corporation",
-    "operator:ko": "한국도로공사",
-    "operator:short": "ex",
-    "operator:type": "public",
-    "operator:website": "https://www.ex.co.kr",
-    "operator:wikidata": "Q489325",
-    "ref": "50",
-    "toll": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 52646813,
-  "nodes": [
-    436281764,
-    436281765
-  ],
-  "tags": {
-    "bridge": "yes",
-    "bridge:name": "횡계1교",
-    "bridge:name:ko": "횡계1교",
-    "bridge:structure": "beam",
-    "highway": "motorway",
-    "lanes": "2",
-    "layer": "1",
-    "maxspeed": "100",
-    "maxspeed:hgv": "80",
-    "maxspeed:variable": "weather",
-    "minspeed": "50",
-    "name": "영동고속도로",
-    "name:el": "Αυτοκινητόδρομος Γιόνγκντονγκ",
-    "name:en": "Yeongdong Expressway",
-    "name:ja": "嶺東高速道路",
-    "name:ko": "영동고속도로",
-    "name:ko-Hani": "嶺東高速道路",
-    "name:ko-Latn": "Yeongdonggosokdoro",
-    "name:zh": "嶺東高速公路",
-    "name:zh-Hans": "岭东高速公路",
-    "name:zh-Hant": "嶺東高速公路",
-    "oneway": "yes",
-    "operator": "한국도로공사",
-    "operator:en": "Korea Expressway Corporation",
-    "operator:ko": "한국도로공사",
-    "operator:short": "ex",
-    "operator:type": "public",
-    "operator:website": "https://www.ex.co.kr",
-    "operator:wikidata": "Q489325",
-    "ref": "50",
-    "toll": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 52646814,
-  "nodes": [
-    436281765,
-    436281766,
-    9792761669,
-    436281767,
-    436281768,
-    436281769,
-    436281770,
-    436281771,
-    436281772,
-    12337447234,
-    436281773,
-    436281775,
-    12337447233,
-    436281776,
-    436281777,
-    436281778,
-    436281779
-  ],
-  "tags": {
-    "highway": "motorway",
-    "lanes": "2",
-    "maxspeed": "100",
-    "maxspeed:hgv": "80",
-    "maxspeed:variable": "weather",
     "minspeed": "50",
     "name": "영동고속도로",
     "name:el": "Αυτοκινητόδρομος Γιόνγκντονγκ",
@@ -184907,54 +184696,6 @@
     "maxspeed": "100",
     "maxspeed:hgv": "80",
     "maxspeed:variable": "weather",
-    "minspeed": "50",
-    "name": "영동고속도로",
-    "name:el": "Αυτοκινητόδρομος Γιόνγκντονγκ",
-    "name:en": "Yeongdong Expressway",
-    "name:ja": "嶺東高速道路",
-    "name:ko": "영동고속도로",
-    "name:ko-Hani": "嶺東高速道路",
-    "name:ko-Latn": "Yeongdonggosokdoro",
-    "name:zh": "嶺東高速公路",
-    "name:zh-Hans": "岭东高速公路",
-    "name:zh-Hant": "嶺東高速公路",
-    "oneway": "yes",
-    "operator": "한국도로공사",
-    "operator:en": "Korea Expressway Corporation",
-    "operator:ko": "한국도로공사",
-    "operator:short": "ex",
-    "operator:type": "public",
-    "operator:website": "https://www.ex.co.kr",
-    "operator:wikidata": "Q489325",
-    "ref": "50",
-    "toll": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 177431858,
-  "nodes": [
-    436279438,
-    436279436,
-    436279435,
-    436279434,
-    436279433,
-    436279432,
-    12337447235,
-    436279431,
-    436279428,
-    436279427,
-    436279426,
-    436279425,
-    436279424,
-    436279423,
-    436279422
-  ],
-  "tags": {
-    "highway": "motorway",
-    "lanes": "2",
-    "maxspeed": "100",
-    "maxspeed:hgv": "80",
     "minspeed": "50",
     "name": "영동고속도로",
     "name:el": "Αυτοκινητόδρομος Γιόνγκντονγκ",
@@ -904375,36 +904116,6 @@
 },
 {
   "type": "node",
-  "id": 436279415,
-  "lat": 37.6788752,
-  "lon": 128.6962264
-},
-{
-  "type": "node",
-  "id": 436279416,
-  "lat": 37.6789200,
-  "lon": 128.6970500
-},
-{
-  "type": "node",
-  "id": 436279417,
-  "lat": 37.6789560,
-  "lon": 128.6977194
-},
-{
-  "type": "node",
-  "id": 436279418,
-  "lat": 37.6790196,
-  "lon": 128.6987392
-},
-{
-  "type": "node",
-  "id": 436279421,
-  "lat": 37.6790613,
-  "lon": 128.6993677
-},
-{
-  "type": "node",
   "id": 436281754,
   "lat": 37.6786400,
   "lon": 128.6936400
@@ -904420,36 +904131,6 @@
   "id": 436281757,
   "lat": 37.6787694,
   "lon": 128.6956765
-},
-{
-  "type": "node",
-  "id": 436281758,
-  "lat": 37.6788100,
-  "lon": 128.6962500
-},
-{
-  "type": "node",
-  "id": 436281760,
-  "lat": 37.6788628,
-  "lon": 128.6970693
-},
-{
-  "type": "node",
-  "id": 436281761,
-  "lat": 37.6789077,
-  "lon": 128.6979059
-},
-{
-  "type": "node",
-  "id": 436281763,
-  "lat": 37.6789600,
-  "lon": 128.6987700
-},
-{
-  "type": "node",
-  "id": 436281764,
-  "lat": 37.6790004,
-  "lon": 128.6993637
 },
 {
   "type": "node",
@@ -904474,156 +904155,6 @@
   "id": 668567666,
   "lat": 37.6787014,
   "lon": 128.6947603
-},
-{
-  "type": "node",
-  "id": 436279422,
-  "lat": 37.6791300,
-  "lon": 128.7005029
-},
-{
-  "type": "node",
-  "id": 436279423,
-  "lat": 37.6791600,
-  "lon": 128.7009400
-},
-{
-  "type": "node",
-  "id": 436279424,
-  "lat": 37.6792000,
-  "lon": 128.7014600
-},
-{
-  "type": "node",
-  "id": 436279425,
-  "lat": 37.6792400,
-  "lon": 128.7022000
-},
-{
-  "type": "node",
-  "id": 436279426,
-  "lat": 37.6792900,
-  "lon": 128.7029700
-},
-{
-  "type": "node",
-  "id": 436279427,
-  "lat": 37.6793300,
-  "lon": 128.7036500
-},
-{
-  "type": "node",
-  "id": 436279428,
-  "lat": 37.6793808,
-  "lon": 128.7044249
-},
-{
-  "type": "node",
-  "id": 436279431,
-  "lat": 37.6793970,
-  "lon": 128.7050065
-},
-{
-  "type": "node",
-  "id": 436279432,
-  "lat": 37.6793942,
-  "lon": 128.7060661
-},
-{
-  "type": "node",
-  "id": 436281765,
-  "lat": 37.6790692,
-  "lon": 128.7005105
-},
-{
-  "type": "node",
-  "id": 436281766,
-  "lat": 37.6790948,
-  "lon": 128.7009268
-},
-{
-  "type": "node",
-  "id": 436281767,
-  "lat": 37.6791300,
-  "lon": 128.7014400
-},
-{
-  "type": "node",
-  "id": 436281768,
-  "lat": 37.6791800,
-  "lon": 128.7022400
-},
-{
-  "type": "node",
-  "id": 436281769,
-  "lat": 37.6792323,
-  "lon": 128.7029810
-},
-{
-  "type": "node",
-  "id": 436281770,
-  "lat": 37.6792697,
-  "lon": 128.7036503
-},
-{
-  "type": "node",
-  "id": 436281771,
-  "lat": 37.6793057,
-  "lon": 128.7043527
-},
-{
-  "type": "node",
-  "id": 436281772,
-  "lat": 37.6793226,
-  "lon": 128.7049862
-},
-{
-  "type": "node",
-  "id": 436281773,
-  "lat": 37.6793231,
-  "lon": 128.7058115
-},
-{
-  "type": "node",
-  "id": 9792761669,
-  "lat": 37.6791130,
-  "lon": 128.7011929
-},
-{
-  "type": "node",
-  "id": 12337447234,
-  "lat": 37.6793249,
-  "lon": 128.7054723
-},
-{
-  "type": "node",
-  "id": 12337447235,
-  "lat": 37.6794005,
-  "lon": 128.7054708
-},
-{
-  "type": "node",
-  "id": 436279433,
-  "lat": 37.6793826,
-  "lon": 128.7065648
-},
-{
-  "type": "node",
-  "id": 436279434,
-  "lat": 37.6793500,
-  "lon": 128.7071900
-},
-{
-  "type": "node",
-  "id": 436279435,
-  "lat": 37.6793000,
-  "lon": 128.7078000
-},
-{
-  "type": "node",
-  "id": 436279436,
-  "lat": 37.6792600,
-  "lon": 128.7082800
 },
 {
   "type": "node",
@@ -904675,30 +904206,6 @@
 },
 {
   "type": "node",
-  "id": 436281775,
-  "lat": 37.6793097,
-  "lon": 128.7064065
-},
-{
-  "type": "node",
-  "id": 436281776,
-  "lat": 37.6792778,
-  "lon": 128.7072066
-},
-{
-  "type": "node",
-  "id": 436281777,
-  "lat": 37.6792403,
-  "lon": 128.7077674
-},
-{
-  "type": "node",
-  "id": 436281778,
-  "lat": 37.6791947,
-  "lon": 128.7082592
-},
-{
-  "type": "node",
   "id": 436281779,
   "lat": 37.6791454,
   "lon": 128.7087606
@@ -904744,12 +904251,6 @@
   "id": 436281793,
   "lat": 37.6784307,
   "lon": 128.7125319
-},
-{
-  "type": "node",
-  "id": 12337447233,
-  "lat": 37.6792965,
-  "lon": 128.7068243
 },
 {
   "type": "node",
