@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-26T22:13:08Z",
-    "timestamp_areas_base": "2026-12-26T21:41:36Z",
+    "timestamp_osm_base": "2026-12-27T22:30:36Z",
+    "timestamp_areas_base": "2026-12-27T21:24:35Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -27708,8 +27708,6 @@
     436434867,
     436434865,
     436434864,
-    436434862,
-    436434861,
     436434858,
     436434857,
     436434855
@@ -143724,6 +143722,95 @@
 },
 {
   "type": "way",
+  "id": 481343901,
+  "nodes": [
+    6644567404,
+    6644567406,
+    3070250807
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "비봉로",
+    "name:en": "Bibong-ro",
+    "name:ko": "비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 481343902,
+  "nodes": [
+    4742816804,
+    4742816815
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 481343903,
+  "nodes": [
+    4945173956,
+    4742816814,
+    13421454582,
+    4945173957
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 481343904,
+  "nodes": [
+    4742816815,
+    4742816817
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 481343905,
+  "nodes": [
+    4742816817,
+    4742816816
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 481448336,
   "nodes": [
     4743844795,
@@ -164417,6 +164504,42 @@
 },
 {
   "type": "way",
+  "id": 504344957,
+  "nodes": [
+    3070250807,
+    5246216948,
+    3070250811,
+    3070250812
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "비봉로",
+    "name:en": "Bibong-ro",
+    "name:ko": "비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 504344958,
+  "nodes": [
+    8234390802,
+    8234390801,
+    8234390798
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
   "id": 504368652,
   "nodes": [
     4945380200,
@@ -174830,6 +174953,48 @@
     "name:ko": "강변북로",
     "oneway": "yes",
     "ref": "23;77;70"
+  }
+},
+{
+  "type": "way",
+  "id": 532730575,
+  "nodes": [
+    5169155472,
+    5169155473
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 532730576,
+  "nodes": [
+    4742816800,
+    4946575202,
+    13421454585,
+    4742816799,
+    13421454590,
+    13421454589,
+    13421454588,
+    4742816798,
+    4946575200,
+    5169155472
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
   }
 },
 {
@@ -189930,6 +190095,89 @@
     "ref": "6;45",
     "wikidata": "Q12583519",
     "wikipedia": "ko:경강로"
+  }
+},
+{
+  "type": "way",
+  "id": 551227576,
+  "nodes": [
+    5323483479,
+    6644567401,
+    6644567399,
+    4946575198,
+    6644567404
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 551227579,
+  "nodes": [
+    4742816796,
+    6644567395,
+    6644567394,
+    5323483479
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 551227584,
+  "nodes": [
+    5323483482,
+    4742816800
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "-1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 551227587,
+  "nodes": [
+    4742816816,
+    4795070547,
+    4742816803,
+    4946575205,
+    4946575210,
+    4742816802,
+    4946575204,
+    4946575211,
+    4742816801,
+    4946575203,
+    5323483482
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
   }
 },
 {
@@ -241357,6 +241605,72 @@
 },
 {
   "type": "way",
+  "id": 707058129,
+  "nodes": [
+    6644567425,
+    6644567424
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707058130,
+  "nodes": [
+    6644567424,
+    4742816796
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707058131,
+  "nodes": [
+    5169155473,
+    5169155478
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707058132,
+  "nodes": [
+    5169155478,
+    6644567425
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 709841512,
   "nodes": [
     5545121904,
@@ -290552,6 +290866,665 @@
     "name:en": "Seonsa-gil",
     "name:ko": "선사길",
     "ref": "345"
+  }
+},
+{
+  "type": "way",
+  "id": 885518727,
+  "nodes": [
+    8234390771,
+    8234390755
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518728,
+  "nodes": [
+    8234390769,
+    14524804425,
+    8234390770
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "비봉로",
+    "name:en": "Bibong-ro",
+    "name:ko": "비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 885518729,
+  "nodes": [
+    3070250812,
+    3070250813,
+    4945383951
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "비봉로",
+    "name:en": "Bibong-ro",
+    "name:ko": "비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 885518730,
+  "nodes": [
+    8234390765,
+    8234390764,
+    8234390763,
+    8234390762,
+    8234390761
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518731,
+  "nodes": [
+    8234390770,
+    8234390768,
+    8234390767
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "비봉로",
+    "name:en": "Bibong-ro",
+    "name:ko": "비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 885518732,
+  "nodes": [
+    8234390761,
+    8234390760,
+    8234390759,
+    8234390758
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518733,
+  "nodes": [
+    8234390758,
+    8234390757
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518734,
+  "nodes": [
+    8234390757,
+    8234390756
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518735,
+  "nodes": [
+    8234390756,
+    8234390771
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518736,
+  "nodes": [
+    8234390755,
+    8234390754
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518737,
+  "nodes": [
+    8234390754,
+    8234390775,
+    8234390753,
+    13421454587,
+    13421454591,
+    8234390752,
+    13421454586,
+    13421454584,
+    8234390750,
+    8234390749
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518738,
+  "nodes": [
+    8234390748,
+    8234390747,
+    13421454583,
+    8234390746,
+    8234390745,
+    8234390744,
+    8234390743,
+    8234390742,
+    8234390741,
+    8234390780,
+    8234390740
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518739,
+  "nodes": [
+    8234390749,
+    8234390748
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "-1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 885518740,
+  "nodes": [
+    8234390740,
+    8234390739
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518741,
+  "nodes": [
+    8234390739,
+    8234390738
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518742,
+  "nodes": [
+    8234390738,
+    8234390737
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518743,
+  "nodes": [
+    8234390779,
+    13421454581,
+    8234390736,
+    8234390776,
+    13421454579,
+    8234390735
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518744,
+  "nodes": [
+    8234390735,
+    8234390734
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518745,
+  "nodes": [
+    8234390734,
+    8234390723,
+    8234390733
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518746,
+  "nodes": [
+    8234390726,
+    8234390725
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "-1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 885518747,
+  "nodes": [
+    8234390725,
+    8234390724,
+    8234390729
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518748,
+  "nodes": [
+    8234390733,
+    8234390727,
+    8234390726
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518750,
+  "nodes": [
+    8234390789,
+    4742816805,
+    8234390782
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518751,
+  "nodes": [
+    8234390729,
+    8234390728,
+    13421454561
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518752,
+  "nodes": [
+    8234390798,
+    8234390799,
+    8234390788
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518753,
+  "nodes": [
+    8234390767,
+    8234390766,
+    8234390765
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "비봉로",
+    "name:en": "Bibong-ro",
+    "name:ko": "비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518755,
+  "nodes": [
+    8234390781,
+    12308248897,
+    13421454580,
+    4945173956
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518756,
+  "nodes": [
+    8234390782,
+    8234390781
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518757,
+  "nodes": [
+    8234390784,
+    8234390783,
+    8234390789
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518758,
+  "nodes": [
+    8234390785,
+    8234390784
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "-1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 885518759,
+  "nodes": [
+    8234390788,
+    8234390786,
+    8234390785
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518764,
+  "nodes": [
+    8234390803,
+    8234390802
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518765,
+  "nodes": [
+    8234390805,
+    4742816807,
+    8234390803
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518767,
+  "nodes": [
+    8234390806,
+    8234390805
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 885518768,
+  "nodes": [
+    4742816808,
+    9738968959,
+    9738968968,
+    8234390806
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
   }
 },
 {
@@ -356188,6 +357161,40 @@
 },
 {
   "type": "way",
+  "id": 1330283836,
+  "nodes": [
+    8234390737,
+    8234390779
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1330283837,
+  "nodes": [
+    4945173957,
+    8234390777,
+    4742816804
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 1330595069,
   "nodes": [
     436671774,
@@ -376545,6 +377552,106 @@
     "start_date": "2025-12-30",
     "wikidata": "Q27954132",
     "wikipedia": "ko:충청내륙로"
+  }
+},
+{
+  "type": "way",
+  "id": 1463175307,
+  "nodes": [
+    13421454561,
+    13421454564
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1463175308,
+  "nodes": [
+    13421454564,
+    13421454562
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1463175310,
+  "nodes": [
+    13421454562,
+    13421454565,
+    13421454566,
+    13421454567,
+    13421454568,
+    13421454569,
+    13421454570
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1463175311,
+  "nodes": [
+    13421454570,
+    13421454571
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1463175312,
+  "nodes": [
+    13421454571,
+    13421454572,
+    13421454573,
+    13421454575,
+    13421454574,
+    13421454592
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "송산비봉로",
+    "name:en": "Songsanbibong-ro",
+    "name:ko": "송산비봉로",
+    "oneway": "yes",
+    "review": "no"
   }
 },
 {
@@ -691470,6 +692577,846 @@
 },
 {
   "type": "node",
+  "id": 4742816808,
+  "lat": 37.2493476,
+  "lon": 126.7492745
+},
+{
+  "type": "node",
+  "id": 9738968959,
+  "lat": 37.2494013,
+  "lon": 126.7503962
+},
+{
+  "type": "node",
+  "id": 13421454573,
+  "lat": 37.2496095,
+  "lon": 126.7520729
+},
+{
+  "type": "node",
+  "id": 13421454574,
+  "lat": 37.2494878,
+  "lon": 126.7492485
+},
+{
+  "type": "node",
+  "id": 13421454575,
+  "lat": 37.2495394,
+  "lon": 126.7504471
+},
+{
+  "type": "node",
+  "id": 13421454592,
+  "lat": 37.2494875,
+  "lon": 126.7492437
+},
+{
+  "type": "node",
+  "id": 8234390805,
+  "lat": 37.2496770,
+  "lon": 126.7570383
+},
+{
+  "type": "node",
+  "id": 8234390806,
+  "lat": 37.2496653,
+  "lon": 126.7565312
+},
+{
+  "type": "node",
+  "id": 9738968968,
+  "lat": 37.2496089,
+  "lon": 126.7547318
+},
+{
+  "type": "node",
+  "id": 13421454570,
+  "lat": 37.2498166,
+  "lon": 126.7570403
+},
+{
+  "type": "node",
+  "id": 13421454571,
+  "lat": 37.2498016,
+  "lon": 126.7565414
+},
+{
+  "type": "node",
+  "id": 13421454572,
+  "lat": 37.2496992,
+  "lon": 126.7539665
+},
+{
+  "type": "node",
+  "id": 4742816807,
+  "lat": 37.2498639,
+  "lon": 126.7660205
+},
+{
+  "type": "node",
+  "id": 13421454567,
+  "lat": 37.2500210,
+  "lon": 126.7651440
+},
+{
+  "type": "node",
+  "id": 13421454568,
+  "lat": 37.2500087,
+  "lon": 126.7638478
+},
+{
+  "type": "node",
+  "id": 13421454569,
+  "lat": 37.2499063,
+  "lon": 126.7598298
+},
+{
+  "type": "node",
+  "id": 13421454565,
+  "lat": 37.2500651,
+  "lon": 126.7718915
+},
+{
+  "type": "node",
+  "id": 13421454566,
+  "lat": 37.2500455,
+  "lon": 126.7673562
+},
+{
+  "type": "node",
+  "id": 8234390798,
+  "lat": 37.2498751,
+  "lon": 126.7793888
+},
+{
+  "type": "node",
+  "id": 8234390801,
+  "lat": 37.2498860,
+  "lon": 126.7773241
+},
+{
+  "type": "node",
+  "id": 8234390802,
+  "lat": 37.2498919,
+  "lon": 126.7766153
+},
+{
+  "type": "node",
+  "id": 8234390803,
+  "lat": 37.2498863,
+  "lon": 126.7753393
+},
+{
+  "type": "node",
+  "id": 13421454561,
+  "lat": 37.2500480,
+  "lon": 126.7766100
+},
+{
+  "type": "node",
+  "id": 13421454562,
+  "lat": 37.2500381,
+  "lon": 126.7753577
+},
+{
+  "type": "node",
+  "id": 13421454564,
+  "lat": 37.2500409,
+  "lon": 126.7758442
+},
+{
+  "type": "node",
+  "id": 8234390724,
+  "lat": 37.2499947,
+  "lon": 126.7853326
+},
+{
+  "type": "node",
+  "id": 8234390728,
+  "lat": 37.2500331,
+  "lon": 126.7809069
+},
+{
+  "type": "node",
+  "id": 8234390729,
+  "lat": 37.2500289,
+  "lon": 126.7846835
+},
+{
+  "type": "node",
+  "id": 8234390786,
+  "lat": 37.2499178,
+  "lon": 126.7853245
+},
+{
+  "type": "node",
+  "id": 8234390788,
+  "lat": 37.2498794,
+  "lon": 126.7846942
+},
+{
+  "type": "node",
+  "id": 8234390799,
+  "lat": 37.2498709,
+  "lon": 126.7809284
+},
+{
+  "type": "node",
+  "id": 8234390725,
+  "lat": 37.2499968,
+  "lon": 126.7882642
+},
+{
+  "type": "node",
+  "id": 8234390726,
+  "lat": 37.2499990,
+  "lon": 126.7903081
+},
+{
+  "type": "node",
+  "id": 8234390784,
+  "lat": 37.2499285,
+  "lon": 126.7903054
+},
+{
+  "type": "node",
+  "id": 8234390785,
+  "lat": 37.2499157,
+  "lon": 126.7882696
+},
+{
+  "type": "node",
+  "id": 4742816805,
+  "lat": 37.2502458,
+  "lon": 126.7971594
+},
+{
+  "type": "node",
+  "id": 8234390723,
+  "lat": 37.2503497,
+  "lon": 126.7970639
+},
+{
+  "type": "node",
+  "id": 8234390727,
+  "lat": 37.2500822,
+  "lon": 126.7935026
+},
+{
+  "type": "node",
+  "id": 8234390733,
+  "lat": 37.2501612,
+  "lon": 126.7945379
+},
+{
+  "type": "node",
+  "id": 8234390734,
+  "lat": 37.2504444,
+  "lon": 126.7985593
+},
+{
+  "type": "node",
+  "id": 8234390735,
+  "lat": 37.2505140,
+  "lon": 126.7989555
+},
+{
+  "type": "node",
+  "id": 8234390781,
+  "lat": 37.2503756,
+  "lon": 126.7989417
+},
+{
+  "type": "node",
+  "id": 8234390782,
+  "lat": 37.2503460,
+  "lon": 126.7985721
+},
+{
+  "type": "node",
+  "id": 8234390783,
+  "lat": 37.2499968,
+  "lon": 126.7934999
+},
+{
+  "type": "node",
+  "id": 8234390789,
+  "lat": 37.2500502,
+  "lon": 126.7945540
+},
+{
+  "type": "node",
+  "id": 4742816814,
+  "lat": 37.2510697,
+  "lon": 126.8050261
+},
+{
+  "type": "node",
+  "id": 4945173956,
+  "lat": 37.2506708,
+  "lon": 126.8014414
+},
+{
+  "type": "node",
+  "id": 8234390736,
+  "lat": 37.2512088,
+  "lon": 126.8050713
+},
+{
+  "type": "node",
+  "id": 8234390776,
+  "lat": 37.2507837,
+  "lon": 126.8015406
+},
+{
+  "type": "node",
+  "id": 12308248897,
+  "lat": 37.2504292,
+  "lon": 126.7993320
+},
+{
+  "type": "node",
+  "id": 13421454579,
+  "lat": 37.2506997,
+  "lon": 126.8005562
+},
+{
+  "type": "node",
+  "id": 13421454580,
+  "lat": 37.2506064,
+  "lon": 126.8008727
+},
+{
+  "type": "node",
+  "id": 4945173957,
+  "lat": 37.2515988,
+  "lon": 126.8098133
+},
+{
+  "type": "node",
+  "id": 8234390777,
+  "lat": 37.2516809,
+  "lon": 126.8105779
+},
+{
+  "type": "node",
+  "id": 8234390779,
+  "lat": 37.2517376,
+  "lon": 126.8096436
+},
+{
+  "type": "node",
+  "id": 13421454581,
+  "lat": 37.2514450,
+  "lon": 126.8074175
+},
+{
+  "type": "node",
+  "id": 13421454582,
+  "lat": 37.2514916,
+  "lon": 126.8087649
+},
+{
+  "type": "node",
+  "id": 4742816804,
+  "lat": 37.2519432,
+  "lon": 126.8130217
+},
+{
+  "type": "node",
+  "id": 4742816815,
+  "lat": 37.2521385,
+  "lon": 126.8146889
+},
+{
+  "type": "node",
+  "id": 4742816816,
+  "lat": 37.2523872,
+  "lon": 126.8168726
+},
+{
+  "type": "node",
+  "id": 4742816817,
+  "lat": 37.2523240,
+  "lon": 126.8162579
+},
+{
+  "type": "node",
+  "id": 4795070547,
+  "lat": 37.2525609,
+  "lon": 126.8185320
+},
+{
+  "type": "node",
+  "id": 8234390737,
+  "lat": 37.2520571,
+  "lon": 126.8129915
+},
+{
+  "type": "node",
+  "id": 8234390738,
+  "lat": 37.2522493,
+  "lon": 126.8146598
+},
+{
+  "type": "node",
+  "id": 8234390739,
+  "lat": 37.2524288,
+  "lon": 126.8161717
+},
+{
+  "type": "node",
+  "id": 8234390740,
+  "lat": 37.2525015,
+  "lon": 126.8167995
+},
+{
+  "type": "node",
+  "id": 8234390780,
+  "lat": 37.2526818,
+  "lon": 126.8185094
+},
+{
+  "type": "node",
+  "id": 4742816802,
+  "lat": 37.2530158,
+  "lon": 126.8240395
+},
+{
+  "type": "node",
+  "id": 4742816803,
+  "lat": 37.2527789,
+  "lon": 126.8201801
+},
+{
+  "type": "node",
+  "id": 4946575205,
+  "lat": 37.2529023,
+  "lon": 126.8214970
+},
+{
+  "type": "node",
+  "id": 4946575210,
+  "lat": 37.2530053,
+  "lon": 126.8231767
+},
+{
+  "type": "node",
+  "id": 8234390741,
+  "lat": 37.2528853,
+  "lon": 126.8201553
+},
+{
+  "type": "node",
+  "id": 8234390742,
+  "lat": 37.2530866,
+  "lon": 126.8223073
+},
+{
+  "type": "node",
+  "id": 8234390743,
+  "lat": 37.2531374,
+  "lon": 126.8240261
+},
+{
+  "type": "node",
+  "id": 4742816800,
+  "lat": 37.2524822,
+  "lon": 126.8300348
+},
+{
+  "type": "node",
+  "id": 4742816801,
+  "lat": 37.2528850,
+  "lon": 126.8271523
+},
+{
+  "type": "node",
+  "id": 4946575202,
+  "lat": 37.2521234,
+  "lon": 126.8314226
+},
+{
+  "type": "node",
+  "id": 4946575203,
+  "lat": 37.2527364,
+  "lon": 126.8284085
+},
+{
+  "type": "node",
+  "id": 4946575204,
+  "lat": 37.2530127,
+  "lon": 126.8253282
+},
+{
+  "type": "node",
+  "id": 4946575211,
+  "lat": 37.2529780,
+  "lon": 126.8262052
+},
+{
+  "type": "node",
+  "id": 5323483482,
+  "lat": 37.2525869,
+  "lon": 126.8294951
+},
+{
+  "type": "node",
+  "id": 8234390744,
+  "lat": 37.2531175,
+  "lon": 126.8255222
+},
+{
+  "type": "node",
+  "id": 8234390745,
+  "lat": 37.2530748,
+  "lon": 126.8263122
+},
+{
+  "type": "node",
+  "id": 8234390746,
+  "lat": 37.2529863,
+  "lon": 126.8272174
+},
+{
+  "type": "node",
+  "id": 8234390747,
+  "lat": 37.2528676,
+  "lon": 126.8284152
+},
+{
+  "type": "node",
+  "id": 8234390748,
+  "lat": 37.2526586,
+  "lon": 126.8295250
+},
+{
+  "type": "node",
+  "id": 8234390749,
+  "lat": 37.2525565,
+  "lon": 126.8300366
+},
+{
+  "type": "node",
+  "id": 8234390750,
+  "lat": 37.2522240,
+  "lon": 126.8314291
+},
+{
+  "type": "node",
+  "id": 13421454583,
+  "lat": 37.2528941,
+  "lon": 126.8281530
+},
+{
+  "type": "node",
+  "id": 4742816798,
+  "lat": 37.2502430,
+  "lon": 126.8366950
+},
+{
+  "type": "node",
+  "id": 4742816799,
+  "lat": 37.2515520,
+  "lon": 126.8333394
+},
+{
+  "type": "node",
+  "id": 4946575200,
+  "lat": 37.2499606,
+  "lon": 126.8373990
+},
+{
+  "type": "node",
+  "id": 8234390752,
+  "lat": 37.2513654,
+  "lon": 126.8341825
+},
+{
+  "type": "node",
+  "id": 8234390753,
+  "lat": 37.2503368,
+  "lon": 126.8367485
+},
+{
+  "type": "node",
+  "id": 8234390775,
+  "lat": 37.2500496,
+  "lon": 126.8374421
+},
+{
+  "type": "node",
+  "id": 13421454584,
+  "lat": 37.2519959,
+  "lon": 126.8323110
+},
+{
+  "type": "node",
+  "id": 13421454585,
+  "lat": 37.2519006,
+  "lon": 126.8322476
+},
+{
+  "type": "node",
+  "id": 13421454586,
+  "lat": 37.2516446,
+  "lon": 126.8333939
+},
+{
+  "type": "node",
+  "id": 13421454587,
+  "lat": 37.2506482,
+  "lon": 126.8359769
+},
+{
+  "type": "node",
+  "id": 13421454588,
+  "lat": 37.2505745,
+  "lon": 126.8359092
+},
+{
+  "type": "node",
+  "id": 13421454589,
+  "lat": 37.2509800,
+  "lon": 126.8349065
+},
+{
+  "type": "node",
+  "id": 13421454590,
+  "lat": 37.2513256,
+  "lon": 126.8339899
+},
+{
+  "type": "node",
+  "id": 13421454591,
+  "lat": 37.2510641,
+  "lon": 126.8349600
+},
+{
+  "type": "node",
+  "id": 6644567424,
+  "lat": 37.2470696,
+  "lon": 126.8444291
+},
+{
+  "type": "node",
+  "id": 6644567425,
+  "lat": 37.2472644,
+  "lon": 126.8439751
+},
+{
+  "type": "node",
+  "id": 8234390756,
+  "lat": 37.2473173,
+  "lon": 126.8440381
+},
+{
+  "type": "node",
+  "id": 8234390757,
+  "lat": 37.2471273,
+  "lon": 126.8445182
+},
+{
+  "type": "node",
+  "id": 4742816796,
+  "lat": 37.2468035,
+  "lon": 126.8451471
+},
+{
+  "type": "node",
+  "id": 4946575198,
+  "lat": 37.2444376,
+  "lon": 126.8496032
+},
+{
+  "type": "node",
+  "id": 5323483479,
+  "lat": 37.2456299,
+  "lon": 126.8477251
+},
+{
+  "type": "node",
+  "id": 6644567394,
+  "lat": 37.2460289,
+  "lon": 126.8469572
+},
+{
+  "type": "node",
+  "id": 6644567395,
+  "lat": 37.2464830,
+  "lon": 126.8459230
+},
+{
+  "type": "node",
+  "id": 6644567399,
+  "lat": 37.2446224,
+  "lon": 126.8493469
+},
+{
+  "type": "node",
+  "id": 6644567401,
+  "lat": 37.2452213,
+  "lon": 126.8484251
+},
+{
+  "type": "node",
+  "id": 6644567404,
+  "lat": 37.2439100,
+  "lon": 126.8502773
+},
+{
+  "type": "node",
+  "id": 6644567406,
+  "lat": 37.2433306,
+  "lon": 126.8509923
+},
+{
+  "type": "node",
+  "id": 8234390758,
+  "lat": 37.2468625,
+  "lon": 126.8451914
+},
+{
+  "type": "node",
+  "id": 8234390759,
+  "lat": 37.2465423,
+  "lon": 126.8459880
+},
+{
+  "type": "node",
+  "id": 8234390760,
+  "lat": 37.2461110,
+  "lon": 126.8469912
+},
+{
+  "type": "node",
+  "id": 8234390761,
+  "lat": 37.2457082,
+  "lon": 126.8477928
+},
+{
+  "type": "node",
+  "id": 8234390762,
+  "lat": 37.2453615,
+  "lon": 126.8483618
+},
+{
+  "type": "node",
+  "id": 8234390763,
+  "lat": 37.2448768,
+  "lon": 126.8491477
+},
+{
+  "type": "node",
+  "id": 8234390764,
+  "lat": 37.2444945,
+  "lon": 126.8496866
+},
+{
+  "type": "node",
+  "id": 8234390765,
+  "lat": 37.2439703,
+  "lon": 126.8503743
+},
+{
+  "type": "node",
+  "id": 8234390766,
+  "lat": 37.2434093,
+  "lon": 126.8511010
+},
+{
+  "type": "node",
+  "id": 5169155472,
+  "lat": 37.2484256,
+  "lon": 126.8411161
+},
+{
+  "type": "node",
+  "id": 5169155473,
+  "lat": 37.2481909,
+  "lon": 126.8417394
+},
+{
+  "type": "node",
+  "id": 5169155478,
+  "lat": 37.2475991,
+  "lon": 126.8431407
+},
+{
+  "type": "node",
+  "id": 8234390754,
+  "lat": 37.2485172,
+  "lon": 126.8411708
+},
+{
+  "type": "node",
+  "id": 8234390755,
+  "lat": 37.2482738,
+  "lon": 126.8417931
+},
+{
+  "type": "node",
+  "id": 8234390771,
+  "lat": 37.2476674,
+  "lon": 126.8432051
+},
+{
+  "type": "node",
+  "id": 3070250807,
+  "lat": 37.2425470,
+  "lon": 126.8521361
+},
+{
+  "type": "node",
+  "id": 3070250811,
+  "lat": 37.2417478,
+  "lon": 126.8534960
+},
+{
+  "type": "node",
+  "id": 3070250812,
+  "lat": 37.2414763,
+  "lon": 126.8539428
+},
+{
+  "type": "node",
+  "id": 3070250813,
+  "lat": 37.2409264,
+  "lon": 126.8547380
+},
+{
+  "type": "node",
+  "id": 5246216948,
+  "lat": 37.2421827,
+  "lon": 126.8527087
+},
+{
+  "type": "node",
+  "id": 8234390767,
+  "lat": 37.2426092,
+  "lon": 126.8522054
+},
+{
+  "type": "node",
+  "id": 8234390768,
+  "lat": 37.2422484,
+  "lon": 126.8527821
+},
+{
+  "type": "node",
+  "id": 8234390770,
+  "lat": 37.2415510,
+  "lon": 126.8540447
+},
+{
+  "type": "node",
+  "id": 14524804425,
+  "lat": 37.2410115,
+  "lon": 126.8548586
+},
+{
+  "type": "node",
   "id": 726089589,
   "lat": 37.3051358,
   "lon": 126.8705719
@@ -719910,27 +721857,15 @@
 },
 {
   "type": "node",
-  "id": 436434861,
-  "lat": 37.1569237,
-  "lon": 127.3841656
-},
-{
-  "type": "node",
-  "id": 436434862,
-  "lat": 37.1572354,
-  "lon": 127.3840157
-},
-{
-  "type": "node",
   "id": 436434864,
-  "lat": 37.1575563,
-  "lon": 127.3838535
+  "lat": 37.1575796,
+  "lon": 127.3838812
 },
 {
   "type": "node",
   "id": 436434865,
-  "lat": 37.1578163,
-  "lon": 127.3837512
+  "lat": 37.1578679,
+  "lon": 127.3837497
 },
 {
   "type": "node",
@@ -719971,8 +721906,8 @@
 {
   "type": "node",
   "id": 7834054137,
-  "lat": 37.1572143,
-  "lon": 127.3841207
+  "lat": 37.1578896,
+  "lon": 127.3838557
 },
 {
   "type": "node",
