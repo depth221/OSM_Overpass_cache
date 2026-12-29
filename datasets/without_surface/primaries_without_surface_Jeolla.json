@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-27T22:38:36Z",
-    "timestamp_areas_base": "2026-12-27T22:04:06Z",
+    "timestamp_osm_base": "2026-12-29T02:04:01Z",
+    "timestamp_areas_base": "2026-12-28T23:37:03Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -22097,6 +22097,7 @@
   "nodes": [
     4735247646,
     4735247624,
+    14528052852,
     4735247623,
     4735247622,
     4735247621,
@@ -22108,6 +22109,7 @@
     13397522019,
     13397522022,
     13397522018,
+    14528052853,
     4735210388,
     14122661296,
     436464015
@@ -260833,13 +260835,19 @@
   "type": "node",
   "id": 14122661300,
   "lat": 34.9335644,
-  "lon": 127.5208876
+  "lon": 127.5208722
 },
 {
   "type": "node",
   "id": 14122661308,
   "lat": 34.9338888,
   "lon": 127.5215662
+},
+{
+  "type": "node",
+  "id": 14528052853,
+  "lat": 34.9336883,
+  "lon": 127.5208143
 },
 {
   "type": "node",
@@ -261000,14 +261008,20 @@
 {
   "type": "node",
   "id": 13397522008,
-  "lat": 34.9344574,
-  "lon": 127.5220623
+  "lat": 34.9344816,
+  "lon": 127.5220677
 },
 {
   "type": "node",
   "id": 14122661307,
   "lat": 34.9348061,
   "lon": 127.5221386
+},
+{
+  "type": "node",
+  "id": 14528052852,
+  "lat": 34.9345189,
+  "lon": 127.5218993
 },
 {
   "type": "node",
