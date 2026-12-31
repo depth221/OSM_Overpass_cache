@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-31T00:00:26Z",
-    "timestamp_areas_base": "2026-12-31T00:00:26Z",
+    "timestamp_osm_base": "2026-12-31T23:49:49Z",
+    "timestamp_areas_base": "2026-12-31T23:49:49Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -191100,7 +191100,7 @@
     "lanes": "3",
     "layer": "-1",
     "motor_vehicle": "yes",
-    "name": "원평3터널",
+    "name": "원평2터널",
     "ref": "5;56",
     "tunnel": "yes",
     "tunnel:name": "원평3터널"
@@ -191198,26 +191198,9 @@
 },
 {
   "type": "way",
-  "id": 1597634995,
-  "nodes": [
-    14522468345,
-    14522468344
-  ],
-  "tags": {
-    "highway": "primary",
-    "lanes": "3",
-    "layer": "-1",
-    "name": "원평2터널",
-    "ref": "5;56",
-    "tunnel": "yes",
-    "tunnel:name": "원평2터널"
-  }
-},
-{
-  "type": "way",
   "id": 1597634996,
   "nodes": [
-    14522468345,
+    14522468344,
     14522468346
   ],
   "tags": {
@@ -322697,8 +322680,8 @@
 {
   "type": "node",
   "id": 11840871282,
-  "lat": 37.5678969,
-  "lon": 126.8933062
+  "lat": 37.5678660,
+  "lon": 126.8933475
 },
 {
   "type": "node",
@@ -447413,8 +447396,8 @@
 {
   "type": "node",
   "id": 3420762149,
-  "lat": 37.3892782,
-  "lon": 127.9857610
+  "lat": 37.3892931,
+  "lon": 127.9858106
 },
 {
   "type": "node",
@@ -447425,14 +447408,14 @@
 {
   "type": "node",
   "id": 3420762151,
-  "lat": 37.3893522,
-  "lon": 127.9873726
+  "lat": 37.3893607,
+  "lon": 127.9873029
 },
 {
   "type": "node",
   "id": 3420762152,
-  "lat": 37.3894886,
-  "lon": 127.9890329
+  "lat": 37.3895120,
+  "lon": 127.9888881
 },
 {
   "type": "node",
@@ -447485,8 +447468,8 @@
 {
   "type": "node",
   "id": 12109656958,
-  "lat": 37.3893127,
-  "lon": 127.9856439
+  "lat": 37.3893255,
+  "lon": 127.9855567
 },
 {
   "type": "node",
@@ -477809,14 +477792,8 @@
 {
   "type": "node",
   "id": 14522468344,
-  "lat": 37.9934431,
+  "lat": 37.9934264,
   "lon": 127.6434135
-},
-{
-  "type": "node",
-  "id": 14522468345,
-  "lat": 37.9923368,
-  "lon": 127.6430863
 },
 {
   "type": "node",
