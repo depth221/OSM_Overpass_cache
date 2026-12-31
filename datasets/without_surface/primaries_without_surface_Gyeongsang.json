@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-31T00:06:35Z",
-    "timestamp_areas_base": "2026-12-31T00:06:35Z",
+    "timestamp_osm_base": "2026-12-31T23:52:49Z",
+    "timestamp_areas_base": "2026-12-31T23:52:49Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -812,6 +812,7 @@
   ],
   "tags": {
     "highway": "primary",
+    "maxspeed": "60",
     "name": "퇴계로",
     "name:en": "Toegye-ro",
     "name:ko": "퇴계로",
@@ -829,6 +830,10 @@
     "bridge": "yes",
     "highway": "primary",
     "layer": "1",
+    "maxspeed": "60",
+    "name": "퇴계로",
+    "name:en": "Toegye-ro",
+    "name:ko": "퇴계로",
     "note": "bridge names should be checked.",
     "ref": "35"
   }
@@ -844,6 +849,10 @@
     "bridge": "yes",
     "highway": "primary",
     "layer": "1",
+    "maxspeed": "60",
+    "name": "퇴계로",
+    "name:en": "Toegye-ro",
+    "name:ko": "퇴계로",
     "note": "bridge names should be checked.",
     "ref": "35"
   }
@@ -930,6 +939,7 @@
   ],
   "tags": {
     "highway": "primary",
+    "maxspeed": "60",
     "name": "퇴계로",
     "name:en": "Toegye-ro",
     "name:ko": "퇴계로",
@@ -4925,20 +4935,11 @@
     436566622,
     436566623,
     436566625,
-    436566626,
-    436566627,
-    436566628,
-    436566629,
-    436566630,
-    436566631,
-    4798095334,
-    436566633,
-    11237520673,
-    4798095318,
-    416865306
+    436566626
   ],
   "tags": {
     "highway": "primary",
+    "maxspeed": "60",
     "name": "갈산로",
     "name:en": "Galsan-ro",
     "name:ko": "갈산로",
@@ -53972,6 +53973,7 @@
     "bridge": "yes",
     "highway": "primary",
     "layer": "1",
+    "maxspeed": "60",
     "name": "갈산로",
     "ref": "31"
   }
@@ -54057,6 +54059,7 @@
   ],
   "tags": {
     "highway": "primary",
+    "maxspeed": "60",
     "name": "갈산로",
     "name:en": "Galsan-ro",
     "name:ko": "갈산로",
@@ -54074,6 +54077,7 @@
     "bridge": "yes",
     "highway": "primary",
     "layer": "1",
+    "maxspeed": "60",
     "name": "갈산로",
     "ref": "31"
   }
@@ -143744,6 +143748,80 @@
   }
 },
 {
+  "type": "way",
+  "id": 1599010834,
+  "nodes": [
+    14537549196,
+    436566633,
+    11237520673,
+    4798095318,
+    14537549199,
+    416865306
+  ],
+  "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "갈산로",
+    "name:en": "Galsan-ro",
+    "name:ko": "갈산로",
+    "ref": "31"
+  }
+},
+{
+  "type": "way",
+  "id": 1599010835,
+  "nodes": [
+    14537549197,
+    4798095334,
+    14537549196
+  ],
+  "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "갈산로",
+    "name:en": "Galsan-ro",
+    "name:ko": "갈산로",
+    "ref": "31"
+  }
+},
+{
+  "type": "way",
+  "id": 1599010836,
+  "nodes": [
+    436566630,
+    14537645307,
+    436566631,
+    14537549197
+  ],
+  "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "갈산로",
+    "name:en": "Galsan-ro",
+    "name:ko": "갈산로",
+    "ref": "31"
+  }
+},
+{
+  "type": "way",
+  "id": 1599010837,
+  "nodes": [
+    436566626,
+    436566627,
+    436566628,
+    436566629,
+    436566630
+  ],
+  "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "갈산로",
+    "name:en": "Galsan-ro",
+    "name:ko": "갈산로",
+    "ref": "31"
+  }
+},
+{
   "type": "node",
   "id": 436450635,
   "lat": 34.8250500,
@@ -170056,20 +170134,20 @@
 {
   "type": "node",
   "id": 5316163527,
-  "lat": 35.1125614,
-  "lon": 127.8763725
+  "lat": 35.1125548,
+  "lon": 127.8762411
 },
 {
   "type": "node",
   "id": 12109618166,
-  "lat": 35.1129205,
-  "lon": 127.8780391
+  "lat": 35.1129161,
+  "lon": 127.8779586
 },
 {
   "type": "node",
   "id": 5440953348,
-  "lat": 35.1137150,
-  "lon": 127.8819593
+  "lat": 35.1137326,
+  "lon": 127.8819539
 },
 {
   "type": "node",
@@ -459118,8 +459196,8 @@
 {
   "type": "node",
   "id": 416865306,
-  "lat": 36.9167094,
-  "lon": 128.9685328
+  "lat": 36.9167073,
+  "lon": 128.9684965
 },
 {
   "type": "node",
@@ -459148,62 +459226,86 @@
 {
   "type": "node",
   "id": 436566626,
-  "lat": 36.9153080,
-  "lon": 128.9706999
+  "lat": 36.9153151,
+  "lon": 128.9706734
 },
 {
   "type": "node",
   "id": 436566627,
-  "lat": 36.9154406,
-  "lon": 128.9704058
+  "lat": 36.9154774,
+  "lon": 128.9703934
 },
 {
   "type": "node",
   "id": 436566628,
-  "lat": 36.9155612,
-  "lon": 128.9701466
+  "lat": 36.9156121,
+  "lon": 128.9700971
 },
 {
   "type": "node",
   "id": 436566629,
-  "lat": 36.9157096,
-  "lon": 128.9697973
+  "lat": 36.9156992,
+  "lon": 128.9698825
 },
 {
   "type": "node",
   "id": 436566630,
-  "lat": 36.9157691,
-  "lon": 128.9696143
+  "lat": 36.9157528,
+  "lon": 128.9697017
 },
 {
   "type": "node",
   "id": 436566631,
-  "lat": 36.9158898,
-  "lon": 128.9693196
+  "lat": 36.9159174,
+  "lon": 128.9692993
 },
 {
   "type": "node",
   "id": 436566633,
-  "lat": 36.9164001,
-  "lon": 128.9686402
+  "lat": 36.9164568,
+  "lon": 128.9685576
 },
 {
   "type": "node",
   "id": 4798095318,
-  "lat": 36.9165752,
-  "lon": 128.9685290
+  "lat": 36.9165802,
+  "lon": 128.9684918
 },
 {
   "type": "node",
   "id": 4798095334,
-  "lat": 36.9160036,
-  "lon": 128.9691226
+  "lat": 36.9160910,
+  "lon": 128.9690456
 },
 {
   "type": "node",
   "id": 11237520673,
-  "lat": 36.9164842,
-  "lon": 128.9685729
+  "lat": 36.9165132,
+  "lon": 128.9685154
+},
+{
+  "type": "node",
+  "id": 14537549196,
+  "lat": 36.9161173,
+  "lon": 128.9690111
+},
+{
+  "type": "node",
+  "id": 14537549197,
+  "lat": 36.9160092,
+  "lon": 128.9691570
+},
+{
+  "type": "node",
+  "id": 14537549199,
+  "lat": 36.9166476,
+  "lon": 128.9684849
+},
+{
+  "type": "node",
+  "id": 14537645307,
+  "lat": 36.9158425,
+  "lon": 128.9694548
 },
 {
   "type": "node",
